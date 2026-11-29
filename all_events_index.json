@@ -468,15 +468,6 @@
 "start_date": "2026/12/27"
 },
 {
-"uid": "6a2b070926b3243414ccd1f4",
-"category": "講座",
-"title": "2026年11月【員林市立圖書館-說故事活動】共3場",
-"performer": "(中華民國)員林市立圖書館志工、彰化縣故事閱讀協會",
-"description": "第一個星期日上午10:00，大哥哥大姊姊說故事-本館志工\r\n第三個星期日上午10:00，動態故事閱讀-彰化縣故事閱讀協會\r\n第五個星期日上午10:00，說故事活動\r\n\r\n歡迎大朋友、小朋友一起來喔!!",
-"web": "https://www.facebook.com/yuanlinlibrary",
-"start_date": "2026/11/01"
-},
-{
 "uid": "6a2b070926b3243414ccd1f6",
 "category": "講座",
 "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
@@ -630,15 +621,6 @@
 "start_date": "2026/01/01"
 },
 {
-"uid": "69cc269226b3242a48a9dfaf",
-"category": "電影",
-"title": "2026年11月【和美鎮立圖書館-電影欣賞】",
-"performer": "(日本)本活動無實體展演者",
-"description": "2026年11月【和美鎮立圖書館-電影欣賞】\r\n地點：本館一樓嬰幼兒區\r\n時間：11月29日星期日  上午10:00",
-"web": "https://www.facebook.com/profile.php?id=100064506377025",
-"start_date": "2026/11/29"
-},
-{
 "uid": "69cc269226b3242a48a9dfb0",
 "category": "電影",
 "title": "2026年12月【和美鎮立圖書館-電影欣賞】",
@@ -648,15 +630,6 @@
 "start_date": "2026/12/06"
 },
 {
-"uid": "6ac7d85426b324165c32e5c8",
-"category": "電影",
-"title": "11月高雄市電影館｜長短腳電影院－蹦蹦奇遇森友會",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GX6I41",
-"start_date": "2026/11/28"
-},
-{
 "uid": "6ad658f626b3245efc7536b9",
 "category": "電影",
 "title": "11月高雄市電影館｜雙面薇若妮卡",
@@ -664,33 +637,6 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16B6",
 "start_date": "2026/11/29"
-},
-{
-"uid": "6ad658f626b3245efc7536ba",
-"category": "電影",
-"title": "11月高雄市電影館｜紅色情深",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BD",
-"start_date": "2026/11/28"
-},
-{
-"uid": "6ad658f626b3245efc7536bb",
-"category": "電影",
-"title": "11月高雄市電影館｜白色情迷",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BK",
-"start_date": "2026/11/28"
-},
-{
-"uid": "6ad658f626b3245efc7536bc",
-"category": "電影",
-"title": "11月高雄市電影館｜藍色情挑",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HF16BR",
-"start_date": "2026/11/28"
 },
 {
 "uid": "6ad7bb5f26b3245efc7536ef",
@@ -729,24 +675,6 @@
 "start_date": "2026/11/29"
 },
 {
-"uid": "6ad7bb6026b3245efc7536f3",
-"category": "電影",
-"title": "11月高雄市電影館｜讓子彈飛 全新4K修復版",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3OE",
-"start_date": "2026/11/28"
-},
-{
-"uid": "6ad91d1d26b3245efc753704",
-"category": "電影",
-"title": "11月高雄市電影館｜放送禁止：一夫三妻",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3PR",
-"start_date": "2026/11/28"
-},
-{
 "uid": "6ad91d1d26b3245efc753705",
 "category": "電影",
 "title": "11月高雄市電影館｜重返巔峰北壁",
@@ -762,16 +690,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3Q5",
-"start_date": "2026/11/28"
-},
-{
-"uid": "6ada767326b3245efc753712",
-"category": "電影",
-"title": "11月高雄市電影館｜你和我的房間這種感覺",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3QC",
-"start_date": "2026/11/28"
+"start_date": "2026/11/29"
 },
 {
 "uid": "6ada767326b3245efc753713",
@@ -780,7 +699,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFE3QJ",
-"start_date": "2026/11/28"
+"start_date": "2026/11/29"
 },
 {
 "uid": "6ada767326b3245efc753714",
@@ -789,7 +708,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFEF32",
-"start_date": "2026/11/28"
+"start_date": "2026/11/29"
 },
 {
 "uid": "6ada767326b3245efc753715",
@@ -798,16 +717,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFEF39",
-"start_date": "2026/11/28"
-},
-{
-"uid": "6ada767326b3245efc753716",
-"category": "電影",
-"title": "11月高雄市電影館｜窗外有藍天 4K經典數位修復",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HFEF3G",
-"start_date": "2026/11/28"
+"start_date": "2026/11/29"
 },
 {
 "uid": "6aeeeff126b3245efc7537a7",
@@ -825,7 +735,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/11/28"
+"start_date": "2026/11/29"
 },
 {
 "uid": "6afc0ec726b3245efc753806",
@@ -1204,15 +1114,6 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
 "start_date": "2026/12/26"
-},
-{
-"uid": "6a18a65226b3243414cccc48",
-"category": "演唱會",
-"title": "【翁倩玉 陽光般的60週年演唱會-時間之歌】",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19E5BI0",
-"start_date": "2026/11/28"
 },
 {
 "uid": "6a6928c526b32427d06042dd",

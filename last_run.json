@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T12:43:31+08:00",
+ "run_at": "2026-11-29T11:44:32+08:00",
  "categories": {
   "音樂": {
    "fetched": 28,
@@ -8,20 +8,20 @@
    "error": "疑似資料不完整：28 筆，基準 468 筆（共試 4 次），沿用上次資料"
   },
   "講座": {
-   "fetched": 68,
-   "baseline": 68,
+   "fetched": 67,
+   "baseline": 67,
    "attempts": 1,
    "error": null
   },
   "電影": {
-   "fetched": 62,
-   "baseline": 62,
+   "fetched": 53,
+   "baseline": 53,
    "attempts": 1,
    "error": null
   },
   "演唱會": {
-   "fetched": 11,
-   "baseline": 11,
+   "fetched": 10,
+   "baseline": 10,
    "attempts": 1,
    "error": null
   }
