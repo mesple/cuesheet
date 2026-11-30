@@ -1,40 +1,7 @@
 {
- "updated": "2026-11-29T11:44:32+08:00",
+ "updated": "2026-11-30T12:12:39+08:00",
  "source": "文化部藝文活動開放資料（政府資料開放授權條款）",
  "events": [
-  {
-   "uid": "6a97065526b32434f43580a0",
-   "title": "Octacelli大提琴重奏電影配樂音樂會",
-   "category": "音樂",
-   "start_date": "2026/11/29",
-   "end_date": "2026/11/29",
-   "organizer": [],
-   "performer": "",
-   "description": "",
-   "image": null,
-   "web": "https://www.opentix.life/program/2086699224608436224",
-   "tickets": "https://www.opentix.life/program/2086699224608436224",
-   "source_site": "OPENTIX兩廳院文化生活",
-   "cities": [
-    "臺北市"
-   ],
-   "shows": [
-    {
-     "time": "2026/11/29 19:30:00",
-     "end_time": "2026/11/29 21:30:00",
-     "venue": "國家兩廳院演奏廳",
-     "address": "臺北市中正區中山南路21-1號",
-     "city": "臺北市",
-     "lat": "25.0367564",
-     "lng": "121.519047",
-     "on_sale": "Y",
-     "price": ""
-    }
-   ],
-   "matched_keywords": [
-    "配樂"
-   ]
-  },
   {
    "uid": "68b5d5f926b32440a8964233",
    "title": "2026風動室內樂團《無限》宮崎駿動畫音樂精選",
