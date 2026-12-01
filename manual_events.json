@@ -231,6 +231,27 @@
     }
    ],
    "internal_note": "12/1 補登。曲目含《戀戀風塵》《戲夢人生》《幻之光》電影配樂。文化部開放資料有此筆但未被 keywords.txt 篩進 events.json，故手動補。時間與場館依衛武營官網。"
+  },
+  {
+   "uid": "manual-tifa-hou-hsiao-hsien-music-2027",
+   "title": "2027TIFA 聲影如詩－侯孝賢的音樂紀行",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://www.opentix.life/event/2107079727252262913",
+   "tickets": "https://www.opentix.life/event/2107079727252262913",
+   "source": "編輯",
+   "source_links": [
+    "https://www.opentix.life/event/2107079727252262913"
+   ],
+   "shows": [
+    {
+     "time": "2027/03/27",
+     "time_tbd": true,
+     "venue": "國家音樂廳",
+     "city": "臺北市"
+    }
+   ],
+   "internal_note": "12/1 編輯補登。主辦：國家兩廳院。演出：S.E.N.S. 神思者、陳明章、臺北市立交響樂團（指揮李哲藝）；導演吳子敬、音樂總監陳建騏。曲目涵蓋《悲情城市》《戀戀風塵》《戲夢人生》《海上花》等。OPENTIX 頁未列開演時間，公布後補上。"
   }
  ]
 }
