@@ -23,7 +23,7 @@
 ## 活動資料
 
 - 每天臺灣時間 07:17 由 GitHub Actions 執行 `fetch_events.py`，抓文化部藝文活動開放資料（音樂、講座、電影、演唱會），依 `keywords.txt` 篩選，結果寫入 `events.json`；執行紀錄在 `last_run.json`，邊緣個案在 `candidates.json`。
-- `manual_events.json`：新聞補漏與編輯補登的場次（民間主辦、未登錄開放資料者）。`note` 會顯示給讀者，只給編輯看的註記寫在 `internal_note`。
+- `manual_events.json`：新聞補漏與編輯補登的場次（民間主辦、未登錄開放資料者）。`note` 會顯示給讀者，只給編輯看的註記寫在 `internal_note`。不寫主辦單位與演出者（2026-12-01 編輯指定）：`organizer` 留空陣列、不加 `performer`，活動頁才會跟其他場次一樣只顯示「類型｜城市・場館」；需要參考的主辦、演出者資訊寫在 `internal_note`。
 - 抓取防護：某類別筆數低於基準 50% 時沿用上次資料；失敗會自動重試。
 - `build_section.py`：把活動資料排成電子報最後一欄的 HTML。例：`python build_section.py events.json 2026-11-16 60 preview.html https://mesple.github.io/cuesheet/event/`
 - 長期展覽（2026-10-27 新增）：在 `manual_events.json` 用 `category: "展覽"` 加 `run`（`start`、`end`、`venue`、`city`），`shows` 留空。電子報與活動頁只列一筆、顯示展期，標「展覽」，不提供加入行事曆。只放在開展的那個月：活動頁列在開展日、該月過完就不列；電子報只放開展後的第一期配樂新訊版（不想放時用 `--skip=uid`）。展覽由編輯手動補登，不抓文化部「展覽」類。
