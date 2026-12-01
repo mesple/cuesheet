@@ -1,6 +1,6 @@
 {
  "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。",
- "updated": "2026-11-01",
+ "updated": "2026-12-01",
  "events": [
   {
    "uid": "manual-mna-twilight-new-moon-2026",
@@ -209,6 +209,31 @@
     }
    ],
    "internal_note": "11/1 新聞補漏補登。只列售票場；11/6 19:30、11/7 14:30、11/8 19:00 為企業場，未列。官網只寫執行單位「灣聲國際股份有限公司」，主辦依樂團名稱填。"
+  },
+  {
+   "uid": "manual-weiwuying-chen-ming-chang-40-2027",
+   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
+   "category": "音樂",
+   "organizer": [
+    "衛武營國家藝術文化中心"
+   ],
+   "performer": "陳明章（主唱、月琴、臺灣明琴）、蕭詩偉、林玲安、鍾成達與弦樂四重奏",
+   "web": "https://www.npac-weiwuying.org/programs/69ddaff6a8a5b20008a9c53f",
+   "tickets": "https://www.opentix.life/event/2085334193336229889",
+   "source": "新聞",
+   "source_links": [
+    "https://www.npac-weiwuying.org/programs/69ddaff6a8a5b20008a9c53f",
+    "https://www.cmcmusic.com.tw/category/show/",
+    "https://today.line.me/tw/v3/article/VxRDmO5"
+   ],
+   "shows": [
+    {
+     "time": "2027/01/01 14:30:00",
+     "venue": "衛武營音樂廳",
+     "city": "高雄市"
+    }
+   ],
+   "internal_note": "12/1 補登。曲目含《戀戀風塵》《戲夢人生》《幻之光》電影配樂。文化部開放資料有此筆但未被 keywords.txt 篩進 events.json，故手動補。時間與場館依衛武營官網。"
   }
  ]
 }
