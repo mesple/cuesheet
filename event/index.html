@@ -215,7 +215,7 @@ async function load(){
   const push = (ev, s) => {
     const t = parseTime(s.time); if (!t) return;
     if (dayKey(t) < todayKey) return;            // 已結束的場次不列
-    if (dayKey(t) > limitKey) return;            // 60 天以後的場次不列
+    if (dayKey(t) > limitKey && !ev.list_early) return;  // 60 天以後的場次不列；manual 標 list_early: true 者提前列出（編輯 2026-12-02 指定）
     const city = s.city || ""; const region = regionOf(city); if (!region) return;
     SHOWS.push({ ev, show: Object.assign({}, s, { _t: t }), city, region, kind: kindOf(ev) });
   };
