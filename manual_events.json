@@ -1,6 +1,6 @@
 {
  "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "events": [
   {
    "uid": "manual-mna-twilight-new-moon-2026",
@@ -252,6 +252,27 @@
     }
    ],
    "internal_note": "12/1 編輯補登。主辦：國家兩廳院。演出：S.E.N.S. 神思者、陳明章、臺北市立交響樂團（指揮李哲藝）；導演吳子敬、音樂總監陳建騏。曲目涵蓋《悲情城市》《戀戀風塵》《戲夢人生》《海上花》等。OPENTIX 頁未列開演時間，公布後補上。",
+   "list_early": true
+  },
+  {
+   "uid": "manual-54ent-frieren-film-concert-2027",
+   "title": "《葬送的芙莉蓮》電影音樂會 Frieren: Beyond Journey's End Film Concert",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://ticket.ibon.com.tw/ActivityInfo/Details/40089",
+   "tickets": "https://ticket.ibon.com.tw/ActivityInfo/Details/40089",
+   "source": "編輯",
+   "source_links": [
+    "https://ticket.ibon.com.tw/ActivityInfo/Details/40089"
+   ],
+   "shows": [
+    {
+     "time": "2027/03/13 14:00:00",
+     "venue": "衛武營歌劇院",
+     "city": "高雄市"
+    }
+   ],
+   "internal_note": "12/3 編輯補登，資料依 ibon 售票頁。世界巡迴台灣場。主辦：凡事策劃 Overarching Ideation、東穹國際音樂 54 Entertainment。作曲家 Evan Call 出席；指揮 Thanapol Setabrahmana，高雄市管樂團、Six Arts Music、高雄室內合唱團；約 120 分鐘。票價 1,977–3,977 元，ibon 紙本票、每筆限購 4 張；輪椅席 12/9 12:00 起受理預購表單。",
    "list_early": true
   }
  ]
