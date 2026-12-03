@@ -1,5 +1,5 @@
 {
- "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。",
+ "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。 電子報搶先預告（2026-12-03 新增）：該筆加 \"newsletter_early\": true，場次全在電子報精簡版 30 天視窗之後時，列在國內活動欄末「搶先預告」；場次進入視窗後自動回到所屬地區。與 list_early（只管活動頁）分開設定。",
  "updated": "2026-12-03",
  "events": [
   {
@@ -274,7 +274,8 @@
    ],
    "internal_note": "12/3 編輯補登，資料依 ibon 售票頁。世界巡迴台灣場。主辦：凡事策劃 Overarching Ideation、東穹國際音樂 54 Entertainment。作曲家 Evan Call 出席；指揮 Thanapol Setabrahmana，高雄市管樂團、Six Arts Music、高雄室內合唱團；約 120 分鐘。票價 1,977–3,977 元，ibon 紙本票、每筆限購 4 張；輪椅席 12/9 12:00 起受理預購表單。",
    "list_early": true,
-   "note": "作曲家 Evan Call 出席"
+   "note": "作曲家 Evan Call 出席",
+   "newsletter_early": true
   }
  ]
 }

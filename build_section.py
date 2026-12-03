@@ -162,6 +162,22 @@ def build_slim(events, issue_date, days=30, per_region=2, pick=None, skip=None):
     return rows, more
 
 
+def build_early(events, issue_date, days=30):
+    """搶先預告（編輯 2026-12-03 指定）：manual_events 標 newsletter_early: true 的節目，
+    場次全部落在精簡版視窗之後時，排在電子報精簡版欄末「搶先預告」；場次進入視窗後自動回到所屬地區。
+    與活動頁的 list_early 分開，list_early 不影響電子報。"""
+    start, end = issue_date, issue_date + timedelta(days=days)
+    out = []
+    for ev in events:
+        if not ev.get("newsletter_early"):
+            continue
+        shows = sorted(((parse(s["time"]), s) for s in ev.get("shows", [])), key=lambda x: x[0] or end)
+        shows = [(t, s) for t, s in shows if t]
+        if shows and all(t >= end for t, _ in shows):
+            out.append((False, ev, shows))
+    return sorted(out, key=lambda r: r[2][0][0])
+
+
 def slim_item_html(first, ev, shows):
     if ev.get("run"):
         return item_html(first, ev, shows)
@@ -229,7 +245,7 @@ def item_html(first, ev, shows):
 </td></tr>"""
 
 
-def section_html(rows, issue_date, days, page_url, slim=False):
+def section_html(rows, issue_date, days, page_url, slim=False, early=None):
     end = issue_date + timedelta(days=days - 1)
     parts = [f"""<!-- 11 TAIWAN EVENTS -->
 <tr><td class="pad" style="padding:24px 28px 4px 28px;">
@@ -256,6 +272,12 @@ def section_html(rows, issue_date, days, page_url, slim=False):
         parts.append(f"""<div style="font-family:{SERIF};font-size:19px;font-weight:700;line-height:1.35;margin:18px 0 4px;color:#28251D;">{name}</div>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">""")
         parts += [(slim_item_html if slim else item_html)(*it) for it in items]
+        parts.append("</table>")
+    if slim and early:
+        parts.append(f"""<div style="font-family:{SERIF};font-size:19px;font-weight:700;line-height:1.35;margin:18px 0 4px;color:#28251D;">搶先預告</div>
+<div style="font-family:{SANS};font-size:12px;line-height:1.6;color:#7A7974;margin-bottom:2px;">稍晚登場、值得提早準備的節目。</div>
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;">""")
+        parts += [slim_item_html(*it) for it in early]
         parts.append("</table>")
     if slim:
         parts.append(f'<div style="margin-top:14px;font-family:{SANS};font-size:15px;font-weight:700;line-height:1.6;"><a href="{page_url}" style="color:#01696F;text-decoration:none;">到線上版看更多精彩節目 →</a></div>')
@@ -299,14 +321,17 @@ if __name__ == "__main__":
     page = sys.argv[5] if len(sys.argv) > 5 else "https://mesple.github.io/cuesheet/event/"
     if slim:
         rows, more = build_slim(events, issue_date, days, pick=pick, skip=skip)
+        early = build_early(events, issue_date, days)
+        print("搶先預告:", [e[1]["title"] for e in early])
         dropped = []
         print("未選入的節目（可用 --pick=uid,... 換上；--skip=uid,... 拿掉）：")
         for reg, lst in more.items():
             for uid, title, d in lst:
                 print(f"  {reg} {d} {title} [{uid}]")
     else:
+        early = None
         rows, dropped = build(events, issue_date, days)
-    sec = section_html(rows, issue_date, days, page, slim=slim)
+    sec = section_html(rows, issue_date, days, page, slim=slim, early=early)
     open(out, "w", encoding="utf-8").write(preview_page(sec))
     open(out.replace(".html", "_section.html"), "w", encoding="utf-8").write(sec)
     print("kept:", {k: len(v) for k, v in rows.items()})

@@ -414,7 +414,8 @@ def events(issue):
     for reg, lst in more.items():
         for uid, title, md in lst:
             print(f"  未選入：{reg} {md} {title} [{uid}]")
-    return bs.section_html(rows, d, 30, SITE + "event/", slim=True)
+    early = bs.build_early(evs, d, 30)  # manual_events 標 newsletter_early 的節目（編輯 2026-12-03 指定）
+    return bs.section_html(rows, d, 30, SITE + "event/", slim=True, early=early)
 
 
 SUBSCRIBE_URL = "https://preview.mailerlite.io/forms/2740876/202321965174752394/share"
