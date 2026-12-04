@@ -35,6 +35,12 @@
    ],
    "imdb": []
   },
+  "andrew-bird": {
+   "display": "Andrew Bird",
+   "name": "Andrew Bird",
+   "aliases": [],
+   "imdb": []
+  },
   "anna-meredith": {
    "display": "Anna Meredith",
    "name": "Anna Meredith",
@@ -54,6 +60,12 @@
   "ari-balouzian": {
    "display": "Ari Balouzian",
    "name": "Ari Balouzian",
+   "aliases": [],
+   "imdb": []
+  },
+  "ariel-marx": {
+   "display": "Ariel Marx",
+   "name": "Ariel Marx",
    "aliases": [],
    "imdb": []
   },
@@ -101,6 +113,20 @@
    "aliases": [],
    "imdb": []
   },
+  "bernardo-bonezzi": {
+   "display": "Bernardo Bonezzi",
+   "name": "Bernardo Bonezzi",
+   "aliases": [
+    "Bonezzi"
+   ],
+   "imdb": []
+  },
+  "bill-brown": {
+   "display": "Bill Brown",
+   "name": "Bill Brown",
+   "aliases": [],
+   "imdb": []
+  },
   "brandon-roberts": {
    "display": "Brandon Roberts",
    "name": "Brandon Roberts",
@@ -127,6 +153,22 @@
    "aliases": [],
    "imdb": []
   },
+  "christopher-spelman": {
+   "display": "Christopher Spelman",
+   "name": "Christopher Spelman",
+   "aliases": [
+    "Spelman"
+   ],
+   "imdb": []
+  },
+  "cliff-eidelman": {
+   "display": "Cliff Eidelman",
+   "name": "Cliff Eidelman",
+   "aliases": [
+    "Eidelman"
+   ],
+   "imdb": []
+  },
   "cosmo-sheldrake": {
    "display": "Cosmo Sheldrake",
    "name": "Cosmo Sheldrake",
@@ -134,6 +176,12 @@
    "imdb": [
     "nm5117478"
    ]
+  },
+  "dan-levy": {
+   "display": "Dan Levy",
+   "name": "Dan Levy",
+   "aliases": [],
+   "imdb": []
   },
   "daniel-pemberton": {
    "display": "Daniel Pemberton",
@@ -145,6 +193,14 @@
    "display": "Daniel Rojas",
    "name": "Daniel Rojas",
    "aliases": [],
+   "imdb": []
+  },
+  "danny-elfman": {
+   "display": "Danny Elfman",
+   "name": "Danny Elfman",
+   "aliases": [
+    "Elfman"
+   ],
    "imdb": []
   },
   "dario-marianelli": {
@@ -161,9 +217,21 @@
    "aliases": [],
    "imdb": []
   },
+  "david-arnold": {
+   "display": "David Arnold",
+   "name": "David Arnold",
+   "aliases": [],
+   "imdb": []
+  },
   "david-fleming": {
    "display": "David Fleming",
    "name": "David Fleming",
+   "aliases": [],
+   "imdb": []
+  },
+  "david-porter": {
+   "display": "David Porter",
+   "name": "David Porter",
    "aliases": [],
    "imdb": []
   },
@@ -185,6 +253,28 @@
    "aliases": [],
    "imdb": []
   },
+  "diego-navarro": {
+   "display": "Diego Navarro",
+   "name": "Diego Navarro",
+   "aliases": [],
+   "imdb": []
+  },
+  "dimitri-tiomkin": {
+   "display": "Dimitri Tiomkin",
+   "name": "Dimitri Tiomkin",
+   "aliases": [
+    "Tiomkin"
+   ],
+   "imdb": []
+  },
+  "dominic-lewis": {
+   "display": "Dominic Lewis",
+   "name": "Dominic Lewis",
+   "aliases": [
+    "Dom Lewis"
+   ],
+   "imdb": []
+  },
   "duncan-sheik": {
    "display": "Duncan Sheik",
    "name": "Duncan Sheik",
@@ -202,6 +292,15 @@
    "name": "Ennio Morricone",
    "aliases": [
     "Morricone"
+   ],
+   "imdb": []
+  },
+  "eric-demarsan": {
+   "display": "Éric Demarsan",
+   "name": "Éric Demarsan",
+   "aliases": [
+    "Demarsan",
+    "Eric Demarsan"
    ],
    "imdb": []
   },
@@ -251,6 +350,14 @@
    "display": "高小陽",
    "name": "",
    "aliases": [],
+   "imdb": []
+  },
+  "gary-lionelli": {
+   "display": "Gary Lionelli",
+   "name": "Gary Lionelli",
+   "aliases": [
+    "Lionelli"
+   ],
    "imdb": []
   },
   "george-fenton": {
@@ -331,6 +438,12 @@
    "aliases": [
     "Jackman"
    ],
+   "imdb": []
+  },
+  "himi": {
+   "display": "HIMI",
+   "name": "HIMI",
+   "aliases": [],
    "imdb": []
   },
   "ho-chien-liang": {
@@ -431,9 +544,23 @@
    "aliases": [],
    "imdb": []
   },
+  "john-debney": {
+   "display": "John Debney",
+   "name": "John Debney",
+   "aliases": [
+    "Debney"
+   ],
+   "imdb": []
+  },
   "john-gurtler": {
    "display": "John Gürtler",
    "name": "John Gürtler",
+   "aliases": [],
+   "imdb": []
+  },
+  "john-morris": {
+   "display": "John Morris",
+   "name": "John Morris",
    "aliases": [],
    "imdb": []
   },
@@ -525,9 +652,23 @@
    "aliases": [],
    "imdb": []
   },
+  "lee-holdridge": {
+   "display": "Lee Holdridge",
+   "name": "Lee Holdridge",
+   "aliases": [
+    "Holdridge"
+   ],
+   "imdb": []
+  },
   "leo-birenberg": {
    "display": "Leo Birenberg",
    "name": "Leo Birenberg",
+   "aliases": [],
+   "imdb": []
+  },
+  "leopold-ross": {
+   "display": "Leopold Ross",
+   "name": "Leopold Ross",
    "aliases": [],
    "imdb": []
   },
@@ -560,6 +701,14 @@
    "aliases": [],
    "imdb": []
   },
+  "lorne-balfe": {
+   "display": "Lorne Balfe",
+   "name": "Lorne Balfe",
+   "aliases": [
+    "Balfe"
+   ],
+   "imdb": []
+  },
   "ludwig-goransson": {
    "display": "Ludwig Göransson",
    "name": "Ludwig Göransson",
@@ -572,6 +721,14 @@
    "display": "Lukas Frank",
    "name": "Lukas Frank",
    "aliases": [],
+   "imdb": []
+  },
+  "lukasz-targosz": {
+   "display": "Łukasz Targosz",
+   "name": "Łukasz Targosz",
+   "aliases": [
+    "Targosz"
+   ],
    "imdb": []
   },
   "marcelo-zarvos": {
@@ -634,6 +791,14 @@
    ],
    "imdb": []
   },
+  "michael-convertino": {
+   "display": "Michael Convertino",
+   "name": "Michael Convertino",
+   "aliases": [
+    "Convertino"
+   ],
+   "imdb": []
+  },
   "michael-giacchino": {
    "display": "Michael Giacchino",
    "name": "Michael Giacchino",
@@ -668,6 +833,12 @@
    "aliases": [],
    "imdb": []
   },
+  "mick-giacchino": {
+   "display": "Mick Giacchino",
+   "name": "Mick Giacchino",
+   "aliases": [],
+   "imdb": []
+  },
   "murray-gold": {
    "display": "Murray Gold",
    "name": "Murray Gold",
@@ -678,6 +849,14 @@
    "display": "Nami Melumad",
    "name": "Nami Melumad",
    "aliases": [],
+   "imdb": []
+  },
+  "naoki-sato": {
+   "display": "佐藤直紀",
+   "name": "Naoki Sato",
+   "aliases": [
+    "佐藤直紀"
+   ],
    "imdb": []
   },
   "nick-glennie-smith": {
@@ -730,6 +909,14 @@
    "display": "Philippe Rombi",
    "name": "Philippe Rombi",
    "aliases": [],
+   "imdb": []
+  },
+  "philippe-sarde": {
+   "display": "Philippe Sarde",
+   "name": "Philippe Sarde",
+   "aliases": [
+    "Sarde"
+   ],
    "imdb": []
   },
   "pinar-toprak": {
@@ -809,6 +996,14 @@
    "aliases": [],
    "imdb": []
   },
+  "simon-franglen": {
+   "display": "Simon Franglen",
+   "name": "Simon Franglen",
+   "aliases": [
+    "Franglen"
+   ],
+   "imdb": []
+  },
   "simon-rhodes": {
    "display": "Simon Rhodes",
    "name": "Simon Rhodes",
@@ -819,6 +1014,12 @@
   "singeetam-srinivasa-rao": {
    "display": "Singeetam Srinivasa Rao",
    "name": "Singeetam Srinivasa Rao",
+   "aliases": [],
+   "imdb": []
+  },
+  "stefan-gregory": {
+   "display": "Stefan Gregory",
+   "name": "Stefan Gregory",
    "aliases": [],
    "imdb": []
   },
@@ -837,6 +1038,12 @@
   "the-newton-brothers": {
    "display": "The Newton Brothers",
    "name": "The Newton Brothers",
+   "aliases": [],
+   "imdb": []
+  },
+  "theodore-shapiro": {
+   "display": "Theodore Shapiro",
+   "name": "Theodore Shapiro",
    "aliases": [],
    "imdb": []
   },
@@ -914,6 +1121,14 @@
    "display": "Zach Robinson",
    "name": "Zach Robinson",
    "aliases": [],
+   "imdb": []
+  },
+  "zbigniew-preisner": {
+   "display": "Zbigniew Preisner",
+   "name": "Zbigniew Preisner",
+   "aliases": [
+    "Preisner"
+   ],
    "imdb": []
   }
  }
