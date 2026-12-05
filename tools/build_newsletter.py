@@ -269,7 +269,7 @@ def interviews(items, tpl=False):
         elif m:
             link = m.get("link") or it.get("spotify") or "#"
             # 作曲家照片：標攝影／出處；專輯封面（Spotify）：點圖聽（編輯 2026-11-05：文字／podcast 專訪放作曲家照片）
-            lab = "點圖到 Spotify 聽｜圖片來源：Spotify" if m.get("hosting") == "spotify" else f"圖片來源：{esc(img_credit(m) or m.get('caption', ''))}"
+            lab = "點圖到 Spotify 聽｜圖片來源：Spotify" if m.get("hosting") == "spotify" else "圖片來源：" + (a(m["credit_url"], esc(img_credit(m))) if m.get("credit_url") and img_credit(m) else esc(img_credit(m) or m.get('caption', '')))
             media = (f'<a href="{esc(link)}"><img src="{esc(m["url"])}" alt="{esc(it["title"])}" width="{W["interview_cover"]}" style="display:block;width:100%;max-width:{W["interview_cover"]}px;height:auto;border:1px solid {C["frame"]};"></a>'
                      + caption(f"{TRI_G}{lab}" if "Spotify 聽" in lab else lab))
         else:
