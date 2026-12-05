@@ -609,14 +609,19 @@ def main():
         else:
             filters = ""
             if t == "新聞":
-                tags = [x for x in ("獎項", "音樂活動", "新案", "新片", "其他") if any(x in it.get("tags", []) for it in rows)]
+                # 篩選順序：獎項、音樂活動、新案、新片、訃聞、其他（編輯 2026-12-05 指定：訃聞與其他對調）
+                tags = [x for x in ("獎項", "音樂活動", "新案", "新片") if any(x in it.get("tags", []) for it in rows)]
+                other = any("其他" in it.get("tags", []) for it in rows)
                 filters = '<div class="filters"><button type="button" data-tag="" aria-pressed="true">全部</button>' + "".join(
-                    f'<button type="button" data-tag="{x}" aria-pressed="false">{x}</button>' for x in tags) + '<a class="fl" href="../obituaries/">訃聞</a></div>'
+                    f'<button type="button" data-tag="{x}" aria-pressed="false">{x}</button>' for x in tags) + '<a class="fl" href="../obituaries/">訃聞</a>' + (
+                    '<button type="button" data-tag="其他" aria-pressed="false">其他</button>' if other else "") + '</div>'
             if t == "訃聞":
                 # 訃聞放在「新聞」底下當篩選（編輯 2026-11-05 指定）：選單亮「新聞」，篩選列與新聞頁相同、「訃聞」為選取狀態
-                ntags = [x for x in ("獎項", "音樂活動", "新案", "新片", "其他") if any(x in it.get("tags", []) for it in shown if it["type"] == "新聞")]
+                ntags = [x for x in ("獎項", "音樂活動", "新案", "新片") if any(x in it.get("tags", []) for it in shown if it["type"] == "新聞")]
+                nother = any("其他" in it.get("tags", []) for it in shown if it["type"] == "新聞")
                 filters = ('<div class="filters"><a class="fl" href="../news/">全部</a>' + "".join(f'<a class="fl" href="../news/?tag={x}">{x}</a>' for x in ntags)
-                           + '<a class="fl on" href="./" aria-current="page">訃聞</a></div>')
+                           + '<a class="fl on" href="./" aria-current="page">訃聞</a>'
+                           + ('<a class="fl" href="../news/?tag=其他">其他</a>' if nother else "") + '</div>')
             if t == "發行":
                 # 唱片架置頂：issues/*.json 的 releases_first 依序排最前（編輯 2026-10-31 指定）
                 rows = releases_order(rows)
