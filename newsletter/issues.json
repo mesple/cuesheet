@@ -46,6 +46,18 @@
       "image": "images/2026-11/fmp_feature_2026-11-news.jpg",
       "cover": "images/2026-11/fmp_feature_2026-11-news.jpg",
       "cover_credit": "圖片：Gemini 生成"
+    },
+    {
+      "slug": "2026-12-collector",
+      "label": "2026 年 12 月號 · 深度聆聽版",
+      "date": "2026-12-05",
+      "title": "聲音也有經典傳承",
+      "special": false,
+      "editor_note": "經典仍在傳承，《銀翼殺手》從 2019 演到 2099；哥吉拉持續 72 年進化，仍揮不去戰爭創傷；Mick Giacchino 接下漫威《幻視任務》，猜猜他是誰的兒子。重磅點評、唱片架吹起懷舊風，《英倫情人》、《伴我一世情》、《亡友安魂曲》現場版、10 週年到 40 週年作品相繼上架。趕快打開你的串流音樂！",
+      "edition": "collector",
+      "image": "images/2026-12/cue-2026-12-feature-relay.jpg",
+      "cover": "images/2026-12/cue-2026-12-feature-relay.jpg",
+      "cover_credit": "圖片：Gemini 生成"
     }
   ]
 }

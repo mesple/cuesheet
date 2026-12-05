@@ -1,0 +1,112 @@
+{
+ "issue": "2026-12-collector",
+ "label": "2026 年 12 月號 · 深度聆聽版",
+ "edition": "collector",
+ "kicker": "FILM MUSIC NEWSLETTER · DECEMBER 2026 · 深度聆聽版",
+ "date": "2026-12-05",
+ "editor_note": "經典仍在傳承，《銀翼殺手》從 2019 演到 2099；哥吉拉持續 72 年進化，仍揮不去戰爭創傷；Mick Giacchino 接下漫威《幻視任務》，猜猜他是誰的兒子。重磅點評、唱片架吹起懷舊風，《英倫情人》、《伴我一世情》、《亡友安魂曲》現場版、10 週年到 40 週年作品相繼上架。趕快打開你的串流音樂！",
+ "feature": [
+  "2026-12-000"
+ ],
+ "sections": [
+  {
+   "section": "本期專題",
+   "items": [
+    "2026-12-000"
+   ]
+  },
+  {
+   "section": "重磅點評",
+   "items": [
+    "2026-12-001",
+    "2026-12-002",
+    "2026-12-004",
+    "2026-12-005",
+    "2026-12-007",
+    "2026-12-008",
+    "2026-12-047",
+    "2026-12-048",
+    "2026-12-042"
+   ]
+  },
+  {
+   "section": "唱片架",
+   "items": [
+    "2026-12-010",
+    "2026-12-041",
+    "2026-12-011",
+    "2026-12-012",
+    "2026-12-013",
+    "2026-12-014",
+    "2026-12-015",
+    "2026-12-039",
+    "2026-12-016",
+    "2026-12-017",
+    "2026-12-018",
+    "2026-12-019",
+    "2026-12-020",
+    "2026-12-021",
+    "2026-12-043",
+    "2026-12-049",
+    "2026-12-023",
+    "2026-12-024",
+    "2026-12-025",
+    "2026-12-026"
+   ]
+  },
+  {
+   "section": "精選試聽",
+   "items": [
+    "2026-12-027",
+    "2026-12-028",
+    "2026-12-029",
+    "2026-12-030",
+    "2026-12-031",
+    "2026-12-032"
+   ]
+  },
+  {
+   "section": "作曲家專訪",
+   "items": [
+    "2026-12-045",
+    "2026-12-050",
+    "2026-12-040",
+    "2026-12-044",
+    "2026-12-046",
+    "2026-12-036",
+    "2026-12-038"
+   ]
+  }
+ ],
+ "weekend": {
+  "playlist_text": "先放 Gabriel Yared 的《英倫情人》，讓片頭的匈牙利民謠與〈I'll Always Go Back to That Church〉的揚琴把你帶進沙漠與回憶；接著換 Stefan Gregory 的《Elsinore》，從〈Call to Stage〉走上國家劇院的舞台，再讓〈Flights of Angels〉的合唱送你下台；最後用何國杰的《滄海琴聲》收尾，聽〈Sunset Sonata〉那五個像嘆息的音。三張專輯，一個關於渴望、舞台與告別的週末。",
+  "next": [
+   "12/7 《洛基》擴充版（Bill Conti，Intrada；FSM 論壇轉述 Intrada 公告，12 月中出貨，五十週年）",
+   "12/11 《The Debut》（Emile Mosseri 配樂、Jesse Eisenberg 歌曲，A24 Music）",
+   "12/11 《In Waves》（Oklou & Rob，True Panther／Atlantic Records）",
+   "12/11 《Rose》（Tara Nome Doyle，FatCat Records）",
+   "12/18 《沙丘：第三部》（Hans Zimmer，WaterTower Music）",
+   "12/25 《Artificial》（Damon Albarn，Milan Records）",
+   "12/25 《Coward》（Valentin Hadjadj，Milan Records）",
+   "12/25 《Jumanji: Open World》（Henry Jackman，Milan Records／Sony Classical）",
+   "12/25 《Werwulf》（Robin Carolan，Back Lot Music／Sacred Bones Records）",
+   "1/8 《Wildwood》CD 與雙黑膠（Dario Marianelli，Decca Records）"
+  ]
+ },
+ "html": "newsletter/2026-12-collector/index.html",
+ "note": "12 月號深度聆聽版第二版：電子報由 tools/build_newsletter.py 從本檔與 items/2026-12-collector.json 產生。本期專題待編輯選定。",
+ "home_reviews": [
+  "web-2026-001",
+  "2026-12-007",
+  "2026-12-008",
+  "2026-12-001"
+ ],
+ "releases_first": [
+  "2026-12-010",
+  "2026-12-017",
+  "2026-12-026",
+  "2026-12-025"
+ ],
+ "sources_footer": "Movie Music UK、Movie Wave、maintitles、Soundtrack-Universe、Reel Music、MundoBSO、Film Music Reporter、FSM 論壇、Music Box Records、Quartet Records、Intrada、On the Score、YouTube（Film Music Institute）、Motion Picture Association（The Credits）、Den of Geek、Awards Heaven、UnderScores、SilverStreak、Soundtracking with Edith Bowman、The Irish News（PA）、BBC Radio 4、YouTube（各官方與 Topic 頻道）、Spotify（專輯封面與收聽連結）。",
+ "cutoff": "2026 年 12 月 3 日（臺北時間）。"
+}
