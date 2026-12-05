@@ -215,15 +215,17 @@
     }
    ],
    "web": true,
-   "internal_note": "Spotify 只找到《The English Patient (The Demo's)》，版本不符，封面列圖片清單",
+   "internal_note": "Spotify 原版（Original Soundtrack Recording）2zwrUZpCMl93PAPhydYBkw，12/5 以瀏覽器查到（搜尋工具查無）；封面沿用編輯提供的 Fantasy Records 版",
    "media": [
     {
      "kind": "image",
      "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-english-patient.jpg",
      "caption": "專輯封面",
-     "credit": "Fantasy Records"
+     "credit": "Fantasy Records",
+     "link": "https://open.spotify.com/album/2zwrUZpCMl93PAPhydYBkw"
     }
-   ]
+   ],
+   "spotify": "https://open.spotify.com/album/2zwrUZpCMl93PAPhydYBkw"
   },
   {
    "id": "2026-12-008",
