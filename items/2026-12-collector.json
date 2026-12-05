@@ -8,8 +8,8 @@
    "region": "全球",
    "date": "2026-12-05",
    "title": "聲音也有經典傳承",
-   "summary": "《Blade Runner 2099》《哥吉拉-0.0》《VisionQuest》三位作曲家，各自怎麼接住前人太有名的聲音。",
-   "teaser": "Leopold Ross、佐藤直紀、Mick Giacchino：一個往外長枝，一個退回克制，一個在父親的錄音室長大後寫自己的。",
+   "summary": "Leopold Ross、佐藤直紀、Mick Giacchino 分別接下《Blade Runner 2099》《哥吉拉-0.0》《幻視任務》，各自交出接棒的答案。",
+   "teaser": "《銀翼殺手》《哥吉拉》到漫威宇宙，三位作曲家接下前人太有名的聲音：照抄是模仿，全推翻又像背叛，他們怎麼選？",
    "body": "續集、前傳、影集，電影工業總愛把經典一說再說，配樂也得跟著接棒。前人的聲音太有名，照抄只是模仿，全部推翻對粉絲又像是背叛。3 位接棒作曲家各自交出了答案。\n\n范吉利斯（Vangelis）1982 年的《銀翼殺手》（Blade Runner），創造出標誌性的 Cyberpunk 音響，2017 年的《Blade Runner 2049》則有 Hans Zimmer 與 Benjamin Wallfisch 創造出更清冷、工業感的肅殺之聲。11 月 25 日在 Prime Video 首播的影集《Blade Runner 2099》，找來《幕府將軍》作曲家 Leopold Ross 擔綱配樂。他把配樂形容成一棵家族樹，先聽得見 3 位前輩的 DNA，再往外長出自己的枝幹。他保留 Vangelis 經典的 Yamaha CS-80 合成器音響，旋律與和聲卻全部自創；延續 Vangelis「用當代最尖端器材」的精神，向 SOMA Laboratory 要來還沒上市的合成器原型 Flux，在空中移動磁鐵發聲，做出複製人 Olwen 的聲音。人類那一方則交給薩克斯風，聽得見呼吸。Ross 還刻意模糊兩邊的界線，要人猜測「那是像薩克斯風的合成器，還是像合成器的薩克斯風？」\n\n佐藤直紀的《哥吉拉-0.0》則是接伊福部昭，還有他自己的《哥吉拉-1.0》。評論對這次的表現看法分歧：maintitles 認為格局更大、配器更細，前作是傑作，這部也是；Soundtrack-Universe 則嫌前作的主題幾乎原封不動搬過來，每首都是同一套慢慢漸強，是一次令人失望的倒退，只推〈Eclipse〉〈Fortitude〉〈Narukami〉。精彩內容，詳見本期作曲家專訪。\n\n第三個接棒是父子傳承。接下漫威《幻視任務》（VisionQuest）配樂的 Mick Giacchino，是 Michael Giacchino 的兒子。他自述小時候常被父親帶進錄音室，「總是問隔天能不能再來」。如今他為《幻視任務》作曲，堅持每個音都由真人演奏，也借用極簡主義大師 Steve Reich 的《Different Trains》，描述晶片處理資訊的節奏，劇中那段像 1960 年代百貨公司的輕音樂，乾脆直接授權 Henry Mancini 的〈Mr. Lucky〉，因為「我寫不出更好的。」影評網站 Reel Music 也注意到，《汪達幻視》（WandaVision）系列裡 Wanda 的愛情主題在《幻視任務》回來了，並稱它為漫威音樂宇宙添上成熟的一筆。\n\n你聽續集配樂時，比較喜歡作曲家打掉重練，還是賦予往日情懷？\n\n## 三位作曲家怎麼接棒\n\n| 作品 | 接誰的棒、怎麼接 |\n|---|---|\n| 《Blade Runner 2099》 | 接 Vangelis、Hans Zimmer 與 Benjamin Wallfisch。保留 Yamaha CS-80，旋律和聲自創；用合成器原型 Flux 與薩克斯風劃分複製人與人類。 |\n| 《哥吉拉-0.0》 | 接伊福部昭，也接自己的《哥吉拉-1.0》。評論褒貶不一：maintitles 稱格局更大、配器更細，Soundtrack-Universe 嫌主題照搬、是一次倒退。 |\n| 《幻視任務》 | 接父親 Michael Giacchino 與《WandaVision》系列。全部真人演奏，借 Steve Reich 的頑固音型寫數位世界，Wanda 的愛情主題回歸。 |",
    "composers": [
     "leopold-ross",
@@ -924,10 +924,9 @@
    "media": [
     {
      "kind": "image",
-     "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fee408415147b9c30206ce09",
-     "caption": "專輯封面",
-     "link": "https://open.spotify.com/album/7qXmmcEPnHbjgRnBoxcqiS",
-     "hosting": "spotify"
+     "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-andrew-bird.jpg",
+     "caption": "Andrew Bird",
+     "credit": "Wikipedia"
     }
    ],
    "teaser": "Andrew Bird 談《I Play Rocky》的歌曲：同一個房間現場錄成的粗混，剛好帶著 1970 年代費城的靈魂爵士味。",
@@ -963,10 +962,9 @@
    "media": [
     {
      "kind": "image",
-     "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f094dadecc12b41522c53ef",
-     "caption": "專輯封面",
-     "link": "https://open.spotify.com/album/0K3VFgeCSeUuQSGIftNUJn",
-     "hosting": "spotify"
+     "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-max-richter.jpg",
+     "caption": "Max Richter",
+     "credit": "Ian West/PA"
     }
    ],
    "teaser": "Max Richter 上《荒島唱片》：把 AI 用在人的創作上，是誤解了創作的本質。",
@@ -1029,10 +1027,9 @@
    "media": [
     {
      "kind": "image",
-     "url": "https://i.scdn.co/image/ab67616d00001e02386bb0988c7e5707d90f4f59",
-     "caption": "專輯封面",
-     "link": "https://open.spotify.com/album/47Kmv7voPLipz2zbyD8v84",
-     "hosting": "spotify"
+     "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-daniel-pemberton.jpg",
+     "caption": "Daniel Pemberton",
+     "credit": "IMDb"
     }
    ],
    "web": true,
