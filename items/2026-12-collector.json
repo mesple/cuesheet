@@ -476,13 +476,16 @@
      "kind": "image",
      "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-wildwood-deluxe.jpg",
      "caption": "專輯封面",
-     "credit": "Decca Records"
+     "credit": "Decca Records",
+     "link": "https://open.spotify.com/album/2VAHitwXn3oDyu0pPvLxte"
     }
    ],
    "composers": [
     "dario-marianelli"
    ],
-   "date": "2026-11-30"
+   "date": "2026-11-30",
+   "spotify": "https://open.spotify.com/album/2VAHitwXn3oDyu0pPvLxte",
+   "internal_note": "Spotify 連結由編輯 12/5 提供"
   },
   {
    "id": "2026-12-017",
@@ -648,13 +651,16 @@
      "kind": "image",
      "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-tanger-blues.jpg",
      "caption": "專輯封面",
-     "credit": "Music Box Records"
+     "credit": "Music Box Records",
+     "link": "https://open.spotify.com/album/4KnYBvsPWrAhmEXWGAE1XS"
     }
    ],
    "composers": [
     "eric-demarsan"
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "spotify": "https://open.spotify.com/album/4KnYBvsPWrAhmEXWGAE1XS",
+   "internal_note": "Spotify 連結由編輯 12/5 提供"
   },
   {
    "id": "2026-12-024",
@@ -712,13 +718,16 @@
      "kind": "image",
      "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-succedera-questa-notte.jpg",
      "caption": "專輯封面",
-     "credit": "Quartet Records"
+     "credit": "Quartet Records",
+     "link": "https://open.spotify.com/album/5c5g3EUYKzxtnfucGl7fPT"
     }
    ],
    "composers": [
     "alberto-iglesias"
    ],
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "spotify": "https://open.spotify.com/album/5c5g3EUYKzxtnfucGl7fPT",
+   "internal_note": "Spotify 連結由編輯 12/5 提供"
   },
   {
    "id": "2026-12-026",
@@ -1365,7 +1374,8 @@
     }
    ],
    "web": true,
-   "internal_note": "編輯 12/5 指定獨立收入作曲家專訪，內文為編輯撰寫；編制數字依編輯指示改為「大幅擴編低音聲部」（逐字稿數字與 maintitles 不一致）。插圖為編輯以 Gemini 生成。專題「接棒」的佐藤段落已縮短，不再重複訪談細節"
+   "internal_note": "編輯 12/5 指定獨立收入作曲家專訪，內文為編輯撰寫；編制數字依編輯指示改為「大幅擴編低音聲部」（逐字稿數字與 maintitles 不一致）。插圖為編輯以 Gemini 生成。專題「接棒」的佐藤段落已縮短，不再重複訪談細節；Spotify 連結由編輯 12/5 提供",
+   "spotify": "https://open.spotify.com/album/6tg9Qofe4L213rZ9oiIftC"
   }
  ]
 }
