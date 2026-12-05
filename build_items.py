@@ -18,7 +18,7 @@ from html import escape
 
 import markdown
 
-from build_pages import CSS, SITE, page
+from build_pages import CSS, SITE, SUBSCRIBE_URL, page
 
 TYPES = [  # 類型, 網址代號, 英文, 說明
     ("新聞", "news", "News", "新案、獎項、音樂活動與新片消息"),
@@ -34,6 +34,8 @@ SLUG = {t: s for t, s, _, _ in TYPES}
 COLUMN = {"新聞": "新聞", "樂評": "樂評", "發行": "唱片架", "訪談": "訪談", "試聽": "精選試聽", "訃聞": "訃聞", "社群": "社群雷達"}
 
 EXTRA_CSS = """
+.subline{margin:28px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:15px;line-height:1.7;color:var(--muted)}
+.subline a{color:var(--teal);font-weight:700;margin-left:4px;white-space:nowrap}
 .crumb{font-size:13px;color:var(--muted);margin:22px 0 0}
 .crumb a{color:var(--soft);text-decoration:none}
 .crumb a:hover{color:var(--teal)}
@@ -287,6 +289,17 @@ def issue_label(labels, slug):
     return labels.get(slug, {}).get("label", slug)
 
 
+
+def subscribe_line(it):
+    """單則頁文末固定的訂閱連結（編輯 2026-12-05 指定）：連到 MailerLite 訂閱表單頁，與彈窗分開統計來源。"""
+    if it["type"] in ("新聞", "訃聞", "社群"):
+        hint = "每月 20 日的配樂新訊版有更多新案、獎項與全台活動"
+    else:
+        hint = "每月 5 日的深度聆聽版有更多樂評、新唱片與作曲家專訪"
+    return (f'<p class="subline">喜歡這篇？{hint}。'
+            f'<a href="{escape(SUBSCRIBE_URL)}" target="_blank" rel="noopener">免費訂閱 Cue Sheet →</a></p>')
+
+
 def item_page(it, by_id, composers, labels, features):
     title = it["title"]
     codes = it.get("composers", [])
@@ -362,6 +375,7 @@ def item_page(it, by_id, composers, labels, features):
 {body}
 {more_media}
 {"".join(boxes)}
+{subscribe_line(it)}
 </article>
 {rel_html}"""
     desc = summary if len(summary) <= 120 else summary[:118] + "…"
