@@ -91,8 +91,7 @@
    "12/25 《Jumanji: Open World》（Henry Jackman，Milan Records／Sony Classical）",
    "12/25 《Werwulf》（Robin Carolan，Back Lot Music／Sacred Bones Records）",
    "1/8 《Wildwood》CD 與雙黑膠（Dario Marianelli，Decca Records）"
-  ],
-  "next_title": "接下來..."
+  ]
  },
  "html": "newsletter/2026-12-collector/index.html",
  "note": "12 月號深度聆聽版第二版：電子報由 tools/build_newsletter.py 從本檔與 items/2026-12-collector.json 產生。本期專題待編輯選定。",

@@ -393,10 +393,10 @@ def memoriam(items, briefs, tpl=False):
 
 def weekend(w):
     play = w.get("playlist_text") or "本週末播放清單待編輯撰寫"
-    nxt = "<br>".join("· " + esc(x) for x in w.get("next", []))  # 小標預設「下月預告」，issues 的 weekend.next_title 可改
+    nxt = "<br>".join("· " + esc(x) for x in w.get("next", []))  # 小標預設「接下來」（寄出日到下一期之間的事件），issues 的 weekend.next_title 可改
     return row(f'<div style="background:{C["dark_bg"]};color:{C["dark_title"]};padding:20px;"><div style="font-size:16px;font-weight:700;margin-bottom:6px;color:{C["dark_title"]};">本週末播放清單</div>'
                f'<div style="font-size:15px;line-height:1.8;color:{C["dark_text"]};">{inline(play)}</div></div>'
-               f'<div style="background:{C["teal_bg"]};color:{C["teal_title"]};padding:20px;margin-top:10px;"><div style="font-size:16px;font-weight:700;margin-bottom:6px;color:{C["teal_title"]};">{esc(w.get("next_title") or "下月預告")}</div>'
+               f'<div style="background:{C["teal_bg"]};color:{C["teal_title"]};padding:20px;margin-top:10px;"><div style="font-size:16px;font-weight:700;margin-bottom:6px;color:{C["teal_title"]};">{esc(w.get("next_title") or "接下來")}</div>'
                f'<div style="font-size:15px;line-height:1.8;color:{C["teal_text"]};">{nxt}</div></div>')
 
 
