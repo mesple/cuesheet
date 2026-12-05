@@ -1320,15 +1320,17 @@
     }
    ],
    "web": true,
-   "internal_note": "編輯 12/4 確認屬本刊範圍；樂評未選入重磅點評，依規則以唱片架格式收錄。Spotify 搜尋工具只查到 1998 年原版，現場版查無；封面由編輯 12/4 提供",
+   "internal_note": "編輯 12/4 確認屬本刊範圍；樂評未選入重磅點評，依規則以唱片架格式收錄。Spotify 搜尋工具只查到 1998 年原版，現場版查無；封面由編輯 12/4 提供；Spotify 連結由編輯 12/5 提供",
    "media": [
     {
      "kind": "image",
      "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-preisner-requiem-live.jpg",
      "caption": "專輯封面",
-     "credit": "Preisner Productions"
+     "credit": "Preisner Productions",
+     "link": "https://open.spotify.com/album/1o0WKNy0AK6qQVOEglpR6h"
     }
-   ]
+   ],
+   "spotify": "https://open.spotify.com/album/1o0WKNy0AK6qQVOEglpR6h"
   },
   {
    "id": "2026-12-050",
