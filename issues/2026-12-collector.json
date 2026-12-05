@@ -81,7 +81,7 @@
  "weekend": {
   "playlist_text": "先放 Gabriel Yared 的《英倫情人》，讓片頭的匈牙利民謠與〈I'll Always Go Back to That Church〉的揚琴把你帶進沙漠與回憶；接著換 Stefan Gregory 的《Elsinore》，從〈Call to Stage〉走上國家劇院的舞台，再讓〈Flights of Angels〉的合唱送你下台；最後用何國杰的《滄海琴聲》收尾，聽〈Sunset Sonata〉那五個像嘆息的音。三張專輯，一個關於渴望、舞台與告別的週末。",
   "next": [
-   "12/7 《洛基》擴充版（Bill Conti，Intrada；FSM 論壇轉述 Intrada 公告，12 月中出貨，五十週年）",
+   "12/7 《洛基》擴充版（Bill Conti，Intrada，12 月中出貨）",
    "12/11 《The Debut》（Emile Mosseri 配樂、Jesse Eisenberg 歌曲，A24 Music）",
    "12/11 《In Waves》（Oklou & Rob，True Panther／Atlantic Records）",
    "12/11 《Rose》（Tara Nome Doyle，FatCat Records）",
@@ -91,7 +91,8 @@
    "12/25 《Jumanji: Open World》（Henry Jackman，Milan Records／Sony Classical）",
    "12/25 《Werwulf》（Robin Carolan，Back Lot Music／Sacred Bones Records）",
    "1/8 《Wildwood》CD 與雙黑膠（Dario Marianelli，Decca Records）"
-  ]
+  ],
+  "next_title": "接下來..."
  },
  "html": "newsletter/2026-12-collector/index.html",
  "note": "12 月號深度聆聽版第二版：電子報由 tools/build_newsletter.py 從本檔與 items/2026-12-collector.json 產生。本期專題待編輯選定。",
