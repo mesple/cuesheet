@@ -279,8 +279,9 @@ def interviews(items, tpl=False):
             f'<div class="col-img" style="display:inline-block;vertical-align:top;width:100%;max-width:286px;box-sizing:border-box;padding:0 16px 12px 0;font-size:14px;line-height:1.5;">{media}</div>'
             f'<div class="col-txt" style="display:inline-block;vertical-align:top;width:100%;max-width:390px;font-size:14px;line-height:1.75;">'
             f'<div style="font-family:{SERIF};font-size:19px;font-weight:700;line-height:1.35;">{esc(it["title"])}</div>'
-            f'<div style="font-size:14px;line-height:1.85;margin-top:8px;">{inline(it.get("body") or it["summary"])}</div>'
-            f'<div style="font-size:12px;margin-top:6px;margin-bottom:12px;">來源：{src_list(it)}</div></div></div>',
+            + "".join(f'<div style="font-size:14px;line-height:1.85;margin-top:{8 if k == 0 else 10}px;">{inline(para)}</div>'
+                      for k, para in enumerate(x.strip() for x in re.split(r"\n\s*\n", it.get("body") or it["summary"]) if x.strip()))
+            + f'<div style="font-size:12px;margin-top:6px;margin-bottom:12px;">來源：{src_list(it)}</div></div></div>',
             "4px 28px 4px 28px"))
     return "".join(out)
 
