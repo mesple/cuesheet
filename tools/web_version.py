@@ -10,6 +10,7 @@
   python tools/web_version.py 電子報版.html newsletter/2026-11-news/index.html
   python tools/web_version.py newsletter/2026-10/index.html --inplace   # 已是網站版，只補第 3 項
 """
+import os
 import re
 import sys
 
@@ -88,6 +89,9 @@ def add_archive_note(html):
 
 
 def convert(html):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import analytics
+    html = analytics.add_snippet(analytics.untag_newsletter_links(html))
     m = re.search(r"newsletter/(\d{4})-(\d{2})", html)
     year, month = (int(m.group(1)), int(m.group(2))) if m else (2026, 1)
     html = strip_email_only(html)

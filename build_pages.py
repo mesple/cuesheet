@@ -7,6 +7,8 @@
 import json
 from html import escape
 
+from analytics import GC_SNIPPET
+
 SITE = "https://mesple.github.io/cuesheet/"
 
 # 訂閱表單網址（MailerLite）。留空時刊頭只顯示標語、不顯示「訂閱」連結。
@@ -157,6 +159,7 @@ def page(title, desc, url, nav, body, image=None, depth=None, kicker=None, wide=
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
 <style>{CSS}</style>
 {ML_SNIPPET}
+{GC_SNIPPET}
 </head>
 <body>
 {masthead(prefix, nav)}

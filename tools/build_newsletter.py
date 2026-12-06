@@ -547,6 +547,9 @@ def main():
     issue = json.load(open(os.path.join(ROOT, "issues", f"{slug}.json"), encoding="utf-8"))
     by = load_items()
     email_html = render(issue, by, email=True)
+    sys.path.insert(0, ROOT)
+    import analytics
+    email_html = analytics.tag_newsletter_links(email_html, slug)
     os.makedirs(os.path.join(ROOT, "out"), exist_ok=True)
     email_path = os.path.join(ROOT, "out", f"cue_sheet_{slug}.html")
     open(email_path, "w", encoding="utf-8").write(email_html)

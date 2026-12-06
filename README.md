@@ -68,3 +68,9 @@
 2. 新聞摘要要寫出作曲家名（全名或姓氏），列表才會自動連到作曲家頁。
 3. 新聞、社群雷達的短文摘要不寫來源名；來源由程式接在文末括號。
 4. 兩個中文字之間不空格（中英文之間照常空一格）。
+
+## 流量統計（GoatCounter，2026-12-06 新增）
+
+- 網站每頁 `<head>` 都有 GoatCounter 統計碼，設定在 `analytics.py`（`GOATCOUNTER_CODE`）；`build_pages.py`、`build_items.py` 產生的頁面自動帶，`event/`、`subscribed/` 手寫頁已直接加上。改代號只要改 `analytics.py` 再重跑產生器。
+- 寄出的電子報不放統計碼。`tools/build_newsletter.py` 會在電子報裡連到網站的連結加 `?utm_campaign=<期別>&utm_source=newsletter`，GoatCounter 的 Campaigns 欄就看得出各期電子報帶來多少人；`tools/web_version.py` 轉網站版時會把參數拿掉，並加上統計碼。
+- 儀表板：`https://<GOATCOUNTER_CODE>.goatcounter.com/`
