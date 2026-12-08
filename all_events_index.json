@@ -216,15 +216,6 @@
 "start_date": "2026/12/31"
 },
 {
-"uid": "6a4d4ecf26b32427d0604154",
-"category": "音樂",
-"title": "安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1COVZN7",
-"start_date": "2026/12/07"
-},
-{
 "uid": "6a5125ec26b32427d0604183",
 "category": "音樂",
 "title": "《光影與詩》馬利歐．凡薩戈、安德烈．古寧與NSO",
@@ -909,15 +900,6 @@
 "start_date": "2026/12/08"
 },
 {
-"uid": "6aad71c426b324165c32e4ef",
-"category": "音樂",
-"title": "再創巔峰",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2099766707927355393",
-"start_date": "2026/12/07"
-},
-{
 "uid": "6aad71c426b324165c32e4f0",
 "category": "音樂",
 "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
@@ -1213,15 +1195,6 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
 "start_date": "2026/12/27"
-},
-{
-"uid": "6abfe67d26b324165c32e584",
-"category": "音樂",
-"title": "靈性之光—青韵合唱團2026年度音樂會",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2104779742909665281",
-"start_date": "2026/12/07"
 },
 {
 "uid": "6abfe67d26b324165c32e587",
@@ -1735,15 +1708,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2110562283313065984",
 "start_date": "2026/12/14"
-},
-{
-"uid": "6ada44ba26b3245efc75370a",
-"category": "音樂",
-"title": "2026年陳盈伶與朋友們的音樂會-藝海無涯且悠遊",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2111009830742409217",
-"start_date": "2026/12/07"
 },
 {
 "uid": "6ada44ba26b3245efc75370c",
@@ -3647,7 +3611,7 @@
 {
 "uid": "6b0eff6426b3245efc7538de",
 "category": "音樂",
-"title": "光中前行 花蓮黎明50周年感恩音樂會",
+"title": "在光中前行 花蓮黎明50週年感恩音樂會",
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2115351178943098881",
@@ -4003,6 +3967,60 @@
 "description": "",
 "web": "https://www.opentix.life/program/2125837326865162241",
 "start_date": "2027/01/10"
+},
+{
+"uid": "6b16e67b26b3245efc75391b",
+"category": "音樂",
+"title": "愛在脊時2026慈善音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2128772393469005825",
+"start_date": "2026/12/20"
+},
+{
+"uid": "6b16e67b26b3245efc75391c",
+"category": "音樂",
+"title": "巴迪好拾光—巴迪2027年度公演I",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2090705365525647360",
+"start_date": "2027/01/01"
+},
+{
+"uid": "6b16e67b26b3245efc75391d",
+"category": "音樂",
+"title": "來自美國辛辛那提交響樂團的樂音–小提琴、大提琴、鋼琴三重奏",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2125122693187174401",
+"start_date": "2027/01/29"
+},
+{
+"uid": "6b16e67b26b3245efc75391e",
+"category": "音樂",
+"title": "楓聆女聲2027年度音樂會《楓告訴我》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2125141129494147073",
+"start_date": "2027/01/24"
+},
+{
+"uid": "6b16e67b26b3245efc75391f",
+"category": "音樂",
+"title": "《呂泉生～榮星一脈・薪火相續》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2125787245388861440",
+"start_date": "2027/04/08"
+},
+{
+"uid": "6b16e67b26b3245efc753920",
+"category": "音樂",
+"title": "2027女高音王秋雯獨唱會 | 世紀末的餘韻 –跨世紀的義式詠嘆",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2126228395618832385",
+"start_date": "2027/02/20"
 },
 {
 "uid": "68950a2f26b324477c8a1474",
@@ -4714,6 +4732,15 @@
 "description": "▍講座簡介\r\n傳統瓷磚不只是建築裝飾，也承載著臺灣街道與日常生活的集體記憶。本講座以爿爿花的文化品牌實踐為軸線，分享團隊如何從畢業製作時期的田野觀察出發，記錄逐漸消失的傳統馬賽克磚與建築符號，並透過《爿爿花－臺灣傳統瓷磚圖鑑》的群眾募資，將文化紀錄轉化為大眾共同參與的行動。黎世堯也將談及從紀錄者走向生產者的實踐歷程，如何透過手工製磚工藝與材料研究，讓傳統圖樣進入當代生活與空間設計，並進一步思考在地文化符號面對國際設計與建築市場時的品牌定位與發展可能。",
 "web": "",
 "start_date": "2027/01/02"
+},
+{
+"uid": "6b124265eb435b8d5058a7b0",
+"category": "講座",
+"title": "一個只有女人的家：如榕樹般的母女的連結（蘇是 ╳ 郝妮爾）",
+"performer": "",
+"description": "蘇是《一個只有女人的家》×郝妮爾《去你媽的世界》線上講座：如榕樹般的母女的連結\r\n\r\n《一個只有女人的家》圖書分享會\r\n時　間｜2026／12／22（二）19:00-20:00\r\n主講人｜蘇是、郝妮爾\r\n地　點｜Google Meet，以連結登入會議廳\r\n\r\n※主辦方保留活動異動之權利。\r\n\r\n蘇是《一個只有女人的家》中家族女性的連結，宛如一棵枝葉蔓生的巨榕。新生的女性個體的成長，如榕樹上的氣根從母枝緩緩落深入落地深根，看似各自獨立的枝幹，深處卻始終與母體相連。蘇是透過自身的文字連結在雲南的外婆、母親、姊妹，他們如何在繁重勞動與家族情緒下紮根？在這繁雜的枝條中，生長於怎樣的環境？\r\n\r\n環境又將如何塑形我們的樣貌？郝妮爾《去你媽的世界》側寫在臺灣社會對於女性的期待，在這一脈相承的期許中，所造成的幽微不適，且無從宣洩。而當女性從女孩成長為女人／母親，面對年齡與身分上的轉變，將如何回望自身，回望母親？\r\n\r\n本講座將透過樹的隱喻，一同看見母女間纏繞、拉扯與同理的陣痛。",
+"web": "https://meet.google.com/nna-odmk-ggf",
+"start_date": "2026/12/22"
 },
 {
 "uid": "6920ec3b26b32445dce6f17a",
