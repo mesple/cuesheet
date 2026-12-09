@@ -891,15 +891,6 @@
 "start_date": "2026/12/12"
 },
 {
-"uid": "6aaacec026b324165c32e416",
-"category": "音樂",
-"title": "韶光八秩──臺師大音樂系創系80週年音樂會",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2087079903211335680",
-"start_date": "2026/12/08"
-},
-{
 "uid": "6aad71c426b324165c32e4f0",
 "category": "音樂",
 "title": "《台語歌劇—行出性命的光》台灣首位女醫師蔡阿信的生命之歌",
@@ -1348,15 +1339,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2107327689371172865",
 "start_date": "2026/12/12"
-},
-{
-"uid": "6ac6859026b324165c32e5bb",
-"category": "音樂",
-"title": "微風往事 歲月如歌 ",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUS4PQ",
-"start_date": "2026/12/08"
 },
 {
 "uid": "6ac69e33eb4399d01039b206",
@@ -4023,6 +4005,51 @@
 "start_date": "2027/02/20"
 },
 {
+"uid": "6b18380026b3245efc753924",
+"category": "音樂",
+"title": "力晶2027藝文饗宴 — 北德廣播易北愛樂樂團",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127690908586717185",
+"start_date": "2027/02/18"
+},
+{
+"uid": "6b18380026b3245efc753925",
+"category": "音樂",
+"title": "台新銀行經典饗宴 — 北德廣播易北愛樂樂團",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2128039137048248321",
+"start_date": "2027/02/17"
+},
+{
+"uid": "6b18380026b3245efc753926",
+"category": "音樂",
+"title": "李承育薩克斯風 獨奏會 ｜爵士鬧元宵",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2112807762577281025",
+"start_date": "2027/02/20"
+},
+{
+"uid": "6b18380026b3245efc753927",
+"category": "音樂",
+"title": "《尋》台北愛樂市民女聲合唱團歲末音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2122219396624228353",
+"start_date": "2026/12/19"
+},
+{
+"uid": "6b18380026b3245efc753928",
+"category": "音樂",
+"title": "李承育薩克斯風 獨奏會 ｜古典的搖擺篇章",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2122541482163834881",
+"start_date": "2027/03/04"
+},
+{
 "uid": "68950a2f26b324477c8a1474",
 "category": "講座",
 "title": "生活工藝館-陶藝DIY手作體驗",
@@ -4401,15 +4428,6 @@
 "start_date": "2026/04/11"
 },
 {
-"uid": "6a04cce926b3243414ccc86d",
-"category": "講座",
-"title": "排舞研習活動",
-"performer": "(中華民國)李翊廷",
-"description": "辦理排舞及民族舞蹈教學課程，提高生活品質，建立健康樂活人生。",
-"web": "",
-"start_date": "2026/03/03"
-},
-{
 "uid": "6a04ccf326b3243414ccc882",
 "category": "講座",
 "title": "鹽埕埔文武聖殿聖諭宣講 (高雄市無形文化資產)",
@@ -4500,15 +4518,6 @@
 "start_date": "2026/07/08"
 },
 {
-"uid": "6a3a466e647a40ec65297aaa",
-"category": "講座",
-"title": "建築版『穿著Prada的惡魔』Zaha Hadid特輯",
-"performer": "新月藝文",
-"description": "Zaha Hadid， 2004 年成為第一位獲得普利茲克獎的女性，其建築以強烈的未來主義風格而聞名，將冰冷堅硬的材料，化作彎曲滑順的流線體，建構出充滿對新世界想像的未來建築。\r\n\r\n然而，在2026年5月12日正式通車的淡江大橋，也正是由這位「建築女爵」Zaha Hadid 建築事務所操刀\r\n\r\n想看更多大師Zaha的作品嗎？想知道其建築設計的原理與構想嗎？\r\n\r\n2026年9/01、10/06、11/03、12/08晚上7:00，歡迎跟著胡老師一起來認識及欣賞：首位普立茲克獎女性得主札哈哈蒂Zaha Hadid的建築美學與代表性作品。",
-"web": "https://artfocus.com.tw/?,1300",
-"start_date": "2026/09/01"
-},
-{
 "uid": "6a4bdfe326b32427d0604133",
 "category": "講座",
 "title": "2026北藝散步：士林街區導覽",
@@ -4543,15 +4552,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2110579050302840833",
 "start_date": "2027/01/23"
-},
-{
-"uid": "6ae8c3fa26b3245efc75377a",
-"category": "講座",
-"title": "2026戲劇獎人物講座｜女王的聆聽：導演與聲音之間",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2113604801189875713",
-"start_date": "2026/12/08"
 },
 {
 "uid": "6ae8c3fa26b3245efc75377b",
@@ -4596,7 +4596,7 @@
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2117905424808775681",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6af532deeb43b0845c061f63",
@@ -4741,6 +4741,24 @@
 "description": "蘇是《一個只有女人的家》×郝妮爾《去你媽的世界》線上講座：如榕樹般的母女的連結\r\n\r\n《一個只有女人的家》圖書分享會\r\n時　間｜2026／12／22（二）19:00-20:00\r\n主講人｜蘇是、郝妮爾\r\n地　點｜Google Meet，以連結登入會議廳\r\n\r\n※主辦方保留活動異動之權利。\r\n\r\n蘇是《一個只有女人的家》中家族女性的連結，宛如一棵枝葉蔓生的巨榕。新生的女性個體的成長，如榕樹上的氣根從母枝緩緩落深入落地深根，看似各自獨立的枝幹，深處卻始終與母體相連。蘇是透過自身的文字連結在雲南的外婆、母親、姊妹，他們如何在繁重勞動與家族情緒下紮根？在這繁雜的枝條中，生長於怎樣的環境？\r\n\r\n環境又將如何塑形我們的樣貌？郝妮爾《去你媽的世界》側寫在臺灣社會對於女性的期待，在這一脈相承的期許中，所造成的幽微不適，且無從宣洩。而當女性從女孩成長為女人／母親，面對年齡與身分上的轉變，將如何回望自身，回望母親？\r\n\r\n本講座將透過樹的隱喻，一同看見母女間纏繞、拉扯與同理的陣痛。",
 "web": "https://meet.google.com/nna-odmk-ggf",
 "start_date": "2026/12/22"
+},
+{
+"uid": "6b18380326b3245efc753929",
+"category": "講座",
+"title": "【幕名而來】2027TIFA 莉亞．羅提吉斯《萬物皆靈》節目導覽",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127659912860512257",
+"start_date": "2027/03/03"
+},
+{
+"uid": "6b18380326b3245efc75392a",
+"category": "講座",
+"title": "【幕名而來】2027TIFA 提亞戈．羅提吉斯《心際效應》節目導覽",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127665142188720129",
+"start_date": "2027/05/08"
 },
 {
 "uid": "6920ec3b26b32445dce6f17a",
@@ -4956,7 +4974,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6afb38c926b3245efc7537f5",
@@ -5172,7 +5190,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOW6ON",
-"start_date": "2026/12/08"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b053ff826b3245efc753868",
@@ -5190,25 +5208,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC77I",
-"start_date": "2026/12/08"
-},
-{
-"uid": "6b06a61326b3245efc75387d",
-"category": "電影",
-"title": "12月高雄市電影館｜善男信女",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC77V",
-"start_date": "2026/12/08"
-},
-{
-"uid": "6b06a61326b3245efc75387e",
-"category": "電影",
-"title": "12月高雄市電影館｜第四幕",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC782",
-"start_date": "2026/12/08"
+"start_date": "2026/12/10"
 },
 {
 "uid": "6b06a61326b3245efc75387f",
@@ -5217,7 +5217,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6b06a61326b3245efc753880",
@@ -5244,7 +5244,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6b06a61326b3245efc753883",
@@ -5253,7 +5253,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6b06a61326b3245efc753884",
@@ -5262,7 +5262,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6b06a61326b3245efc753885",
@@ -5271,7 +5271,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/08"
+"start_date": "2026/12/09"
 },
 {
 "uid": "6b06a61326b3245efc753886",
@@ -5434,6 +5434,96 @@
 "description": "不靠攝影機，也能拍電影？\r\n\r\n今年的目聶仔影展「今天不拍片！」以「無攝影機電影」為題，探索在鏡頭與演算法之外，影像觸及真實的另一種可能。\r\n影展集結手工製作、檔案影像再利用、電腦繪圖、電玩引擎及 AI 生成等非傳統拍攝作品，透過三場精選短片放映、現場表演與實作工作坊，將影像本質從「鏡頭捕捉」導向「物質碰撞」、「系統生成」與「雙手創造」，讓「無機」成為解放影像生命力的「有機」起點。\r\n\r\n【12/12 放映場次（僅此一天）】\r\n\r\n！每場都有難得的16mm 拷貝放映！\r\n\r\n13:00 親子單元「沒攝影機也 OK!」：國內外經典短片放映選加上「手搖動畫箱」親子工作坊，讓孩子感受以手繪、刻畫、拼貼、音樂與動態交織而成的豐富影像世界。\r\n\r\n14:30「無機採集生活」：如果影像不再是攝影機鏡頭所捕捉的「現實」，而是直接來自膠卷片格上的土壤、植物、昆蟲、體液或拾得影像殘骸？ 本單元精選了國內外九部實驗電影短片與一個現場表演來探索「無攝影機電影」的可能性。\r\n\r\n17:00「無機幽靈之境」：本單元的選片橫跨底片再加工、電玩引擎、類比訊號與 AI 生成的各類電影，探索介於實體與虛體之間的影像轉譯與重組。\r\n\r\n放映地點：CLASSROOM 公館（臺北市中正區羅斯福路四段136巷3號）\r\n\r\n",
 "web": "https://app.notion.com/p/vol-3-4235e040357b80d5ad0dd8188a8cc00c",
 "start_date": "2026/12/12"
+},
+{
+"uid": "6b18380326b3245efc75392b",
+"category": "電影",
+"title": "在車上",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127968337651146753",
+"start_date": "2026/12/19"
+},
+{
+"uid": "6b18380426b3245efc75392c",
+"category": "電影",
+"title": "盲柳與沉睡的女人",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127964149242904577",
+"start_date": "2026/12/20"
+},
+{
+"uid": "6b18380426b3245efc75392d",
+"category": "電影",
+"title": "燃燒烈愛",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127958393192820737",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b18380426b3245efc75392e",
+"category": "電影",
+"title": "東尼瀧谷：4K數位修復版",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127674348400787457",
+"start_date": "2026/12/19"
+},
+{
+"uid": "6b18380426b3245efc75392f",
+"category": "電影",
+"title": "遲到的藍調",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127666003478867969",
+"start_date": "2026/12/20"
+},
+{
+"uid": "6b18380426b3245efc753930",
+"category": "電影",
+"title": "碧娜．之後",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127660131463446528",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b18380426b3245efc753931",
+"category": "電影",
+"title": "PINA",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127342850433638401",
+"start_date": "2026/12/23"
+},
+{
+"uid": "6b18380426b3245efc753932",
+"category": "電影",
+"title": "夢幻舞神",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127338730417913857",
+"start_date": "2026/12/21"
+},
+{
+"uid": "6b18380426b3245efc753933",
+"category": "電影",
+"title": "生為藍調",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127333339092385792",
+"start_date": "2026/12/23"
+},
+{
+"uid": "6b18380426b3245efc753934",
+"category": "電影",
+"title": "二十支煙",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2125498422440333313",
+"start_date": "2026/12/24"
 },
 {
 "uid": "681fa5d226b3242b74a3ba7f",
