@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:40:02+08:00",
+ "updated": "2026-12-11T20:00:25+08:00",
  "source": "文化部藝文活動開放資料（政府資料開放授權條款）",
  "events": [
   {
@@ -612,6 +612,98 @@
    "matched_keywords": [
     "配樂",
     "宮崎駿"
+   ]
+  },
+  {
+   "uid": "6b1adcca26b3246558cc50ee",
+   "title": "KSAF 《馴龍高手2》電影草地音樂會",
+   "category": "音樂",
+   "start_date": "2027/03/06",
+   "end_date": "2027/03/07",
+   "organizer": [],
+   "performer": "",
+   "description": "",
+   "image": null,
+   "web": "https://www.opentix.life/program/2128009918010650625",
+   "tickets": "https://www.opentix.life/program/2128009918010650625",
+   "source_site": "OPENTIX兩廳院文化生活",
+   "cities": [
+    "高雄市"
+   ],
+   "shows": [
+    {
+     "time": "2027/03/06 19:00:00",
+     "end_time": "2027/03/06 20:55:00",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號",
+     "city": "高雄市",
+     "lat": "22.6566968",
+     "lng": "120.2865511",
+     "on_sale": "Y",
+     "price": ""
+    },
+    {
+     "time": "2027/03/07 19:00:00",
+     "end_time": "2027/03/07 20:55:00",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號",
+     "city": "高雄市",
+     "lat": "22.6566968",
+     "lng": "120.2865511",
+     "on_sale": "Y",
+     "price": ""
+    }
+   ],
+   "matched_keywords": [
+    "電影",
+    "音樂會",
+    "音樂"
+   ]
+  },
+  {
+   "uid": "6b1adcca26b3246558cc50ef",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "category": "音樂",
+   "start_date": "2027/03/13",
+   "end_date": "2027/03/14",
+   "organizer": [],
+   "performer": "",
+   "description": "",
+   "image": null,
+   "web": "https://www.opentix.life/program/2128065636324192257",
+   "tickets": "https://www.opentix.life/program/2128065636324192257",
+   "source_site": "OPENTIX兩廳院文化生活",
+   "cities": [
+    "高雄市"
+   ],
+   "shows": [
+    {
+     "time": "2027/03/13 19:00:00",
+     "end_time": "2027/03/13 21:15:00",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號",
+     "city": "高雄市",
+     "lat": "22.6566968",
+     "lng": "120.2865511",
+     "on_sale": "Y",
+     "price": ""
+    },
+    {
+     "time": "2027/03/14 19:00:00",
+     "end_time": "2027/03/14 21:15:00",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號",
+     "city": "高雄市",
+     "lat": "22.6566968",
+     "lng": "120.2865511",
+     "on_sale": "Y",
+     "price": ""
+    }
+   ],
+   "matched_keywords": [
+    "電影",
+    "音樂會",
+    "音樂"
    ]
   }
  ]

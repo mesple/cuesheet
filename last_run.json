@@ -1,37 +1,32 @@
 {
- "run_at": "2026-12-10T19:16:12+08:00",
+ "run_at": "2026-12-11T20:00:25+08:00",
  "categories": {
   "音樂": {
-   "fetched": 0,
-   "baseline": 450,
-   "attempts": 4,
-   "error": "HTTPError: HTTP Error 404: （共試 4 次），沿用上次資料"
+   "fetched": 447,
+   "baseline": 447,
+   "attempts": 1,
+   "error": null
   },
   "講座": {
-   "fetched": 0,
-   "baseline": 79,
-   "attempts": 4,
-   "error": "HTTPError: HTTP Error 404: （共試 4 次），沿用上次資料"
+   "fetched": 77,
+   "baseline": 77,
+   "attempts": 1,
+   "error": null
   },
   "電影": {
-   "fetched": 0,
-   "baseline": 85,
-   "attempts": 4,
-   "error": "HTTPError: HTTP Error 404: （共試 4 次），沿用上次資料"
+   "fetched": 86,
+   "baseline": 86,
+   "attempts": 1,
+   "error": null
   },
   "演唱會": {
-   "fetched": 0,
+   "fetched": 10,
    "baseline": 10,
-   "attempts": 4,
-   "error": "HTTPError: HTTP Error 404: （共試 4 次），沿用上次資料"
+   "attempts": 1,
+   "error": null
   }
  },
- "carried_over": [
-  "音樂",
-  "講座",
-  "電影",
-  "演唱會"
- ],
- "matched_events": 9,
- "candidates": 0
+ "carried_over": [],
+ "matched_events": 11,
+ "candidates": 4
 }

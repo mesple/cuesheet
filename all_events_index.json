@@ -126,15 +126,6 @@
 "start_date": "2026/12/19"
 },
 {
-"uid": "6a04aef826b3243414ccc7fc",
-"category": "音樂",
-"title": "【2026衛武營小時光】茱蒂口琴樂團《跟著口琴去旅行》",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2043960193015562241",
-"start_date": "2026/12/09"
-},
-{
 "uid": "6a21b01426b3243414cccecb",
 "category": "音樂",
 "title": "絢麗系列 — HIMARI 小提琴獨奏會",
@@ -214,15 +205,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2072980781115437057",
 "start_date": "2026/12/31"
-},
-{
-"uid": "6a5125ec26b32427d0604183",
-"category": "音樂",
-"title": "《光影與詩》馬利歐．凡薩戈、安德烈．古寧與NSO",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2071788709521534976",
-"start_date": "2026/12/10"
 },
 {
 "uid": "6a5125ec26b32427d0604185",
@@ -421,15 +403,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2079146935256879105",
 "start_date": "2027/06/26"
-},
-{
-"uid": "6a6a32d426b32427d06042ec",
-"category": "音樂",
-"title": "NTSO樫本大進與國臺交室內樂音樂會",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2079194709134209025",
-"start_date": "2026/12/10"
 },
 {
 "uid": "6a6a32d426b32427d06042ed",
@@ -702,15 +675,6 @@
 "start_date": "2027/02/28"
 },
 {
-"uid": "6a97a6f6eb43f566f29c88e7",
-"category": "音樂",
-"title": "蔡宇歆鋼琴演奏會",
-"performer": "",
-"description": "本場音樂會匯集不同時代與風格的鋼琴作品，展現多元而豐富的音樂語言。從貝多芬晚期作品深刻的內心對話，到拉赫曼尼諾夫充滿畫面感的音樂描寫，以及臺灣當代作曲家對時間、記憶與生命經驗的思考，每首作品都訴說著獨特的故事。透過與作曲家的交流，也讓我更深入理解其創作理念，並在演奏中分享這些珍貴的聲音與感受。",
-"web": "https://arts.nycu.edu.tw/yu-hsin-tsai-piano-recital/",
-"start_date": "2026/12/10"
-},
-{
 "uid": "6a9857dd26b32434f43580b8",
 "category": "音樂",
 "title": "《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域",
@@ -799,15 +763,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2089674844780937217",
 "start_date": "2027/01/31"
-},
-{
-"uid": "6a9b2dc826b324165c32e36a",
-"category": "音樂",
-"title": "2026新逸交響樂團年度公演Ⅳ 延續風沙中的愛",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F8SPFR",
-"start_date": "2026/12/09"
 },
 {
 "uid": "6a9ef12d26b324165c32e37b",
@@ -918,24 +873,6 @@
 "start_date": "2027/01/02"
 },
 {
-"uid": "6ab2ca2a26b324165c32e51f",
-"category": "音樂",
-"title": "2026高雄港合唱團、基隆港合唱團聯合音樂會",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G6H7IA",
-"start_date": "2026/12/10"
-},
-{
-"uid": "6ab4092f26b324165c32e523",
-"category": "音樂",
-"title": "小巨人絲竹室內樂系列【絲弦情 LXXIII】",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2096198561125683201",
-"start_date": "2026/12/09"
-},
-{
 "uid": "6ab4092f26b324165c32e524",
 "category": "音樂",
 "title": "《2026臺北爵士大樂隊聖誕音樂會》",
@@ -979,15 +916,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2098262069682810881",
 "start_date": "2026/12/27"
-},
-{
-"uid": "6abbf23526b324165c32e548",
-"category": "音樂",
-"title": "佳人的光影與旋律鋼琴三重奏音樂會",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2098321523546447873",
-"start_date": "2026/12/10"
 },
 {
 "uid": "6abbf23526b324165c32e549",
@@ -1262,7 +1190,7 @@
 {
 "uid": "6ac3dafe26b324165c32e597",
 "category": "音樂",
-"title": "《世界探戈日---探戈熠章》",
+"title": "【節目取消】《世界探戈日---探戈熠章》",
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2101979205227089920",
@@ -1341,15 +1269,6 @@
 "start_date": "2026/12/12"
 },
 {
-"uid": "6ac69e33eb4399d01039b206",
-"category": "音樂",
-"title": "佳人的光影與旋律鋼琴三重奏音樂會",
-"performer": "",
-"description": "在音樂史的長河中，女性作曲家的聲音曾一度被淹沒，卻始終以堅定而細膩的筆觸，譜寫屬於自己的篇章。本場鋼琴三重奏音樂會，以 Clara Schumann、 Cécile Chaminade 與Amy Beach三位佳人的作品為主軸，展現橫跨德國、法國與美國的女性音樂創作風貌。\r\n克拉拉.舒曼 的作品深沉典雅，流露浪漫時期女性獨有的抒情語彙；法國作曲家夏米娜德，則以輕盈靈動的旋律語言，勾勒出感性又細緻的音樂世界。美國作曲家艾米.比奇在十九世紀末已嶄露不凡才華，其音樂兼具結構與情感的張力；\r\n此場音樂會由鋼琴家-許昱琦、小提琴家-張群與大提琴家-權雋文的三重奏呈現，重新聆聽她們的聲音，感受在歷史縫隙中綻放的堅韌與美麗。",
-"web": "https://www.opentix.life/event/2098321523546447873",
-"start_date": "2026/12/10"
-},
-{
 "uid": "6ac7cf8026b324165c32e5bc",
 "category": "音樂",
 "title": "《我是狗蟻你是花》臺灣作曲家林育伶作品專場音樂會",
@@ -1366,15 +1285,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2105120623508770816",
 "start_date": "2026/12/16"
-},
-{
-"uid": "6ac7cf8026b324165c32e5be",
-"category": "音樂",
-"title": "2026就是愛管：預言者的號角—戰爭和救贖的交織",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2105249874267750401",
-"start_date": "2026/12/09"
 },
 {
 "uid": "6aca728026b324165c32e5ca",
@@ -1465,15 +1375,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2100846261949403137",
 "start_date": "2026/12/31"
-},
-{
-"uid": "6acfb88826b324165c32e5f7",
-"category": "音樂",
-"title": "2026盧卡蘇利克『LIFE』世界巡迴演出－台中站",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2107357077277462529",
-"start_date": "2026/12/10"
 },
 {
 "uid": "6ad10a0826b324165c32e5fb",
@@ -2455,15 +2356,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2118198201363218433",
 "start_date": "2027/01/07"
-},
-{
-"uid": "6af7444326b3245efc7537d2",
-"category": "音樂",
-"title": "吟風踏歌~台北巿樂友合唱團62週年音樂會",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2107665720462565377",
-"start_date": "2026/12/09"
 },
 {
 "uid": "6af7444326b3245efc7537d3",
@@ -3764,7 +3656,7 @@
 {
 "uid": "6b12f20a26b3245efc7538ff",
 "category": "音樂",
-"title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三",
+"title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三號",
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2125443920689467393",
@@ -4050,6 +3942,87 @@
 "start_date": "2027/03/04"
 },
 {
+"uid": "6b198bc326b3245efc753935",
+"category": "音樂",
+"title": "《璀璨新星》児玉隼人與高雄市管樂團",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127316666197835777",
+"start_date": "2027/03/27"
+},
+{
+"uid": "6b198bc426b3245efc753936",
+"category": "音樂",
+"title": "謝列波夫鋼琴獨奏會─葛令卡如是說",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2123370535141773313",
+"start_date": "2027/03/31"
+},
+{
+"uid": "6b1adcca26b3246558cc50ea",
+"category": "音樂",
+"title": "2027吳奇叡首場創作音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2115283923164205057",
+"start_date": "2027/02/20"
+},
+{
+"uid": "6b1adcca26b3246558cc50eb",
+"category": "音樂",
+"title": "台大交響樂團2027冬季公演《暗夜晨光》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127613880251867137",
+"start_date": "2027/02/21"
+},
+{
+"uid": "6b1adcca26b3246558cc50ec",
+"category": "音樂",
+"title": "KSAF《當是貝多芬III：晴光之境》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127730866382942209",
+"start_date": "2027/03/21"
+},
+{
+"uid": "6b1adcca26b3246558cc50ed",
+"category": "音樂",
+"title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127737790930202624",
+"start_date": "2027/03/28"
+},
+{
+"uid": "6b1adcca26b3246558cc50ee",
+"category": "音樂",
+"title": "KSAF 《馴龍高手2》電影草地音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2128009918010650625",
+"start_date": "2027/03/06"
+},
+{
+"uid": "6b1adcca26b3246558cc50ef",
+"category": "音樂",
+"title": "KSAF《麻雀變公主》電影草地音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2128065636324192257",
+"start_date": "2027/03/13"
+},
+{
+"uid": "6b1adcca26b3246558cc50f0",
+"category": "音樂",
+"title": "時之迴響-弦樂室內樂音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2128371150787457024",
+"start_date": "2027/01/10"
+},
+{
 "uid": "68950a2f26b324477c8a1474",
 "category": "講座",
 "title": "生活工藝館-陶藝DIY手作體驗",
@@ -4291,15 +4264,6 @@
 "description": "誠摯邀請你走進國際演講會\r\n線上報名 https://forms.gle/HJmX5RAnitr6SYdT8",
 "web": "https://www.facebook.com/NLPICH",
 "start_date": "2026/01/07"
-},
-{
-"uid": "69c6e4b226b3242a48a9dee8",
-"category": "講座",
-"title": "和太鼓推廣教學課程",
-"performer": "(中華民國)卓曉嵐",
-"description": "和太鼓源自傳統祭典與民俗慶典，不僅是單純的打擊樂器演奏，更是一項結合「音樂性」、「肢體藝術」與「民俗文化」的綜合性藝文活動，太鼓演奏時非常注重「姿態」與「揮擊動作」，演奏者的肢體動作往往具有舞蹈般的節奏感與視覺美感。這種結合聽覺與視覺的呈現方式，使其具備了高度的表演藝術價值。",
-"web": "",
-"start_date": "2026/01/08"
 },
 {
 "uid": "69c6e4b426b3242a48a9deea",
@@ -4590,15 +4554,6 @@
 "start_date": "2026/12/19"
 },
 {
-"uid": "6aee09fa26b3245efc7537a5",
-"category": "講座",
-"title": "2026兩廳院會員歲末派對特別企畫《廳院夢紅樓》",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2117905424808775681",
-"start_date": "2026/12/09"
-},
-{
 "uid": "6af532deeb43b0845c061f63",
 "category": "講座",
 "title": "【站在玉山擁抱藝術】藝文講座-從文物修復的角度看《共生之華》",
@@ -4615,15 +4570,6 @@
 "description": "台灣音樂史上最重要的「公民覺醒」，就是1975年楊弦在台北中山堂以余光中的《鄉愁四韻》等現代詩譜寫的歌曲，這種從校園出發的「民歌」，標誌出「唱自己的歌」口號，在當時的台灣音樂市場投下了震撼彈。\r\n\r\n緊接著金韻獎、民謠風的歌唱比賽開辦，造就了新生代民歌手的孕生，讓華語歌曲促成質與量的改變。雖然民歌已走過半世紀，但卻深印於每人的回憶中，藉由資深音樂人林伯杰深入淺出的解析介紹，並實際聆賞這些雋永卻依然清新的經典民歌，體驗你與我的永恆未央歌。\r\n\r\n■時間：2027年1月23日（六）14：00-16：00\r\n\r\n■地點：林建生紀念圖書館地下樓（新北市蘆洲區三民路178號，近捷運蘆洲線三民高中站）\r\n\r\n■入場方式：限額180位，七歲以上，免費報名入場。\r\n\r\n#額滿後恕無現場報名\r\n\r\n■報名方式：1/13（三）10:00起，網路報名  https://www.accupass.com/go/116123\r\n\r\n#80歲以上長者可電話洽詢：02-22855188\r\n\r\n■講者：林伯杰老師\r\n\r\n儘管沒有讀過一天音樂系，但林伯杰憑藉著熱情與努力，多年來生活都浸淫在音樂當中。不斷地理解音樂、包裝音樂、推廣音樂，歷經滾石唱片企劃經理，及金革唱片音樂總監及樂樂文化編輯總監，工作從唱片文案、音樂企劃到音樂會製作。此外曾擔任過多次傳藝金曲獎評審、真理大學音樂應用系兼任講師，中視「家庭音樂廳」、寶島新聲等節目主持人，目前持續在公私立機關單位擔任藝文講座主講人，與音樂會的導聆主持人，著有「一夜變成歌劇通」、「音樂自HI術」、線上課程「從音樂出發，航向藝術航程」等。\r\n\r\n★主辦：（財）紀念林建生教育基金會\r\n★洽詢：02-2285-5157、2285-5188\r\n★網址： https://www.ljsedu.org.tw\r\n★歡迎加入《林建生基金會》line 好友～ https://bit.ly/2KFVgg2",
 "web": "",
 "start_date": "2027/01/23"
-},
-{
-"uid": "6af81ead26b3245efc7537da",
-"category": "講座",
-"title": "古儒吉大師課程 – 萬變中，喚醒不變的力量",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IDBXKY",
-"start_date": "2026/12/09"
 },
 {
 "uid": "6afb38c926b3245efc7537ef",
@@ -4761,6 +4707,15 @@
 "start_date": "2027/05/08"
 },
 {
+"uid": "6b1a0c6f647a94570fc7aefe",
+"category": "講座",
+"title": "《臺南文獻》系列講座-府城漫遊‧歷史與信仰的對話",
+"performer": "臺南市政府文化局",
+"description": "第一場 「多桑」們的運河時光～臺南的百年漫遊\r\n時間：115/12/19（六）10:00~12:00\r\n主講人：鄭道聰（赤崁文史工作室文史工作者）\r\n\r\n臺南運河，全長3.782公里，全臺最長的人工運河——自 1926年通航至今，剛好走過一整個世紀。\r\n跟隨前輩「多桑」們的記憶腳步，重返百年前的臺南運河，聽見水岸風華與時代變遷下的常民故事。。\r\n\r\n\r\n第二場 佳里昭清宮育善堂安太歲與送太歲之儀程及其特色\r\n時間：115/12/19（六）14:00~16:00\r\n主講人：許献平（鹽鄉文史工作室文史工作者）\r\n\r\n你知道什麼是「掩運」嗎？\r\n佳里昭清宮育善堂獨步全台「掩運」安太歲，\r\n歲末年初將至，深入了解地方信仰「安太歲」與「送太歲」背後的科儀細節與文化內涵，認識鹽分地帶獨特的廟宇文化。\r\n\r\n活動資訊\r\n•\t講座地點： 麗文校園書局成大店（臺南市東區大學路1號／成功大學勝利校區旺宏館1樓）\r\n\r\n【報名方式】 免費參加，名額有限，請填寫線上報名表單 https://x.gd/psEYiP\r\n\r\n•主辦單位： 臺南市政府文化局\r\n•協辦單位： 麗文文化事業股份有限公司\r\n歡迎對臺南文史、在地信仰與城市故事有興趣的朋友，週六一起來書店聽故事！\r\n\r\n‧活動中將進行拍照，照片作為活動紀錄與推廣使用。\r\n‧若遇不可抗力，主辦單位保有調整或暫停活動之權利。\r\n\r\n主辦單位：臺南市政府文化局\r\n協辦單位：麗文文化事業股份有限公司",
+"web": " https://docs.google.com/forms/d/e/1FAIpQLSf-bcwQm02NoITDOZojL7xZwjljAFcIOHHHqkvMnSx_DNBZ0Q/viewform?usp=header",
+"start_date": "2026/12/19"
+},
+{
 "uid": "6920ec3b26b32445dce6f17a",
 "category": "電影",
 "title": "VR沉浸探險【消失的法老】",
@@ -4815,15 +4770,6 @@
 "start_date": "2026/12/12"
 },
 {
-"uid": "6ad7a1c726b3245efc7536d5",
-"category": "電影",
-"title": "【府中15】紀錄片放映院《決戰投手丘》",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2110287008570437633",
-"start_date": "2026/12/11"
-},
-{
 "uid": "6ad7a1c726b3245efc7536d6",
 "category": "電影",
 "title": "【府中15】紀錄片放映院《戰火浮生錄 數位修復版》",
@@ -4848,7 +4794,7 @@
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2110290729694191616",
-"start_date": "2026/12/09"
+"start_date": "2026/12/30"
 },
 {
 "uid": "6ad7a1c726b3245efc7536dc",
@@ -4894,15 +4840,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2110296058932563969",
 "start_date": "2026/12/23"
-},
-{
-"uid": "6ad7a1c726b3245efc7536e2",
-"category": "電影",
-"title": "【府中15】紀錄片放映院《恨女的逆襲》",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2110296660139540481",
-"start_date": "2026/12/10"
 },
 {
 "uid": "6ad7a1c726b3245efc7536e6",
@@ -4974,7 +4911,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6afb38c926b3245efc7537f5",
@@ -5136,7 +5073,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ILEQ45",
-"start_date": "2026/12/10"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6afeb30b26b3245efc75382c",
@@ -5199,7 +5136,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC774",
-"start_date": "2026/12/09"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b053ff826b3245efc75386a",
@@ -5208,7 +5145,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC77I",
-"start_date": "2026/12/10"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc75387f",
@@ -5217,7 +5154,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc753880",
@@ -5226,7 +5163,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc753881",
@@ -5235,16 +5172,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78W",
-"start_date": "2026/12/10"
-},
-{
-"uid": "6b06a61326b3245efc753882",
-"category": "電影",
-"title": "12月高雄市電影館｜蕭邦！蕭邦！",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC793",
-"start_date": "2026/12/09"
+"start_date": "2026/12/22"
 },
 {
 "uid": "6b06a61326b3245efc753883",
@@ -5253,7 +5181,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc753884",
@@ -5262,7 +5190,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc753885",
@@ -5271,7 +5199,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/09"
+"start_date": "2026/12/11"
 },
 {
 "uid": "6b06a61326b3245efc753886",
@@ -5280,7 +5208,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC2F",
-"start_date": "2026/12/09"
+"start_date": "2026/12/13"
 },
 {
 "uid": "6b06a61326b3245efc753887",
@@ -5289,7 +5217,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3D",
-"start_date": "2026/12/10"
+"start_date": "2026/12/12"
 },
 {
 "uid": "6b06a61326b3245efc753888",
@@ -5389,15 +5317,6 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH36",
 "start_date": "2026/12/31"
-},
-{
-"uid": "6b09554d26b3245efc7538af",
-"category": "電影",
-"title": "12月高雄市電影館｜藍色情挑",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH3K",
-"start_date": "2026/12/09"
 },
 {
 "uid": "6b09554d26b3245efc7538b0",
@@ -5524,6 +5443,51 @@
 "description": "",
 "web": "https://www.opentix.life/program/2125498422440333313",
 "start_date": "2026/12/24"
+},
+{
+"uid": "6b1a486126b3245efc753938",
+"category": "電影",
+"title": "VR體感劇院｜雙人＆四人 自選套票",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISE",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b1b956026b3246558cc50f2",
+"category": "電影",
+"title": "VR體感劇院｜《蒙娜麗莎失竊案》",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b1b956126b3246558cc50f3",
+"category": "電影",
+"title": "VR體感劇院｜《漫長的告別》",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b1b956126b3246558cc50f4",
+"category": "電影",
+"title": "VR體感劇院｜單元A《看見幻貓又何妨》",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
+"start_date": "2026/12/18"
+},
+{
+"uid": "6b1b956126b3246558cc50f5",
+"category": "電影",
+"title": "VR體感劇院｜單元B《遇見冰川那頭鵝》+《蔚藍危機》",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
+"start_date": "2026/12/18"
 },
 {
 "uid": "681fa5d226b3242b74a3ba7f",
