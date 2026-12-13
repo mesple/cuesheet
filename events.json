@@ -1,40 +1,7 @@
 {
- "updated": "2026-12-12T20:18:41+08:00",
+ "updated": "2026-12-13T17:58:58+08:00",
  "source": "文化部藝文活動開放資料（政府資料開放授權條款）",
  "events": [
-  {
-   "uid": "68b5d5f926b32440a8964233",
-   "title": "2026風動室內樂團《無限》宮崎駿動畫音樂精選",
-   "category": "音樂",
-   "start_date": "2026/12/13",
-   "end_date": "2026/12/13",
-   "organizer": [],
-   "performer": "",
-   "description": "",
-   "image": null,
-   "web": "https://www.opentix.life/program/1955833404180180992",
-   "tickets": "https://www.opentix.life/program/1955833404180180992",
-   "source_site": "OPENTIX兩廳院文化生活",
-   "cities": [
-    "臺北市"
-   ],
-   "shows": [
-    {
-     "time": "2026/12/13 14:30:00",
-     "end_time": "2026/12/13 16:10:00",
-     "venue": "臺北表演藝術中心 大劇院",
-     "address": "臺北市士林區劍潭路1號",
-     "city": "臺北市",
-     "lat": "25.0847069488325",
-     "lng": "121.524399267913",
-     "on_sale": "Y",
-     "price": ""
-    }
-   ],
-   "matched_keywords": [
-    "宮崎駿"
-   ]
-  },
   {
    "uid": "68b5d5f926b32440a8964235",
    "title": "2026風動室內樂團《無限》ACG電玩動漫音樂會",
