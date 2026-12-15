@@ -621,15 +621,6 @@
 "start_date": "2027/01/31"
 },
 {
-"uid": "6a9ef12d26b324165c32e37d",
-"category": "音樂",
-"title": "臺灣國際吉他藝術節2026「世紀新星 II」",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2095692054400499713",
-"start_date": "2026/12/14"
-},
-{
 "uid": "6aa042a626b324165c32e387",
 "category": "音樂",
 "title": "《弦舞歐洲》富爾敦室內樂團 2026 臺灣巡迴音樂會",
@@ -783,15 +774,6 @@
 "start_date": "2026/12/27"
 },
 {
-"uid": "6abe953a26b324165c32e55f",
-"category": "音樂",
-"title": "交響樂的天空XII 琴的魔手",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2092559448512712705",
-"start_date": "2026/12/15"
-},
-{
 "uid": "6abe953a26b324165c32e562",
 "category": "音樂",
 "title": "郭肜肜 個人揚琴音樂會",
@@ -826,15 +808,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2101892767593082880",
 "start_date": "2027/01/03"
-},
-{
-"uid": "6abe953a26b324165c32e567",
-"category": "音樂",
-"title": "彌賽亞：永不止息的樂章",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2101925846912507905",
-"start_date": "2026/12/14"
 },
 {
 "uid": "6abe953a26b324165c32e568",
@@ -879,7 +852,7 @@
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2102965715002503169",
-"start_date": "2026/12/15"
+"start_date": "2026/12/23"
 },
 {
 "uid": "6abe9ae326b324165c32e57e",
@@ -1305,15 +1278,6 @@
 "start_date": "2026/12/26"
 },
 {
-"uid": "6ada44ba26b3245efc753709",
-"category": "音樂",
-"title": "光之境-吳思潔、林灝維&台北愛樂",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2110562283313065984",
-"start_date": "2026/12/14"
-},
-{
 "uid": "6ada44ba26b3245efc75370c",
 "category": "音樂",
 "title": "「琴牽法藍西-歲末的雙琴對話」",
@@ -1509,7 +1473,7 @@
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2114926880582537216",
-"start_date": "2026/12/15"
+"start_date": "2026/12/19"
 },
 {
 "uid": "6ae4d18126b3245efc753749",
@@ -1996,15 +1960,6 @@
 "description": "",
 "web": "https://www.opentix.life/program/2117508823277613056",
 "start_date": "2026/12/30"
-},
-{
-"uid": "6af5f2bf26b3245efc7537cd",
-"category": "音樂",
-"title": "《人聲之書：合唱的藝術時光》",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2117526901913120769",
-"start_date": "2026/12/14"
 },
 {
 "uid": "6af5f2bf26b3245efc7537ce",
@@ -3699,6 +3654,42 @@
 "start_date": "2027/01/09"
 },
 {
+"uid": "6b2022dc26b3246558cc5100",
+"category": "音樂",
+"title": "2027春夏樂季《曉》陳美安與ESO",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130551732023906305",
+"start_date": "2027/03/19"
+},
+{
+"uid": "6b2022dc26b3246558cc5101",
+"category": "音樂",
+"title": "《新世界號角》王濟揚法國號獨奏會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2125483689462870017",
+"start_date": "2027/02/01"
+},
+{
+"uid": "6b2022dc26b3246558cc5102",
+"category": "音樂",
+"title": "Sailing with Music 與音樂同航",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2129792307380662273",
+"start_date": "2027/01/23"
+},
+{
+"uid": "6b2022dc26b3246558cc5103",
+"category": "音樂",
+"title": "《探戈小酒館》阿根廷探戈音樂 X 舞蹈",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130140036444590080",
+"start_date": "2027/03/20"
+},
+{
 "uid": "68950a2f26b324477c8a1474",
 "category": "講座",
 "title": "生活工藝館-陶藝DIY手作體驗",
@@ -4149,15 +4140,6 @@
 "start_date": "2027/01/23"
 },
 {
-"uid": "6ae8c3fa26b3245efc75377c",
-"category": "講座",
-"title": "2026戲劇獎人物講座｜燈光與舞臺的相愛相殺",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/2114922099559882753",
-"start_date": "2026/12/15"
-},
-{
 "uid": "6ae8c3fa26b3245efc75377d",
 "category": "講座",
 "title": "2026戲劇獎人物講座｜衣服之外，角色之間：服裝造型裡的創作與想像",
@@ -4479,7 +4461,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6afb38c926b3245efc7537f5",
@@ -4641,7 +4623,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6afeb30b26b3245efc75382d",
@@ -4713,16 +4695,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-"start_date": "2026/12/15"
-},
-{
-"uid": "6b06a61326b3245efc753880",
-"category": "電影",
-"title": "12月高雄市電影館｜窗外有藍天 4K經典數位修復",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC78G",
-"start_date": "2026/12/15"
+"start_date": "2026/12/23"
 },
 {
 "uid": "6b06a61326b3245efc753881",
@@ -4749,7 +4722,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6b06a61326b3245efc753885",
@@ -4758,7 +4731,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6b06a61326b3245efc753886",
@@ -4794,7 +4767,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6b0804be26b3245efc75388f",
@@ -4803,7 +4776,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-"start_date": "2026/12/15"
+"start_date": "2026/12/16"
 },
 {
 "uid": "6b0804be26b3245efc753890",
@@ -5038,6 +5011,15 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
 "start_date": "2026/12/18"
+},
+{
+"uid": "6b20cc6026b3246558cc5109",
+"category": "電影",
+"title": "VR體感劇院｜單元C《無法離開的人》",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F9G",
+"start_date": "2027/02/19"
 },
 {
 "uid": "681fa5d226b3242b74a3ba7f",
