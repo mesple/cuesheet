@@ -1,6 +1,6 @@
 {
  "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。 電子報搶先預告（2026-12-03 新增）：該筆加 \"newsletter_early\": true，場次全在電子報精簡版 30 天視窗之後時，列在國內活動欄末「搶先預告」；場次進入視窗後自動回到所屬地區。與 list_early（只管活動頁）分開設定。",
- "updated": "2026-12-03",
+ "updated": "2026-12-15",
  "events": [
   {
    "uid": "manual-mna-twilight-new-moon-2026",
@@ -276,6 +276,155 @@
    "list_early": true,
    "note": "作曲家 Evan Call 出席",
    "newsletter_early": true
+  },
+  {
+   "uid": "manual-mna-attack-on-titan-beyond-the-walls-2027",
+   "title": "《進擊的巨人》—Beyond the Walls 世界巡演—",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1FK94VM",
+   "tickets": "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1FK94VM",
+   "source": "新聞",
+   "source_links": [
+    "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1FK94VM",
+    "https://woman.udn.com/woman/story/123162/9757044"
+   ],
+   "shows": [
+    {
+     "time": "2027/02/12 19:30:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/02/13 14:30:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/02/13 19:30:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/02/14 12:00:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/02/14 17:00:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/02/15 19:30:00",
+     "venue": "臺中國家歌劇院",
+     "city": "臺中市"
+    }
+   ],
+   "internal_note": "12/15 編輯指定補登，場次、場館、票價依 MNA 售票頁。主辦：MNA 牛耳藝術。音樂監製：澤野弘之、山本康太；世界巡演官方指定歌手、搖滾樂隊、交響樂團與合唱團。票價青年席 300 元，一般 1,980–3,980 元；9/22 開賣，優先購買區已售完。"
+  },
+  {
+   "uid": "manual-ff14-eorzean-symphony-taipei-2027",
+   "title": "FINAL FANTASY XIV ORCHESTRA CONCERT 2027 -Eorzean Symphony-",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://www.4gamers.com.tw/news/detail/83486/final-fantasy-xiv-eorzean-symphony-2027-world-tour-taipei-concert",
+   "tickets": "https://ticketplus.com.tw/activity/59aee460d49399a56ca0e0157f059985",
+   "source": "新聞",
+   "source_links": [
+    "https://www.4gamers.com.tw/news/detail/83486/final-fantasy-xiv-eorzean-symphony-2027-world-tour-taipei-concert",
+    "https://www.invenglobal.com/articles/29058/final-fantasy-xiv-orchestra-concert-eorzean-symphony-announces-first-world-tour-for-2027"
+   ],
+   "shows": [
+    {
+     "time": "2027/04/20 19:30:00",
+     "venue": "國家音樂廳",
+     "city": "臺北市"
+    },
+    {
+     "time": "2027/04/21 19:30:00",
+     "venue": "國家音樂廳",
+     "city": "臺北市"
+    }
+   ],
+   "internal_note": "12/15 編輯指定補登。依新聞，未經官方頁確認（遠大售票頁需 JavaScript，讀不到）；日期與場館 4Gamers、Inven Global 兩則一致，開演時間 19:30 僅見於 4Gamers。主辦：大鴻藝術 BIG ART／大福音樂 HAPPY MUSIC（主辦執行），企劃製作 PROMAX。一般售票 2026/12/23 12:00 於遠大售票（實名抽選 12/7–12/9 已結束）。",
+   "list_early": true
+  },
+  {
+   "uid": "manual-conbello-broadway-2027",
+   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://www.opentix.life/event/2099675200914427904",
+   "tickets": "https://www.opentix.life/event/2099675200914427904",
+   "source": "新聞",
+   "source_links": [
+    "https://moonvoke.com/posts/kuang-mei-brilliant-broadway-symphonic-concert-tour-2027/",
+    "https://www.npac-ntt.org/program/events/c-bfBNOqYHV0r"
+   ],
+   "shows": [
+    {
+     "time": "2027/01/02",
+     "time_tbd": true,
+     "venue": "國家音樂廳",
+     "city": "臺北市"
+    },
+    {
+     "time": "2027/01/03",
+     "time_tbd": true,
+     "venue": "臺中國家歌劇院大劇院",
+     "city": "臺中市"
+    },
+    {
+     "time": "2027/01/30",
+     "time_tbd": true,
+     "venue": "衛武營音樂廳",
+     "city": "高雄市"
+    }
+   ],
+   "internal_note": "12/15 編輯指定補登（邊緣個案：百老匯曲目，含《美女與野獸》《獅子王》，另有《歌劇魅影》《悲慘世界》《媽媽咪呀！》《貓》《綠野仙蹤》《西城故事》等）。依喚月部落格，未經官方頁確認；1/2 起始日另與文化部開放資料（candidates.json）一致。OPENTIX、臺中歌劇院節目頁、狂美官網都讀不到，開演時間未取得，公布或確認後補上。主辦：狂美交響管樂團。"
+  },
+  {
+   "uid": "manual-tso-kings-singers-christmas-2026",
+   "title": "【2026 TSO 特別企劃】國王歌手與TSO的聖誕音樂會",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://www.tso.gov.taipei/News_Content.aspx?n=BC7BED8580080804&sms=8BB1830722073F63&s=FB780D2391DD88FD",
+   "tickets": "https://www.opentix.life/event/2080142462134394880",
+   "source": "新聞",
+   "source_links": [
+    "https://www.tso.gov.taipei/News_Content.aspx?n=BC7BED8580080804&sms=8BB1830722073F63&s=FB780D2391DD88FD",
+    "https://www.concert.com.tw/theme/detail.jsp?uid=19769501"
+   ],
+   "shows": [
+    {
+     "time": "2026/12/18 19:30:00",
+     "venue": "國家音樂廳",
+     "city": "臺北市"
+    }
+   ],
+   "internal_note": "12/15 編輯指定補登（邊緣個案：聖誕音樂會，曲目含「迪士尼經典選曲」，TSO 官網未列具體曲名）。時間、場館、曲目依 TSO 官網。主辦：臺北市立交響樂團。演出：國王歌手 The King's Singers、臺北市立交響樂團，指揮楊智欽。其他曲目：A Christmas Scherzo、洪佩爾汀克《韓賽爾與葛麗特》序曲、柴可夫斯基《胡桃鉗》組曲。concert.com.tw 標為錄影場。"
+  },
+  {
+   "uid": "manual-toho-spirited-away-stage-2026",
+   "title": "《神隱少女》舞台劇",
+   "category": "音樂",
+   "organizer": [],
+   "web": "https://www.opentix.life/event/2054505084713033728",
+   "tickets": "https://www.opentix.life/event/2054505084713033728",
+   "source": "新聞",
+   "source_links": [
+    "https://www.businesstoday.com.tw/article/category/183030/post/202606290047/",
+    "https://city.gvm.com.tw/article/131175"
+   ],
+   "run": {
+    "start": "2026/12/17",
+    "end": "2027/01/31",
+    "venue": "國家戲劇院",
+    "city": "臺北市"
+   },
+   "shows": [],
+   "internal_note": "12/15 編輯指定補登（邊緣個案：舞台劇，不是音樂會）。依新聞，未經官方頁確認；今周刊、遠見兩則都寫 12/17–2027/1/31、國家戲劇院、共 50 場。concert.com.tw 的結束日一處寫 1/1、一處寫 1/31，以新聞為準。製作：東寶株式會社，吉卜力工作室監修；改編導演 John Caird。用 run 欄位只列一筆，不逐場列出 50 場。category 沿用「音樂」，活動頁與電子報的類型會顯示為「音樂會」。"
   }
  ]
 }
