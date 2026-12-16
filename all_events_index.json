@@ -18,15 +18,6 @@
 "start_date": "2026/12/20"
 },
 {
-"uid": "6984cd3c26b32454e437c72f",
-"category": "音樂",
-"title": "2026屏東演藝廳『消失的密室』管風琴室導覽",
-"performer": "",
-"description": "",
-"web": "https://www.opentix.life/program/1998231506403491841",
-"start_date": "2026/12/16"
-},
-{
 "uid": "699dd9cf26b32454e437ca83",
 "category": "音樂",
 "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
@@ -2576,7 +2567,7 @@
 {
 "uid": "6b007eca26b3245efc753856",
 "category": "音樂",
-"title": "桐樂管樂團定期音樂會",
+"title": "桐樂管樂團年度音樂會",
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2122938463649124352",
@@ -3111,7 +3102,7 @@
 "performer": "",
 "description": "",
 "web": "https://www.opentix.life/program/2127967757282078721",
-"start_date": "2026/12/16"
+"start_date": "2026/12/29"
 },
 {
 "uid": "6b11a25b26b3245efc7538ee",
@@ -3688,6 +3679,96 @@
 "description": "",
 "web": "https://www.opentix.life/program/2130140036444590080",
 "start_date": "2027/03/20"
+},
+{
+"uid": "6b21748026b3246558cc510a",
+"category": "音樂",
+"title": "2027臺灣戲曲藝術節：臺灣國樂團《摩登島城》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2121172265134096385",
+"start_date": "2027/04/24"
+},
+{
+"uid": "6b21748126b3246558cc510b",
+"category": "音樂",
+"title": "2027高雄管樂節",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127693840785715201",
+"start_date": "2027/02/01"
+},
+{
+"uid": "6b21748126b3246558cc510c",
+"category": "音樂",
+"title": "「聽你 聽我」台北世紀合唱團創團四十週年團慶音樂會",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2127949730034880513",
+"start_date": "2027/01/24"
+},
+{
+"uid": "6b21748126b3246558cc510d",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品大師名家】《朝聖之路》汪奕聞．貝多芬鋼琴奏鳴曲全集",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2129864370739503105",
+"start_date": "2027/09/04"
+},
+{
+"uid": "6b21748126b3246558cc510e",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品室內樂節】《音樂家的無聊人生—貝多芬與他的維也納「哥兒們」》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130125295848574977",
+"start_date": "2027/03/14"
+},
+{
+"uid": "6b21748126b3246558cc510f",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品室內樂節】《首席．巔峰再啟—布拉姆斯首部曲》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130132594925993984",
+"start_date": "2027/04/18"
+},
+{
+"uid": "6b21748126b3246558cc5110",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品室內樂節】《巨擘征途IV.—凝望永恆》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130135680036827137",
+"start_date": "2027/05/16"
+},
+{
+"uid": "6b21748126b3246558cc5111",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品室內樂節】《八十載傳奇之聲—Borodin弦樂四重奏》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130141601702916097",
+"start_date": "2027/05/25"
+},
+{
+"uid": "6b21748126b3246558cc5112",
+"category": "音樂",
+"title": "【貝多芬200系列—誠品室內樂節】《弦音漫遊—穿梭百年光景》",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130145011876847617",
+"start_date": "2027/06/12"
+},
+{
+"uid": "6b21748126b3246558cc5113",
+"category": "音樂",
+"title": "台北愛樂＆灣聲樂團",
+"performer": "",
+"description": "",
+"web": "https://www.opentix.life/program/2130491546967580673",
+"start_date": "2027/02/14"
 },
 {
 "uid": "68950a2f26b324477c8a1474",
@@ -5022,6 +5103,24 @@
 "start_date": "2027/02/19"
 },
 {
+"uid": "6b221aae26b3246558cc5120",
+"category": "電影",
+"title": "1月高雄市電影館｜盧丹的惡魔",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JPGK90",
+"start_date": "2027/01/16"
+},
+{
+"uid": "6b221aae26b3246558cc5121",
+"category": "電影",
+"title": "1月高雄市電影館｜衝破黑暗谷 4K修復",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JPGK9K",
+"start_date": "2027/01/17"
+},
+{
 "uid": "681fa5d226b3242b74a3ba7f",
 "category": "演唱會",
 "title": "「2026年國際沈文程日-小琉球情歌演唱會」 ",
@@ -5101,5 +5200,14 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J0YDF5",
 "start_date": "2027/01/17"
+},
+{
+"uid": "6b221aad26b3246558cc511f",
+"category": "演唱會",
+"title": "T-ARA ENCORE FAN-CON TOUR IN TAIPEI",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IWY82L",
+"start_date": "2027/01/16"
 }
 ]
