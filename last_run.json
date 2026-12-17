@@ -1,21 +1,21 @@
 {
- "run_at": "2026-12-16T18:12:00+08:00",
+ "run_at": "2026-12-17T11:14:26+08:00",
  "categories": {
   "音樂": {
-   "fetched": 419,
+   "fetched": 19,
    "baseline": 419,
-   "attempts": 1,
-   "error": null
+   "attempts": 4,
+   "error": "疑似資料不完整：19 筆，基準 419 筆（共試 4 次），沿用上次資料"
   },
   "講座": {
-   "fetched": 66,
-   "baseline": 66,
+   "fetched": 54,
+   "baseline": 54,
    "attempts": 1,
    "error": null
   },
   "電影": {
-   "fetched": 84,
-   "baseline": 84,
+   "fetched": 42,
+   "baseline": 42,
    "attempts": 1,
    "error": null
   },
@@ -26,7 +26,9 @@
    "error": null
   }
  },
- "carried_over": [],
+ "carried_over": [
+  "音樂"
+ ],
  "matched_events": 9,
- "candidates": 4
+ "candidates": 0
 }
