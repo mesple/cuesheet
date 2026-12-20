@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T10:07:00+08:00",
+ "run_at": "2026-12-20T09:54:29+08:00",
  "categories": {
   "音樂": {
    "fetched": 19,
@@ -8,14 +8,14 @@
    "error": "疑似資料不完整：19 筆，基準 419 筆（共試 4 次），沿用上次資料"
   },
   "講座": {
-   "fetched": 49,
-   "baseline": 49,
+   "fetched": 46,
+   "baseline": 46,
    "attempts": 1,
    "error": null
   },
   "電影": {
-   "fetched": 47,
-   "baseline": 47,
+   "fetched": 54,
+   "baseline": 54,
    "attempts": 1,
    "error": null
   },
