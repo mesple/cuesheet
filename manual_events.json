@@ -1,6 +1,6 @@
 {
  "說明": "新聞搜尋補漏：民間主辦、未登錄文化部開放資料的活動。格式同 events.json；source 一律為「新聞」，source_links 列出確認用的主辦頁或新聞。時間未公布的場次 time 只寫日期並加 time_tbd。編輯每期更新，過期場次由 build_section.py 自動略過。 note 會顯示在電子報與活動頁給讀者看；只給編輯看的註記寫在 internal_note。 長期展覽用 run 欄位（start、end、venue、city），shows 留空；電子報與活動頁只列一筆並顯示展期。 電子報搶先預告（2026-12-03 新增）：該筆加 \"newsletter_early\": true，場次全在電子報精簡版 30 天視窗之後時，列在國內活動欄末「搶先預告」；場次進入視窗後自動回到所屬地區。與 list_early（只管活動頁）分開設定。",
- "updated": "2026-12-15",
+ "updated": "2026-12-20",
  "events": [
   {
    "uid": "manual-mna-twilight-new-moon-2026",
@@ -425,6 +425,65 @@
    },
    "shows": [],
    "internal_note": "12/15 編輯指定補登（邊緣個案：舞台劇，不是音樂會）。依新聞，未經官方頁確認；今周刊、遠見兩則都寫 12/17–2027/1/31、國家戲劇院、共 50 場。concert.com.tw 的結束日一處寫 1/1、一處寫 1/31，以新聞為準。製作：東寶株式會社，吉卜力工作室監修；改編導演 John Caird。用 run 欄位只列一筆，不逐場列出 50 場。category 沿用「音樂」，活動頁與電子報的類型會顯示為「音樂會」。"
+  },
+  {
+   "uid": "manual-tfai-heima-2027",
+   "title": "《聽風的歌》Heima（Sigur Rós 紀錄片）放映",
+   "category": "電影",
+   "organizer": [],
+   "web": "https://www.opentix.life/event/2129831700052156417",
+   "tickets": "https://www.opentix.life/event/2129831700052156417",
+   "source": "新聞",
+   "source_links": [
+    "https://www.opentix.life/event/2129831700052156417",
+    "https://www.opentix.life/o/tfai?tab=2133022312742100992",
+    "https://www.facebook.com/TaiwanFilmAndAudiovisualInstitute/posts/pfbid0YaUHChjG8WBhAQNr6Vmsr4CspAG4NtKB1Xc1WPCvxi4WGB1jWfULbpKAzfcEk1p2l"
+   ],
+   "shows": [
+    {
+     "time": "2027/02/13 13:50:00",
+     "venue": "國家電影及視聽文化中心 大影格",
+     "city": "新北市"
+    },
+    {
+     "time": "2027/02/21 14:00:00",
+     "venue": "國家電影及視聽文化中心 大影格",
+     "city": "新北市"
+    },
+    {
+     "time": "2027/02/28 16:00:00",
+     "venue": "國家電影及視聽文化中心 小影格",
+     "city": "新北市"
+    }
+   ],
+   "internal_note": "Sigur Rós 2006 冰島巡演紀錄片，導演 Dean DeBlois，2007，97 分鐘（TFAI「轟鳴與低語：冰島樂人對望」2027/2/13–2/28 特別企劃）。12/20 編輯指定補登，場次、場館、票價依 OPENTIX 節目頁與國影中心 12/15 粉專貼文。主辦：國家電影及視聽文化中心。票價全票 260、TFAI 會員／學生 180；1–2 月套票 6 張 990。會員 12/18 搶先啟售，12/21 12:00 全面啟售。OPENTIX 12/20 查：2/13 場剩 96、2/21 場剩 118；2/28 小影格場見於粉專貼文，OPENTIX 小影格分頁未點開確認。"
+  },
+  {
+   "uid": "manual-tfai-last-and-first-men-2027",
+   "title": "《後人類傳說》Last and First Men（約翰約翰森遺作）放映",
+   "category": "電影",
+   "organizer": [],
+   "web": "https://www.opentix.life/event/2129832540567900161",
+   "tickets": "https://www.opentix.life/event/2129832540567900161",
+   "source": "新聞",
+   "source_links": [
+    "https://www.opentix.life/event/2129832540567900161",
+    "https://www.opentix.life/o/tfai?tab=2133022312742100992",
+    "https://www.facebook.com/TaiwanFilmAndAudiovisualInstitute/posts/pfbid0YaUHChjG8WBhAQNr6Vmsr4CspAG4NtKB1Xc1WPCvxi4WGB1jWfULbpKAzfcEk1p2l"
+   ],
+   "shows": [
+    {
+     "time": "2027/02/13 15:50:00",
+     "venue": "國家電影及視聽文化中心 小影格",
+     "city": "新北市"
+    },
+    {
+     "time": "2027/02/21 16:00:00",
+     "venue": "國家電影及視聽文化中心 小影格",
+     "city": "新北市"
+    }
+   ],
+   "internal_note": "Jóhann Jóhannsson 執導並配樂的遺作，蒂妲史雲頓旁白，2020，71 分鐘（TFAI「轟鳴與低語：冰島樂人對望」2027/2/13–2/28 特別企劃）。12/20 編輯指定補登，場次、場館、票價依 OPENTIX 節目頁與國影中心 12/15 粉專貼文。主辦：國家電影及視聽文化中心。票價全票 260、TFAI 會員／學生 180；1–2 月套票 6 張 990。會員 12/18 搶先啟售，12/21 12:00 全面啟售。OPENTIX 12/20 查：兩場都只剩 1 張（會員預售後近乎售完，粉專留言也說已賣完）；12/21 全面啟售後可能仍無票，編輯決定是否照列。"
   }
  ]
 }
