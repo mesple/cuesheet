@@ -842,7 +842,7 @@
    "tags": [
     "獎項"
    ],
-   "internal_note": "本期專題一，編輯 12/16 選定，Claude 擬稿待編輯改寫。合併原快訊 102、103、104、107。12/16 03:30 已更新奧斯卡短名單（Awards Daily、THR、Variety 轉載三份一致）。12/18 已更新 Astra 結果：Göransson《奧德賽》獲最佳配樂（Next Best Picture、Gold Derby、Awards Radar 一致）。 12/18 加 SCL 第 8 屆入圍（FMR 12/16），編輯同意。 12/20 編輯改寫內文與標題、加 Spotify 播放清單；SCL 一句隨編輯改寫拿掉，表格與時程的 SCL 保留。 12/20 編輯指定補一句 SCL（第 4 段末）；主視覺為編輯提供的 Gemini 生成插圖，依 2026-12-collector 先例標「插圖：Gemini 生成」，wide。 12/20 13:52 編輯指定播放清單段移到表格前。 12/20 編輯指定單則頁圖片面積增加 24%：page_height 334（300×√1.24）。",
+   "internal_note": "本期專題一，編輯 12/16 選定，Claude 擬稿待編輯改寫。合併原快訊 102、103、104、107。12/16 03:30 已更新奧斯卡短名單（Awards Daily、THR、Variety 轉載三份一致）。12/18 已更新 Astra 結果：Göransson《奧德賽》獲最佳配樂（Next Best Picture、Gold Derby、Awards Radar 一致）。 12/18 加 SCL 第 8 屆入圍（FMR 12/16），編輯同意。 12/20 編輯改寫內文與標題、加 Spotify 播放清單；SCL 一句隨編輯改寫拿掉，表格與時程的 SCL 保留。 12/20 編輯指定補一句 SCL（第 4 段末）；主視覺為編輯提供的 Gemini 生成插圖，依 2026-12-collector 先例標「插圖：Gemini 生成」，wide。 12/20 13:52 編輯指定播放清單段移到表格前。 12/20 編輯指定單則頁主圖與內文同寬（寬幅圖滿欄）。",
    "media": [
     {
      "kind": "image",
@@ -850,8 +850,7 @@
      "caption": "",
      "credit": "Gemini 生成",
      "credit_prefix": "插圖",
-     "wide": true,
-     "page_height": 334
+     "wide": true
     }
    ]
   },

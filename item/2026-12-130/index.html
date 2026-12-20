@@ -104,7 +104,9 @@ h2.item-title{font-family:"Noto Serif TC",Georgia,serif;font-size:32px;line-heig
 .media.single.wide img{max-width:100%}
 .media.sq figure{width:fit-content;max-width:100%}
 .media.sq img{height:var(--h,300px);width:auto;max-width:100%;object-fit:contain}   /* 新聞單則頁圖片高 300、寬度依原圖比例（編輯 2026-10-31 指定） */
-@media (max-width:600px){.media.sq img{height:auto}}   /* 手機上寬圖放不下時改依寬度縮小，避免變形 */
+@media (max-width:600px){.media.sq img{height:auto}}
+.media.sq.wide figure{width:auto}
+.media.sq.wide img{height:auto;width:100%}   /* 新聞單則頁的寬幅圖也滿欄寬，與內文同寬（編輯 2026-12-20 指定） */   /* 手機上寬圖放不下時改依寬度縮小，避免變形 */
 .byline a{color:var(--teal);text-decoration:none}.byline a:hover{text-decoration:underline}
 .items .pill.col{background:var(--teal);color:var(--paper)}
 .items p.sum{font-size:15px;line-height:1.85;color:var(--ink)}
@@ -229,7 +231,7 @@ var n=0,t=setInterval(function(){if(!document.getElementById('cue-sub')||++n>20)
 <p class="deck">《Behemoth!》連奪四個影評人協會獎，卻無緣奧斯卡；20 部配樂短名單揭曉，Ludwig Göransson《奧德賽》走得最穩，John Williams《揭密日》過關，佐藤直紀《哥吉拉-0.0》與何國杰《滄海琴聲》止步。</p>
 
 <p class="dateline">2026 年 12 月 15 日</p>
-<div class="media single wide sq"><figure><img src="https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-news-feature-awards.jpg" alt="頒獎季起跑：最會得獎的配樂，去不了奧斯卡" loading="lazy" style="--h:334px"><figcaption>圖片來源：Gemini 生成</figcaption></figure></div>
+<div class="media single wide sq"><figure><img src="https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-news-feature-awards.jpg" alt="頒獎季起跑：最會得獎的配樂，去不了奧斯卡" loading="lazy"><figcaption>圖片來源：Gemini 生成</figcaption></figure></div>
 
 <div class="body"><p>9 位作曲家合寫的《Behemoth!》，金球獎與評論家選擇獎都入圍，卻早在 12 月初就被影藝學院判定不具參賽資格。美國時間 12/15，奧斯卡公布 20 部配樂短名單，上頭自然沒有它。</p>
 <p>短名單中，誰斬獲最多？已經拿下三座奧斯卡的 Ludwig Göransson，目前暫居領先位置。這個與貝多芬同名的瑞典人，以《奧德賽》（The Odyssey）拿下好萊塢媒體音樂獎（HMMA）劇情片配樂、堪薩斯城影評人協會獎與 Astra 最佳配樂，而金球獎、評論家選擇獎也都入圍，奧斯卡短名單也順利過關。這是他第五度入圍金球獎，前面的《奧本海默》與《罪人》都讓他抱回了獎座。</p>
