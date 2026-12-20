@@ -64,7 +64,7 @@ h2.item-title{font-family:"Noto Serif TC",Georgia,serif;font-size:32px;line-heig
 .media.single img{max-width:360px}
 .media.single.wide img{max-width:100%}
 .media.sq figure{width:fit-content;max-width:100%}
-.media.sq img{height:300px;width:auto;max-width:100%;object-fit:contain}   /* 新聞單則頁圖片高 300、寬度依原圖比例（編輯 2026-10-31 指定） */
+.media.sq img{height:var(--h,300px);width:auto;max-width:100%;object-fit:contain}   /* 新聞單則頁圖片高 300、寬度依原圖比例（編輯 2026-10-31 指定） */
 @media (max-width:600px){.media.sq img{height:auto}}   /* 手機上寬圖放不下時改依寬度縮小，避免變形 */
 .byline a{color:var(--teal);text-decoration:none}.byline a:hover{text-decoration:underline}
 .items .pill.col{background:var(--teal);color:var(--paper)}
@@ -207,7 +207,9 @@ def media_html(it, title):
             figs.append(f'<figure><a class="yt" href="https://www.youtube.com/watch?v={m["id"]}"><img src="{yt_thumb(m["id"])}" alt="{escape(title)} YouTube 預覽" loading="lazy"><span>▶ 到 YouTube 觀看</span></a>'
                         + (f"<figcaption>{cap}</figcaption>" if cap else "") + "</figure>")
             continue
-        img = f'<img src="{m["url"]}" alt="{escape(m.get("caption") or title)}" loading="lazy">'
+        # media 可指定 page_height（px）：新聞單則頁圖片高度，預設 300（編輯 2026-12-20 指定，用於 2026-12-130 放大 24% 面積）
+        hstyle = f' style="--h:{int(m["page_height"])}px"' if m.get("page_height") else ""
+        img = f'<img src="{m["url"]}" alt="{escape(m.get("caption") or title)}" loading="lazy"{hstyle}>'
         if m.get("link"):
             img = f'<a href="{m["link"]}">{img}</a>'
         cap = []
