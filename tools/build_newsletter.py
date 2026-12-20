@@ -298,11 +298,11 @@ def flash_li(it, li_style="margin-bottom:10px;", li_style_sub="margin-bottom:12p
     return f'<li style="{li_style_sub}">{head}{inline(lead)}{sub}<div style="margin-top:3px;">（{src_list(it)}）</div></li>'
 
 
-def news_flash(items):
+def news_flash(items, split=None):
     """快訊不放圖（編輯 2026-11-19 指定：放圖版面不整齊）；item 有 media 也不顯示。"""
     if not items:
         return ""
-    half = (len(items) + 1) // 2
+    half = split or (len(items) + 1) // 2   # issues 的 flash_split：左欄放幾則，用來平衡兩欄長度
     def ol(chunk, start):
         lis = "".join(flash_li(it) for it in chunk)
         return f'<ol start="{start}" style="margin:0;padding-left:22px;font-size:14px;line-height:1.7;">{lis}</ol>'
@@ -513,7 +513,7 @@ def render(issue, by, email=True, tpl=False):
             items = pick(name)
             o.append({"重磅點評": lambda: prime_picks(items, tpl), "唱片架": lambda: record_shelf(items, tpl),
                       "精選試聽": lambda: take_a_bite(items, tpl), "作曲家專訪": lambda: interviews(items, tpl),
-                      "快訊": lambda: news_flash(items), "社群雷達": lambda: community(items, tpl),
+                      "快訊": lambda: news_flash(items, issue.get("flash_split")), "社群雷達": lambda: community(items, tpl),
                       "歐亞觀察": lambda: eurasia(items, pick(name, "list"), tpl),
                       "In memoriam": lambda: memoriam(items, pick(name, "brief"), tpl)}[name]())
     o.append(footer(issue, email))

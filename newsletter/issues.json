@@ -58,6 +58,18 @@
       "image": "images/2026-12/cue-2026-12-feature-relay.jpg",
       "cover": "images/2026-12/cue-2026-12-feature-relay.jpg",
       "cover_credit": "圖片：Gemini 生成"
+    },
+    {
+      "slug": "2026-12-news",
+      "label": "2026 年 12 月號 · 配樂新訊版",
+      "date": "2026-12-20",
+      "title": "頒獎季起跑：最會得獎的配樂，去不了奧斯卡",
+      "special": false,
+      "editor_note": "頒獎季起跑，9 位作曲家合寫的《Behemoth!》，12 月接連拿下洛杉磯、華盛頓、芝加哥、波士頓四個影評人協會的最佳配樂，卻被奧斯卡拒於門外。奧斯卡短名單揭曉，誰過關、誰止步，看表就知道。這個月我們送走了百歲的 Laurence Rosenthal，辭世前一週，他還在計畫寫新曲，無論幾歲，千萬別溫馴走入良夜。",
+      "edition": "news",
+      "image": "images/2026-12/cue-2026-12-news-feature-awards.jpg",
+      "cover": "images/2026-12/cue-2026-12-news-feature-awards.jpg",
+      "cover_credit": "圖片：Gemini 生成"
     }
   ]
 }

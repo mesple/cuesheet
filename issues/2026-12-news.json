@@ -1,0 +1,74 @@
+{
+ "issue": "2026-12-news",
+ "label": "2026 年 12 月號 · 配樂新訊版",
+ "edition": "news",
+ "kicker": "FILM MUSIC NEWSLETTER · DECEMBER 2026 · 配樂新訊版",
+ "date": "2026-12-20",
+ "editor_note": "頒獎季起跑，9 位作曲家合寫的《Behemoth!》，12 月接連拿下洛杉磯、華盛頓、芝加哥、波士頓四個影評人協會的最佳配樂，卻被奧斯卡拒於門外。奧斯卡短名單揭曉，誰過關、誰止步，看表就知道。這個月我們送走了百歲的 Laurence Rosenthal，辭世前一週，他還在計畫寫新曲，無論幾歲，千萬別溫馴走入良夜。",
+ "feature": [
+  "2026-12-130",
+  "2026-12-123"
+ ],
+ "sections": [
+  {
+   "section": "本期專題",
+   "items": [
+    "2026-12-130",
+    "2026-12-123"
+   ]
+  },
+  {
+   "section": "快訊",
+   "items": [
+    "2026-12-101",
+    "2026-12-106",
+    "2026-12-105",
+    "2026-12-109",
+    "2026-12-131",
+    "2026-12-108"
+   ]
+  },
+  {
+   "section": "社群雷達",
+   "items": [
+    "2026-12-110",
+    "2026-12-111",
+    "2026-12-112",
+    "2026-12-127",
+    "2026-12-128",
+    "2026-12-129"
+   ]
+  },
+  {
+   "section": "歐亞觀察",
+   "items": [
+    "2026-12-114"
+   ],
+   "list": [
+    "2026-12-132",
+    "2026-12-115",
+    "2026-12-116",
+    "2026-12-117",
+    "2026-12-118",
+    "2026-12-119",
+    "2026-12-120",
+    "2026-12-121",
+    "2026-12-122"
+   ]
+  },
+  {
+   "section": "In memoriam",
+   "items": [
+    "2026-12-124"
+   ],
+   "brief": [
+    "2026-12-125",
+    "2026-12-126"
+   ]
+  }
+ ],
+ "html": "newsletter/2026-12-news/index.html",
+ "sources_footer": "Variety、IndieWire、Film Music Reporter、Golden Globes、Movie Music UK、Critics Choice Association、Billboard、Awards Radar、Awards Daily、Deadline、TheWrap、Next Best Picture、Chicago Film Critics Association、The Game Awards、The Hollywood Reporter、Society of Composers & Lyricists、On the Score、St. Louis Symphony Orchestra、Melbourne Symphony Orchestra、Hollywood Bowl、Reddit（r/movies、r/oscarrace、r/soundtracks）、JWFan、Film Score Monthly、Quartet Records、Music Box Records、zentralplus、Premium Radio、環球音樂日本、Musicman、Sports Chosun、Asia Economy、Newsinstar、Scannain、Cinezik、Classic FM、NME、PhilSTAR Life、actu.fr、AUTOMATON WEST、Filmfare、Le Monde、The Week、The Cine Bulletin、文化部藝文活動開放資料",
+ "cutoff": "2026 年 12 月 18 日",
+ "flash_split": 5
+}

@@ -1,0 +1,882 @@
+{
+ "issue": "2026-12-news",
+ "items": [
+  {
+   "id": "2026-12-101",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "北美",
+   "date": "2026-12-01",
+   "title": "《Behemoth!》喪失奧斯卡資格，導演痛批裁定",
+   "summary": "影藝學院 12/1 裁定，九人合寫的《Behemoth!》不具第 99 屆奧斯卡原創配樂資格。院方沒有說明原因，《Variety》指出可能與「配樂不得由多位作曲家的音樂拼組」的規則有關。導演 Tony Gilroy 痛批這個決定畫地自限、出於恐懼；Lukas Frank 的歌曲〈Your God Is Sleeping〉仍可角逐原創歌曲。九位作曲家是 Michael Abels、Emily Bear、Lukas Frank、Michael Giacchino、James Newton Howard、Henry Jackman、Nami Melumad、Brandon Roberts 與 Alan Silvestri。",
+   "composers": [
+    "alan-silvestri",
+    "brandon-roberts",
+    "emily-bear",
+    "henry-jackman",
+    "james-newton-howard",
+    "lukas-frank",
+    "michael-abels",
+    "michael-giacchino",
+    "nami-melumad"
+   ],
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/film/news/behemoth-score-ineligible-oscars-tony-gilroy-slams-decision-1236962570/"
+    },
+    {
+     "name": "Yahoo 轉載",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/behemoth-score-ruled-ineligible-oscars-230626069.html"
+    },
+    {
+     "name": "Movie Music UK",
+     "url": "https://moviemusicuk.us/2026/12/07/golden-globe-nominations-2026/"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ]
+  },
+  {
+   "id": "2026-12-105",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "全球",
+   "date": "2026-12-10",
+   "title": "The Game Awards：Justice《GTA VI》奪最佳配樂與音樂",
+   "summary": "法國電子雙人組 Justice 以《Grand Theft Auto VI》獲獎，同組入圍還有《Ace Combat 8》、《Mixtape》、《Phantom Blade Zero》與《薩爾達傳說：時之笛》。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "The Game Awards",
+     "url": "https://thegameawards.com/winners/best-score-and-music"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ]
+  },
+  {
+   "id": "2026-12-106",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "北美",
+   "date": "2026-12-09",
+   "title": "Randy Newman 獲終身成就獎",
+   "summary": "美國作曲家與作詞家協會 12/9 在洛杉磯舉行年終晚宴，Randy Newman 成為第 12 位終身成就獎得主，Marvin Hamlisch 與 Earle Hagen 追授入名人堂；Jon Batiste 12/1 已先在紐約領取大使獎。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/music/music-news/randy-newman-scl-lifetime-achievement-award-1236760905/"
+    },
+    {
+     "name": "SCL",
+     "url": "https://thescl.com/2026/12/"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ]
+  },
+  {
+   "id": "2026-12-108",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "北美",
+   "date": "2026-12-14",
+   "title": "新案速覽",
+   "summary": "- Nitin Sawhney：Andy Serkis《魔戒：咕嚕追緝令》（The Hunt for Gollum），沿用部分 Howard Shore 的魔戒配樂，Kate Winslet 演唱新歌〈Of Wishes and Fishes〉\n- Michael Giacchino：Thomas Bezucha《The Families Stone》\n- Daniel Pemberton：Illumination 動畫《Not Alone》\n- Bryce Dessner：Fernando Meirelles《The Take》\n- Volker Bertelmann：Sam Esmail《Panic Carefully》\n- Son Lux：改編 William Gibson 小說的影集《Neuromancer》\n- Henry Jackman：Skydance 動畫《Eddie and the Beanstalk》\n- Steve Jablonsky：Rawson Marshall Thurber《Voltron》\n- Carlos Rafael Rivera：Andrés Baiz《Fight for ’84》\n- Steven Price：自然紀錄影集《Arctic》\n- Siddhartha Khosla：改編 Jhumpa Lahiri 小說的影集《Unaccustomed Earth》\n- Dan Romer：Phillippou 兄弟的摔角紀錄片《Deathmatch》\n- Shygirl：Jenny Suen《Peaches》（首次為長片配樂）\n- Dave Porter：AMC 影集《Anne Rice’s Mayfair Witches》第 3 季\n- Walter Murphy：Peacock《Ted》動畫影集\n- 另有 Jeff Beal《The Ghost Candidate》、Daniel Rojas《Dear Kevin Bacon》、Marco Beltrami 與 Miles Hankins《Painter》、Andrew Lockington《Frisco King》、Brian H. Kim《K-Pop: The Debut》、Christopher Bear《You Deserve Each Other》、Sean Callery 與 Sara Barone《Trinity》、Danny Bensi 與 Saunder Jurriaans《Timberlake》",
+   "composers": [
+    "daniel-pemberton",
+    "daniel-rojas",
+    "henry-jackman",
+    "howard-shore",
+    "marco-beltrami",
+    "michael-giacchino",
+    "steven-price",
+    "volker-bertelmann"
+   ],
+   "sources": [
+    {
+     "name": "FMR：Sawhney",
+     "url": "https://filmmusicreporter.com/2026/12/14/andy-serkis-the-lord-of-the-rings-the-hunt-for-gollum-to-feature-music-by-nitin-sawhney/"
+    },
+    {
+     "name": "FMR：Giacchino",
+     "url": "https://filmmusicreporter.com/2026/12/14/michael-giacchino-to-return-for-thomas-bezuchas-the-families-stone/"
+    },
+    {
+     "name": "FMR：Pemberton",
+     "url": "https://filmmusicreporter.com/2026/12/09/daniel-pemberton-scoring-illuminations-not-alone/"
+    },
+    {
+     "name": "FMR：Dessner",
+     "url": "https://filmmusicreporter.com/2026/12/01/bryce-dessner-scoring-fernando-meirelles-the-take/"
+    },
+    {
+     "name": "FMR：Bertelmann",
+     "url": "https://filmmusicreporter.com/2026/12/04/volker-bertelmann-scoring-sam-esmails-panic-carefully/"
+    },
+    {
+     "name": "FMR：Son Lux",
+     "url": "https://filmmusicreporter.com/2026/12/08/son-lux-scoring-apple-tvs-neuromancer/"
+    },
+    {
+     "name": "FMR：Jackman",
+     "url": "https://filmmusicreporter.com/2026/12/07/henry-jackman-scoring-skydance-animations-eddie-and-the-beanstalk/"
+    },
+    {
+     "name": "FMR：Jablonsky",
+     "url": "https://filmmusicreporter.com/2026/12/01/steve-jablonsky-scoring-rawson-marshall-thurbers-voltron/"
+    },
+    {
+     "name": "FMR：Rivera",
+     "url": "https://filmmusicreporter.com/2026/11/24/carlos-rafael-rivera-scoring-andres-baizs-fight-for-84/"
+    },
+    {
+     "name": "FMR：Price",
+     "url": "https://filmmusicreporter.com/2026/12/07/steven-price-scoring-netflixs-arctic/"
+    },
+    {
+     "name": "FMR：Khosla",
+     "url": "https://filmmusicreporter.com/2026/12/11/siddhartha-khosla-scoring-netflixs-unaccustomed-earth/"
+    },
+    {
+     "name": "FMR：Romer",
+     "url": "https://filmmusicreporter.com/2026/12/09/dan-romer-scoring-danny-michael-phillippous-deathmatch/"
+    },
+    {
+     "name": "FMR：Shygirl",
+     "url": "https://filmmusicreporter.com/2026/12/09/shygirl-scoring-jenny-suens-peaches/"
+    },
+    {
+     "name": "FMR：Porter",
+     "url": "https://filmmusicreporter.com/2026/12/17/dave-porter-scoring-amcs-anne-rices-mayfair-witches-salem-coven/"
+    },
+    {
+     "name": "FMR：Murphy",
+     "url": "https://filmmusicreporter.com/2026/12/17/walter-murphy-scoring-peacocks-ted-the-animated-series/"
+    },
+    {
+     "name": "FMR：Beal",
+     "url": "https://filmmusicreporter.com/2026/12/09/jeff-beal-scoring-kelly-duane-de-la-vegas-the-ghost-candidate/"
+    },
+    {
+     "name": "FMR：Rojas",
+     "url": "https://filmmusicreporter.com/2026/12/09/daniel-rojas-scoring-payman-benzs-dear-kevin-bacon/"
+    },
+    {
+     "name": "FMR：Beltrami",
+     "url": "https://filmmusicreporter.com/2026/12/08/marco-beltrami-miles-hankins-scoring-garrett-warrens-painter/"
+    },
+    {
+     "name": "FMR：Lockington",
+     "url": "https://filmmusicreporter.com/2026/12/12/andrew-lockington-scoring-paramounts-frisco-king/"
+    },
+    {
+     "name": "FMR：Kim",
+     "url": "https://filmmusicreporter.com/2026/11/23/brian-h-kim-scoring-benson-lees-k-pop-the-debut/"
+    },
+    {
+     "name": "FMR：Bear",
+     "url": "https://filmmusicreporter.com/2026/12/08/christopher-bear-scoring-abby-kohns-marc-silversteins-you-deserve-each-other/"
+    },
+    {
+     "name": "FMR：Callery",
+     "url": "https://filmmusicreporter.com/2026/12/01/sean-callery-sara-barone-scoring-netflixs-trinity/"
+    },
+    {
+     "name": "FMR：Bensi",
+     "url": "https://filmmusicreporter.com/2026/12/11/danny-bensi-saunder-jurriaans-scoring-apple-tvs-timberlake/"
+    }
+   ],
+   "web": false,
+   "tags": [
+    "新案"
+   ]
+  },
+  {
+   "id": "2026-12-109",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "全球",
+   "date": "2026-12-01",
+   "title": "電影音樂會：《航海王》與《星際大戰》",
+   "summary": "聖路易交響樂團 2027/1/2–3 在 Powell Hall 演出田中公平的《One Piece in Concert》；墨爾本交響樂團 2027/4/28–5/1 在 Hamer Hall 現場演奏 John Williams 的《星際大戰四部曲：曙光乍現》。洛杉磯好萊塢露天劇場 2027/4/2–3 演出《Star Wars in Concert: The Skywalker Saga》，Sarah Hicks 指揮，串起九部電影的配樂，慶祝《星際大戰》50 週年。",
+   "composers": [
+    "john-williams"
+   ],
+   "sources": [
+    {
+     "name": "SLSO",
+     "url": "https://slso.org/press-261123-january-27/"
+    },
+    {
+     "name": "Melbourne Symphony Orchestra",
+     "url": "https://www.mso.com.au/performance/2027-star-wars-a-new-hope-in-concert"
+    },
+    {
+     "name": "Hollywood Bowl",
+     "url": "https://www.hollywoodbowl.com/events/star-wars-in-concert-vqnkyrj7"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "音樂活動"
+   ]
+  },
+  {
+   "id": "2026-12-110",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-12-09",
+   "title": "《Behemoth!》沒資格，算不算遺珠？",
+   "summary": "影迷分成兩派：一派認為這個獎本來就是表彰一部完整統一的配樂，九人各寫十幾分鐘，不合獎項本意；另一派反問，劇本可以多人合寫、一起提名，配樂為什麼不行？也有人說，沒有資格就談不上被冷落，但影藝學院的解讀有點荒謬，因為 Hans Zimmer 和許多作曲家本來就帶著團隊工作。",
+   "composers": [
+    "hans-zimmer"
+   ],
+   "sources": [
+    {
+     "name": "r/movies",
+     "url": "https://www.reddit.com/r/movies/comments/1yai51e/tony_gilroys_behemoth_score_ruled_ineligible_for/"
+    },
+    {
+     "name": "r/oscarrace",
+     "url": "https://www.reddit.com/r/oscarrace/comments/1yhcflo/opinion_behemoth_missing_the_best_score_category/"
+    }
+   ],
+   "web": true
+  },
+  {
+   "id": "2026-12-111",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-11-23",
+   "title": "史匹柏的西部片，John Williams 會寫嗎？",
+   "summary": "史匹柏正在籌備一部西部片，改編 Kevin Barry 小說《The Heart in Winter》，由 Paul Thomas Anderson 編劇，樂迷的討論立刻轉向配樂。有人期待 Aaron Copland 式的開闊大主題，也有人預料會是內斂的現代西部片，以鋼琴或小編制為主，大段動作戲不配樂。有人推算《揭密日》還有約 50 分鐘錄好卻沒用上的音樂，延伸追問：史匹柏從《林肯》以後，是不是刻意少用配樂？John Williams 是否參與，目前沒有任何證實。",
+   "composers": [
+    "john-williams"
+   ],
+   "sources": [
+    {
+     "name": "JWFan 第 4 頁",
+     "url": "https://www.jwfan.com/forums/index.php?/topic/38104-steven-spielberg-developing-a-western-movie/page/4/"
+    },
+    {
+     "name": "第 6 頁",
+     "url": "https://www.jwfan.com/forums/index.php?/topic/38104-steven-spielberg-developing-a-western-movie/page/6/"
+    }
+   ],
+   "web": true
+  },
+  {
+   "id": "2026-12-112",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-11-25",
+   "title": "《復仇者聯盟：末日崛起》：樂迷最想聽到誰的主題？",
+   "summary": "Alan Silvestri 花了兩年寫成《復仇者聯盟：末日崛起》（Avengers: Doomsday）配樂，專輯 12/11 上架。發行前的討論裡，樂迷最期待角色主題能延續：希望 Son Lux 的《雷霆特攻隊*》主題、Joel P. West 的尚氣主題都能回來。也有人懷疑，這次很難重現《無限之戰》與《終局之戰》的衝擊。",
+   "composers": [
+    "alan-silvestri"
+   ],
+   "sources": [
+    {
+     "name": "r/soundtracks",
+     "url": "https://www.reddit.com/r/soundtracks/comments/1y2ewpr/alan_silvestri_has_completed_the_score_for/"
+    },
+    {
+     "name": "Film Music Reporter",
+     "url": "https://filmmusicreporter.com/2026/12/10/avengers-doomsday-soundtrack-album-details/"
+    }
+   ],
+   "web": true,
+   "internal_note": "12/16 改時態：樂迷意見出自 11/25 討論串，在專輯上架前。專輯屬發行，1 月深度聆聽版唱片架若收，避免重複。"
+  },
+  {
+   "id": "2026-12-114",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-11-29",
+   "title": "琉森明年秋天新辦電影音樂節，首屆獻給 Ennio Morricone",
+   "summary": "以現場配樂放映聞名的指揮家 Ludwig Wicki 與 21st Century Orchestra & Chorus，宣布在瑞士琉森新辦電影音樂節，首屆 2027/10/7–10 在 KKL 音樂廳等地舉行，主題「In Memoriam Ennio Morricone」。節目包括「鏢客三部曲」的現場配樂放映，以及《新天堂樂園》家庭音樂會。Wicki 說，他想藉此呈現 Morricone 廣闊的創作面向，以及他愛用的罕見樂器。2028、2029 年的續辦也已在籌備中。",
+   "composers": [
+    "ennio-morricone"
+   ],
+   "sources": [
+    {
+     "name": "zentralplus",
+     "url": "https://www.zentralplus.ch/news/luzern-erhaelt-ein-filmmusik-festival-2914766/"
+    },
+    {
+     "name": "Premium Radio",
+     "url": "https://premiumradio.ch/2026/11/29/neues-festival-fur-filmmusik-startet-2027-in-der-leuchtenstadt/"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "音樂活動"
+   ]
+  },
+  {
+   "id": "2026-12-132",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "亞洲",
+   "date": "2026-12-14",
+   "title": "久石讓成立新廠牌 MUSIC FUTURE",
+   "summary": "久石讓 12/14 在東京宣布，與環球音樂合作成立新廠牌，2027 年 3 月推出首張專輯；11 月再以北野武電影的原聲帶，開啟舊作整理系列「HISAISHI ARCHIVE」。",
+   "composers": [
+    "joe-hisaishi"
+   ],
+   "sources": [
+    {
+     "name": "環球音樂日本",
+     "url": "https://www.universal-music.co.jp/hisaishi-joe/news/2026-12-14/"
+    },
+    {
+     "name": "Musicman",
+     "url": "https://www.musicman.co.jp/business/756867"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "其他"
+   ]
+  },
+  {
+   "id": "2026-12-115",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "亞洲",
+   "date": "2026-12-17",
+   "title": "青龍獎與韓國電影製作家協會獎",
+   "summary": "第 47 屆青龍電影獎 11/25 在首爾頒獎，Lee Min-hwi（李敏煇）以《Pavane》（파반느）獲音樂獎；第 13 屆韓國電影製作家協會獎 12/17 在首爾頒獎，Jung Jaeil（鄭在日）以《Possible Love》獲音樂獎。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "Sports Chosun",
+     "url": "https://www.sportschosun.com/entertainment/2026-11-25/202611250100158030014553"
+    },
+    {
+     "name": "Asia Economy",
+     "url": "https://www.asiae.co.kr/en/article/2026113009024789075"
+    },
+    {
+     "name": "Newsinstar",
+     "url": "https://www.newsinstar.com/news/article.html?no=84629"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ],
+   "internal_note": "12/18 確認韓國電影製作家協會獎 12/17 在首爾貞洞 1928 藝術中心如期舉行（Newsinstar 現場報導），改過去式。"
+  },
+  {
+   "id": "2026-12-116",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-11-24",
+   "title": "英國獨立電影獎最佳原創音樂：Roger Goula",
+   "summary": "Roger Goula 以爵士鋼琴家傳記片《Everybody Digs Bill Evans》獲獎。",
+   "composers": [
+    "roger-goula"
+   ],
+   "sources": [
+    {
+     "name": "Scannain",
+     "url": "https://www.scannain.com/irish/everybody-digs-bill-evans-bifa-original-music/"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ]
+  },
+  {
+   "id": "2026-12-117",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-12-12",
+   "title": "法國 Lumières 獎最佳音樂提名",
+   "summary": "由駐法外國記者評選，2027/1/25 在巴黎頒獎。\n- Samuel Andreyev《Soudain》（濱口竜介首部法語片）\n- Camille Bazbaz《La vénus électrique》\n- Bertrand Blessing《Un bon petit soldat》\n- Florencia Di Concilio《L’espèce explosive》\n- Paul Sabin《Du fioul dans les artères》",
+   "composers": [],
+   "sources": [
+    {
+     "name": "Cinezik",
+     "url": "https://www.cinezik.org/infos/affinfo.php?titre0=20261212012907"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ]
+  },
+  {
+   "id": "2026-12-118",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-12-02",
+   "title": "倫敦明年的兩場大型電影音樂會",
+   "summary": "Classic FM Live at the Movies 2027/4/19 在皇家亞伯特音樂廳，由皇家蘇格蘭國家管弦樂團演出；Howard Shore《魔戒二部曲：雙城奇謀》25 週年電影音樂會 2027/11/28 在 The O2，日、晚兩場。",
+   "composers": [
+    "howard-shore"
+   ],
+   "sources": [
+    {
+     "name": "Classic FM",
+     "url": "https://www.classicfm.com/events/classic-fm-live/royal-albert-hall-april-2027-tickets/"
+    },
+    {
+     "name": "NME",
+     "url": "https://www.nme.com/news/film/lord-of-the-rings-two-towers-25th-anniversary-concert-screening-tickets-3977270"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "音樂活動"
+   ]
+  },
+  {
+   "id": "2026-12-119",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "亞洲",
+   "date": "2026-12-06",
+   "title": "《樂來越愛你》電影音樂會將到馬尼拉與東京",
+   "summary": "Justin Hurwitz 配樂的《La La Land in Concert》2027 年巡演，亞洲站包括馬尼拉與東京，日期與場館尚未公布。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "PhilSTAR Life",
+     "url": "https://philstarlife.com/index.php/geeky/315363-la-la-land-in-concert-heading-to-manila"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "音樂活動"
+   ]
+  },
+  {
+   "id": "2026-12-120",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-12-09",
+   "title": "馬賽電影音樂作曲大師班招生",
+   "summary": "Music & Cinema Marseille 2027 大師班由 Valentin Hadjadj 主持，限 18 至 35 歲，錄取 10 名，報名至 2027/1/18。課程 3/24–4/3，結業時舉行公開電影音樂會。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "Cinezik",
+     "url": "https://www.cinezik.org/infos/affinfo.php?titre0=20261209003633"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "音樂活動"
+   ]
+  },
+  {
+   "id": "2026-12-121",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "歐洲",
+   "date": "2026-11-27",
+   "title": "歐洲新案",
+   "summary": "- Tim Phillips、Andrew Bird：Netflix 新版《傲慢與偏見》影集\n- Kara Talve：Mike Newell《My Duchess》\n- Adam Janota Bzowski：BBC 恐怖影集《The Witch Farm》\n- Saycet：Jean-Pierre Jeunet《Changer l’eau des fleurs》，由法蘭西島國家管弦樂團錄音",
+   "composers": [
+    "andrew-bird"
+   ],
+   "sources": [
+    {
+     "name": "FMR：Phillips 與 Bird",
+     "url": "https://filmmusicreporter.com/2026/11/25/tim-phillips-andrew-bird-scoring-netflixs-pride-and-prejudice-tv-series/"
+    },
+    {
+     "name": "FMR：Talve",
+     "url": "https://filmmusicreporter.com/2026/11/27/kara-talve-scoring-mike-newells-my-duchess/"
+    },
+    {
+     "name": "FMR：Bzowski",
+     "url": "https://filmmusicreporter.com/2026/11/22/adam-janota-bzowski-scoring-bbcs-the-witch-farm/"
+    },
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/alfortville_94002/la-nostalgie-mon-fond-de-commerce-saycet-signe-la-bo-du-film-de-jeunet-changer-l-eau-des-fleurs-a-alfortville_63874145.html"
+    }
+   ],
+   "web": false,
+   "tags": [
+    "新案"
+   ]
+  },
+  {
+   "id": "2026-12-122",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "亞洲",
+   "date": "2026-12-07",
+   "title": "亞洲新案",
+   "summary": "- Toby Fox、佐藤仁美：Game Freak 手機遊戲《雨のち晴れ女》\n- Jesper Kyd：印度奇幻恐怖片續集《Tumbbad 2》\n- Shashwat Sachdev：Prashanth Neel《Dragon》的歌曲（Filmfare 獨家報導，片方尚未證實）",
+   "composers": [],
+   "sources": [
+    {
+     "name": "AUTOMATON WEST",
+     "url": "https://automaton-media.com/en/news/game-freaks-magical-girl-weather-game-ame-nochi-hare-onna-to-feature-music-by-undertales-toby-fox-and-pokemon-composer-hitomi-sato/"
+    },
+    {
+     "name": "FMR：Kyd",
+     "url": "https://filmmusicreporter.com/2026/11/17/jesper-kyd-to-return-for-adesh-prasads-tumbbad-2/"
+    },
+    {
+     "name": "Filmfare",
+     "url": "https://www.filmfare.com/news/south/exclusive-dhurandhar-music-director-shashwat-sachdev-to-work-on-jr-ntr-prashanth-neels-dragon-87347.html"
+    }
+   ],
+   "web": false,
+   "tags": [
+    "新案"
+   ]
+  },
+  {
+   "id": "2026-12-123",
+   "issue": "2026-12-news",
+   "type": "訃聞",
+   "region": "北美",
+   "date": "2026-12-04",
+   "title": "送別 Laurence Rosenthal（1926–2026）",
+   "summary": "寫過《雄霸天下》與《夢幻騎士》、贏得七座艾美獎的美國作曲家 Laurence Rosenthal 12/4 在日內瓦辭世，享年 100 歲；辭世前一週，他還在計畫寫新曲。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/music/news/laurence-rosenthal-dead-the-miracle-worker-composer-1236966589/"
+    },
+    {
+     "name": "The Hollywood Reporter（Yahoo 轉載）",
+     "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/laurence-rosenthal-composer-becket-man-200759445.html"
+    },
+    {
+     "name": "Movie Music UK",
+     "url": "https://moviemusicuk.us/2026/12/05/laurence-rosenthal-1926-2026/"
+    },
+    {
+     "name": "Film Music Reporter",
+     "url": "https://filmmusicreporter.com/2026/12/05/laurence-rosenthal-1926-2026/"
+    },
+    {
+     "name": "Cinezik",
+     "url": "https://www.cinezik.org/infos/affinfo.php?titre0=20261206120939"
+    },
+    {
+     "name": "Spotify：Laurence Rosenthal – Music For Film And Television",
+     "url": "https://open.spotify.com/album/1aUEb6SInB7PEiM1nMCk0q"
+    }
+   ],
+   "web": true,
+   "body": "美國作曲家 Laurence Rosenthal 12/4 在瑞士日內瓦的醫院辭世，一個月前，他才剛過完百歲生日。女兒 Maria 告訴《Variety》，父親直到最後都還在作曲，前一週還計畫替 1 月的家族聚會寫音樂。兩度入圍奧斯卡、13 次提名拿下 7 座艾美獎，他的名字在臺灣不算響亮，作品卻橫跨百老匯、電影與電視。\n\n## 從莫札特到空軍樂團\n\nRosenthal 1926 年生於底特律，3 歲學琴，9 歲就和管弦樂團合奏莫札特鋼琴協奏曲。他 17 歲進伊士曼音樂院，之後到巴黎，跟隨名師 Nadia Boulanger（同時也是 Wojciech Kilar 的老師）學了兩年。韓戰期間他加入空軍，在紀錄片單位負責配樂，1952 年的《This Is Russia》由 90 人編制的美國空軍交響樂團演奏，等於拿整個樂團練功。退伍後，兩位老長官找他寫劇情片，電影配樂的路就這樣開了。\n\n## 一齣戲，寫了兩次\n\n他先在百老匯站穩腳步，1957 年《The Music Man》的舞蹈編曲就出自他手。導演 Peter Glenville 1960 年製作舞台劇《雄霸天下》（Becket）時請他寫配樂，後來拍成電影，又請他把音樂擴寫。他把中世紀教會音樂縫進交響樂裡，替這部歷史劇撐起莊嚴與掙扎，也換來生平第一次奧斯卡提名，只是那年碰上了《歡樂滿人間》。1972 年改編音樂劇的《夢幻騎士》（Man of La Mancha）再度入圍，這次輸給《酒店》。\n\n## 一首玩笑之作，播了七季\n\n他最廣為人知的旋律，其實帶點玩笑意味。接下影集《Fantasy Island》主題曲時，他起初毫無頭緒，最後乾脆戲仿 1930 年代的老歌〈Moon of Manakoora〉，寫成一首南洋情歌。影集播了七季，2021 年重啟時仍沿用他的音樂。1981 年的《Clash of the Titans》則是另一種氣派，這是特效大師 Ray Harryhausen 最後一部定格動畫作品，樂評網站 Movie Music UK 說它是 Rosenthal 最受喜愛的作品。到了 1990 年代，他又為 George Lucas 的《The Young Indiana Jones Chronicles》系列拿下三座艾美獎。\n\n世界電影音樂獎（World Soundtrack Awards）後來頒給他終身成就獎。談起自己怎麼工作，他說得很簡單：放片子，坐到鋼琴前，「旁邊沒有別人，我保證！」樂迷至今還在爭論哪些配樂有人代筆，這句話聽來格外有意思。想認識他，不妨從《雄霸天下》聽起，再接《Clash of the Titans》，一莊一放，正好是他的兩面。\n\n讓我們透過音樂，認識這位資深配樂人吧！\n\n專輯：[Laurence Rosenthal – Music For Film And Television](https://open.spotify.com/album/1aUEb6SInB7PEiM1nMCk0q)",
+   "internal_note": "本期專題二，編輯 12/16 選定，Claude 擬稿待編輯改寫。 12/18 主圖：編輯指定 WSA 2023/4 公告的鋼琴照（編輯自行下載），攝影 Matthew Joseph Peak；圖檔放 images/2026-12/，推 GitHub 前線上顯示不出來。 12/20 編輯指定：Boulanger 後補 Kilar 師承；結尾加一句與 Spotify 專輯連結（來源列保留）。",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-laurence-rosenthal.jpg",
+     "caption": "Laurence Rosenthal 在鋼琴前。世界電影音樂獎 2023 年宣布頒給他終身成就獎時發布",
+     "credit": "Matthew Joseph Peak／World Soundtrack Awards",
+     "credit_url": "https://www.worldsoundtrackawards.com/news/composer-laurence-rosenthal-will-be-honoured-with-a-lifetime-achievement-award-at-23rd-world-soundtrack-awards"
+    }
+   ],
+   "spotify": "https://open.spotify.com/album/1aUEb6SInB7PEiM1nMCk0q"
+  },
+  {
+   "id": "2026-12-124",
+   "issue": "2026-12-news",
+   "type": "訃聞",
+   "region": "歐洲",
+   "date": "2026-11-26",
+   "title": "Jean-Claude Vannier（1943–2026）",
+   "summary": "法國編曲家 Jean-Claude Vannier 11/26 在巴黎辭世，享年 83 歲。他最為人知的，是替 Serge Gainsbourg 專輯《Histoire de Melody Nelson》寫的編曲。他也長年參與電影工作，從 Gainsbourg 主演的《Slogan》、《Les Chemins de Katmandou》，以及《La Horse》、《Paris n’existe pas》，到 Philippe Garrel 的《Les Amants réguliers》與 Michel Gondry 的《Microbe et Gasoil》，前後橫跨四十多年。",
+   "composers": [],
+   "sources": [
+    {
+     "name": "Cinezik",
+     "url": "https://www.cinezik.org/infos/affinfo.php?titre0=20261128004345"
+    },
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/11/28/la-mort-de-jean-claude-vannier-un-des-plus-imaginatifs-arrangeurs-et-compositeurs-des-annees-1960-et-1970_6816148_3382.html"
+    }
+   ],
+   "web": true
+  },
+  {
+   "id": "2026-12-125",
+   "issue": "2026-12-news",
+   "type": "訃聞",
+   "region": "亞洲",
+   "date": "2026-12-02",
+   "title": "Indrajit Sharma（Tubby）",
+   "summary": "Indrajit Sharma（Tubby），印度作曲家與製作人，長期與 Shankar-Ehsaan-Loy 合作，參與《Bhaag Milkha Bhaag》、《Raazi》等片配樂，12/2 辭世，享年 63 歲",
+   "composers": [],
+   "sources": [
+    {
+     "name": "The Week",
+     "url": "https://www.theweek.in/wire-updates/entertainment/2026/12/02/bhaag-milka-bhaag-composer-indrajit-sharma-dies-at-63.html"
+    }
+   ],
+   "web": true
+  },
+  {
+   "id": "2026-12-126",
+   "issue": "2026-12-news",
+   "type": "訃聞",
+   "region": "亞洲",
+   "date": "2026-12-09",
+   "title": "Vijay Gatlewar",
+   "summary": "Vijay Gatlewar，印度馬拉地語歌手與電影音樂總監，作品有《Halal》、《Urmi》，12/9 在孟買辭世，享年 49 歲",
+   "composers": [],
+   "sources": [
+    {
+     "name": "The Cine Bulletin",
+     "url": "https://thecinebulletin.in/vijay-gatlewar-renowned-singer-and-composer-vijay-gatlewar-passes-away-at-49/"
+    }
+   ],
+   "web": true
+  },
+  {
+   "id": "2026-12-127",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-12-13",
+   "title": "Hans Zimmer 的《沙丘》，是配樂還是音效設計？",
+   "summary": "批評的一方認為，Hans Zimmer 的《沙丘》主要靠低頻轟鳴、鼓聲、女聲吟唱和簡單重複的動機，旋律不好記，聽起來更像音效設計，有人甚至希望換成 David Arnold 或 Dario Marianelli。支持的一方則說，這種聲音正適合陰暗的反英雄故事，也符合導演的構想，並舉《F1電影》主題的播放量與巡迴演唱會，證明他寫得出旋律。另一個爭點是作者歸屬：《沙丘》幾乎每首曲目都有共同作曲者，很難分辨他本人寫了多少。批評配樂也不等於不喜歡影片，有人就說電影很精彩，配樂卻不是。還有人提醒，同樣的爭論 1990 年代就吵過，品味本來就因人而異。",
+   "composers": [
+    "dario-marianelli",
+    "david-arnold",
+    "hans-zimmer"
+   ],
+   "sources": [
+    {
+     "name": "FSM 論壇",
+     "url": "https://www.filmscoremonthly.com/community/topicid/162183/"
+    }
+   ],
+   "web": true,
+   "internal_note": "摘要依編輯 12/16 提供。原串標題 Hans Zimmer – DUNE PART 3 (2026)，網址由 FSM 討論區列表確認；編輯未附網址，是否同一串待確認。內文未重讀（Chrome 斷線）。 編輯 12/16 確認 topicid/162183 即為所摘要的討論串。"
+  },
+  {
+   "id": "2026-12-128",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-12-11",
+   "title": "1989 年《蝙蝠俠》，真的是 Danny Elfman 寫的嗎？",
+   "summary": "有樂迷舊事重提：1989 年《蝙蝠俠》上映時，除了在《Keyboard》雜誌上質疑的那位教授，業界是否也有人懷疑配樂不是 Danny Elfman 寫的？Film Score Monthly 創辦人 Lukas Kendall 證實，當年確實有不少閒言閒語。多數人仍力挺 Elfman，並搬出編曲家 Steve Bartek 的訪談：Elfman 先用電腦做出主題，再親手寫成相當完整的樂譜，所有概念都由他決定，只因出身搖滾樂團，常被當成只會「哼旋律」。也有人從樂譜反推，他早期有些寫法不夠「專業」，反而不像老練的代筆者，不過 Shirley Walker 等人確實潤飾過。",
+   "composers": [
+    "danny-elfman"
+   ],
+   "sources": [
+    {
+     "name": "FSM 論壇",
+     "url": "https://www.filmscoremonthly.com/community/topicid/164433/"
+    }
+   ],
+   "web": true,
+   "internal_note": "摘要依編輯 12/16 提供。原串網址由 FSM 討論區列表確認，內文未重讀（Chrome 斷線）。"
+  },
+  {
+   "id": "2026-12-129",
+   "issue": "2026-12-news",
+   "type": "社群",
+   "region": "北美",
+   "date": "2026-12-10",
+   "title": "《狂沙十萬里》3CD 版，舊版樂迷該不該再買？",
+   "summary": "Quartet Records 與派拉蒙合作，推出 Ennio Morricone《狂沙十萬里》（Once Upon a Time in the West）3CD 版：第一張是 79 分鐘的單聲道完整電影配樂；第二張收錄近 40 分鐘的立體聲素材、替代版本，以及 Morricone 為拍片準備的試奏錄音；第三張首次以完整立體聲呈現原版專輯。多數樂迷盛讚，這是這份配樂有史以來最好的音質。已有 GDM 27 軌版的人猶豫要不要再買，有人回應新版多出約 16 分鐘，又有新的立體聲素材，升級幅度很大；也有人期待，決鬥與結尾閃回的電影版終於收錄。至於是否限量，Quartet 官網沒有標示，經銷商 Music Box Records 則寫明限量。",
+   "composers": [
+    "ennio-morricone"
+   ],
+   "sources": [
+    {
+     "name": "FSM 論壇",
+     "url": "https://www.filmscoremonthly.com/community/topicid/164427/"
+    },
+    {
+     "name": "Quartet Records",
+     "url": "https://quartetrecords.com/product/once-upon-a-time-in-the-west-3-cd/"
+    },
+    {
+     "name": "Music Box Records",
+     "url": "https://www.musicbox-records.com/en/brand/9-quartet-records"
+    }
+   ],
+   "web": true,
+   "internal_note": "討論摘要依編輯 12/16 提供；碟片內容已對 Quartet 官方頁。專輯屬發行，1 月深度聆聽版唱片架若收，避免重複。"
+  },
+  {
+   "id": "2026-12-130",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "全球",
+   "date": "2026-12-15",
+   "title": "頒獎季起跑：最會得獎的配樂，去不了奧斯卡",
+   "summary": "《Behemoth!》連奪四個影評人協會獎，卻無緣奧斯卡；20 部配樂短名單揭曉，Ludwig Göransson《奧德賽》走得最穩，John Williams《揭密日》過關，佐藤直紀《哥吉拉-0.0》與何國杰《滄海琴聲》止步。",
+   "body": "9 位作曲家合寫的《Behemoth!》，金球獎與評論家選擇獎都入圍，卻早在 12 月初就被影藝學院判定不具參賽資格。美國時間 12/15，奧斯卡公布 20 部配樂短名單，上頭自然沒有它。\n\n短名單中，誰斬獲最多？已經拿下三座奧斯卡的 Ludwig Göransson，目前暫居領先位置。這個與貝多芬同名的瑞典人，以《奧德賽》（The Odyssey）拿下好萊塢媒體音樂獎（HMMA）劇情片配樂、堪薩斯城影評人協會獎與 Astra 最佳配樂，而金球獎、評論家選擇獎也都入圍，奧斯卡短名單也順利過關。這是他第五度入圍金球獎，前面的《奧本海默》與《罪人》都讓他抱回了獎座。\n\n英國作曲家 Daniel Pemberton《極限返航》（Project Hail Mary）與 Raül Refree《黑球》（La Bola Negra）則緊跟在後，這兩部作品同樣一路過關，各有一座 HMMA 在手。John Williams 的處境最耐人尋味。94 歲的他為史匹柏寫的《揭密日》（Disclosure Day），金球獎與評論家選擇獎都沒有入圍，卻進了奧斯卡短名單；如果這次再入圍，將是他生涯第 55 度奧斯卡提名。\n\n影評人的口味未必等於影劇圈同行的口味，Hans Zimmer 也是如此，《沙丘：第三部》（Dune: Part Three）讓他第十七度入圍金球獎，評論家選擇獎沒有他的名字，奧斯卡短名單則榜上有名。12/16 公布的美國作曲家與作詞家協會獎（SCL）入圍名單，同樣由作曲家同行票選，Williams 與 Zimmer 也都在列。\n\n可惜的是兩部與亞洲有關的作品。佐藤直紀以《哥吉拉-0.0》入圍評論家選擇獎，何國杰與 Isabel Latorre 的《滄海琴聲》（The Violinist）也進入該獎 12 部短名單，兩部都具備奧斯卡參賽資格，卻雙雙止步於這一關。不過《滄海琴聲》能在評論家選擇獎和 Göransson、Pemberton 並列，已經很難得。\n\n今年有 129 部配樂角逐這 20 個席位。下表的 10 部作品，除了《Behemoth!》與《哥吉拉-0.0》，都在短名單上。其餘 12 席，有 Carter Burwell《Wild Horse Nine》、Randy Newman《玩具總動員5》（Toy Story 5）、Steven Price《Coyote vs. Acme》、Kris Bowers 的紀錄片《The Eyes of Ghana》、Anthony Willis《咆哮山莊》（Wuthering Heights）這些熟面孔，也有 Emile Mosseri《The Debut》、Devonté Hynes《The Invite》、Cosmo Sheldrake《挖掘者》（Digger）、Rock Burwell《Obsession》、Son Lux《Your Mother Your Mother Your Mother》，以及兩位女性作曲家：Anna Meredith《就是柳柳的他》（Wicker）與 Rebekka Karijord《雪山之虎：丹增諾蓋》（Tenzing）。1 月第二輪投票後，只有 5 部能留下來。\n\n## 誰入圍，誰得獎\n\n| 作品／作曲家 | 主要入圍 | 已得獎 |\n|---|---|---|\n| 《Behemoth!》九人合寫 | 金球、評論家選擇、Astra | 洛杉磯、華盛頓、芝加哥、波士頓影評人協會 |\n| 《奧德賽》Ludwig Göransson | 奧斯卡短名單、SCL、金球、評論家選擇、葛萊美 | HMMA 劇情片、堪薩斯城影評人協會、Astra |\n| 《極限返航》Daniel Pemberton | 奧斯卡短名單、SCL、金球、評論家選擇、Astra、葛萊美 | HMMA 科幻／奇幻片 |\n| 《黑球》Raül Refree | 奧斯卡短名單、SCL、金球、評論家選擇、Astra | HMMA 獨立電影 |\n| 《沙丘：第三部》Hans Zimmer | 奧斯卡短名單、SCL、金球、Astra | — |\n| 《Wildwood》Dario Marianelli | 奧斯卡短名單、Astra | HMMA 動畫片 |\n| 《Artificial》Damon Albarn | 奧斯卡短名單、金球 | — |\n| 《哥吉拉-0.0》佐藤直紀 | 評論家選擇 | — |\n| 《袒裎相見》（You Can See Everything）Ari Balouzian | 奧斯卡短名單、SCL、評論家選擇 | — |\n| 《揭密日》John Williams | 奧斯卡短名單、SCL、堪薩斯城影評人協會 | — |\n\n## 接下來看哪一天\n\n| 日期 | 獎項 |\n|---|---|\n| 2027/1/3 | 評論家選擇獎（Critics Choice Awards）頒獎 |\n| 1/10 | 金球獎（Golden Globe Awards）頒獎 |\n| 1/16 | 歐洲電影獎（European Film Awards）頒獎，地點雅典 |\n| 1/21 | 奧斯卡獎（Academy Awards）公布入圍名單 |\n| 2/4 | 美國作曲家與作詞家協會獎（SCL Awards）頒獎 |\n| 2/7 | 葛萊美獎（Grammy Awards）頒獎 |\n| 3/14 | 奧斯卡獎（Academy Awards）頒獎 |\n\n《Cue Sheet》新設 Spotify 帳號，製作這 20 部配樂與歌曲短名單的播放清單，共計 479 首，總計播放時間長達 22 小時，面對 2027 的到來，或許可以讓這份清單陪你倒數。\n\n播放清單：[2027 奧斯卡最佳原創音樂短名單 Oscar Shortlist for Best Original Song & Score](https://open.spotify.com/playlist/4yETfAYlL9HE8Id3zi83f6)",
+   "composers": [
+    "ludwig-goransson",
+    "daniel-pemberton",
+    "raul-refree",
+    "john-williams",
+    "hans-zimmer",
+    "dario-marianelli",
+    "naoki-sato",
+    "ricky-ho",
+    "isabel-latorre",
+    "ari-balouzian",
+    "carter-burwell",
+    "steven-price",
+    "kris-bowers",
+    "cosmo-sheldrake",
+    "anna-meredith",
+    "rebekka-karijord"
+   ],
+   "sources": [
+    {
+     "name": "Awards Daily：奧斯卡短名單",
+     "url": "https://www.awardsdaily.com/2026/12/15/99th-oscars-shortlists-announced/"
+    },
+    {
+     "name": "The Hollywood Reporter：奧斯卡短名單",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-oscars-shortlists-1236777296/"
+    },
+    {
+     "name": "TheWrap（Yahoo 轉載）：作曲家名單",
+     "url": "https://www.yahoo.com/entertainment/music/articles/taylor-swift-lady-gaga-john-210146322.html"
+    },
+    {
+     "name": "Variety：John Williams 提名數",
+     "url": "https://variety.com/2026/artisans/news/oscar-shortlist-music-branch-original-scores-1236966278/"
+    },
+    {
+     "name": "FMR：SCL 入圍",
+     "url": "https://filmmusicreporter.com/2026/12/16/nominations-for-8th-annual-scl-awards-announced/"
+    },
+    {
+     "name": "IndieWire",
+     "url": "https://www.indiewire.com/awards/results/possible-love-wins-best-film-lafca-1235233575/"
+    },
+    {
+     "name": "Next Best Picture：華盛頓",
+     "url": "https://nextbestpicture.com/the-2026-washington-dc-area-film-critics-association-wafca-winners/"
+    },
+    {
+     "name": "芝加哥影評人協會",
+     "url": "https://chicagofilmcritics.org/blog/2026winners"
+    },
+    {
+     "name": "Next Best Picture：波士頓",
+     "url": "https://nextbestpicture.com/the-2026-boston-society-of-film-critics-bsfc-winners/"
+    },
+    {
+     "name": "Golden Globes",
+     "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+    },
+    {
+     "name": "Movie Music UK",
+     "url": "https://moviemusicuk.us/2026/12/07/golden-globe-nominations-2026/"
+    },
+    {
+     "name": "Billboard：評論家選擇獎",
+     "url": "https://www.billboard.com/lists/2027-critics-choice-awards-full-nomination-list-the-odyssey"
+    },
+    {
+     "name": "Critics Choice：短名單",
+     "url": "https://www.criticschoice.com/shortlists-for-the-32nd-annual-critics-choice-awards-below-the-line-categories-announced/"
+    },
+    {
+     "name": "Billboard：Astra 入圍",
+     "url": "https://www.billboard.com/music/awards/2027-astra-film-creative-arts-awards-music-sound-nods-1236393284/"
+    },
+    {
+     "name": "Next Best Picture：Astra 得獎",
+     "url": "https://nextbestpicture.com/the-2026-hollywood-creative-alliances-hca-astra-creative-arts-award-winners/"
+    },
+    {
+     "name": "Awards Radar：HMMA",
+     "url": "https://awardsradar.com/2026/11/19/winners-announced-for-the-17th-annual-hollywood-music-in-media-awards/"
+    },
+    {
+     "name": "Awards Daily：堪薩斯城",
+     "url": "https://www.awardsdaily.com/2026/12/06/kansas-city-names-you-can-see-everything-while-washington-dc-goes-for-the-odyssey/"
+    },
+    {
+     "name": "FMR：奧斯卡資格名單",
+     "url": "https://filmmusicreporter.com/2026/12/11/129-original-scores-advance-in-oscar-race/"
+    },
+    {
+     "name": "FMR：葛萊美",
+     "url": "https://filmmusicreporter.com/2026/11/16/69th-grammy-awards-nominations-announced/"
+    },
+    {
+     "name": "Deadline：歐洲電影獎",
+     "url": "https://deadline.com/2026/11/european-film-awards-2026-nominations-1237223704/"
+    },
+    {
+     "name": "Spotify：Cue Sheet 短名單播放清單",
+     "url": "https://open.spotify.com/playlist/4yETfAYlL9HE8Id3zi83f6"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "獎項"
+   ],
+   "internal_note": "本期專題一，編輯 12/16 選定，Claude 擬稿待編輯改寫。合併原快訊 102、103、104、107。12/16 03:30 已更新奧斯卡短名單（Awards Daily、THR、Variety 轉載三份一致）。12/18 已更新 Astra 結果：Göransson《奧德賽》獲最佳配樂（Next Best Picture、Gold Derby、Awards Radar 一致）。 12/18 加 SCL 第 8 屆入圍（FMR 12/16），編輯同意。 12/20 編輯改寫內文與標題、加 Spotify 播放清單；SCL 一句隨編輯改寫拿掉，表格與時程的 SCL 保留。 12/20 編輯指定補一句 SCL（第 4 段末）；主視覺為編輯提供的 Gemini 生成插圖，依 2026-12-collector 先例標「插圖：Gemini 生成」，wide。",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mesple.github.io/cuesheet/images/2026-12/cue-2026-12-news-feature-awards.jpg",
+     "caption": "",
+     "credit": "Gemini 生成",
+     "credit_prefix": "插圖",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "2026-12-131",
+   "issue": "2026-12-news",
+   "type": "新聞",
+   "region": "北美",
+   "date": "2026-12-09",
+   "title": "On the Score 選出年度十大配樂",
+   "summary": "配樂網站 On the Score 公布年度十大，除了《Behemoth!》與《極限返航》，也選入 Stefan Gregory《艾爾西諾》（Elsinore）、Pino Donaggio《Her Private Hell》、Michael Giacchino《Klara and the Sun》、Rebekka Karijord《雪山之虎：丹增諾蓋》等作品。",
+   "composers": [
+    "stefan-gregory",
+    "michael-giacchino",
+    "rebekka-karijord"
+   ],
+   "sources": [
+    {
+     "name": "On the Score",
+     "url": "https://onthescore.com/the-best-scores-of-2026/"
+    }
+   ],
+   "web": true,
+   "tags": [
+    "其他"
+   ]
+  }
+ ]
+}
