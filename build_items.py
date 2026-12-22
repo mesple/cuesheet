@@ -183,14 +183,16 @@ def sort_key(it):
 
 
 def show_name(text, composers, codes):
-    """把原刊寫法（如 Ricky Ho）換成顯示名（何國杰）。"""
+    """把原刊寫法（如 Ricky Ho）換成顯示名（何國杰）。
+    中英並列「何國杰（Ricky Ho）」括號裡的原文保留不換（編輯 2026-12-23 指定作曲家首次出現時中英並列）。"""
     for c in codes or []:
         info = composers.get(c)
         if not info:
             continue
         for a in [info.get("name")] + info.get("aliases", []):
             if a and a not in info["display"] and a in text:
-                text = text.replace(a, info["display"])
+                keep = re.escape(info["display"])
+                text = re.sub(f"(?<!{keep}（)(?<!{keep}\\()" + re.escape(a), lambda m: info["display"], text)
     return text
 
 
@@ -304,6 +306,44 @@ def subscribe_line(it):
             f'<a href="{escape(SUBSCRIBE_URL)}" target="_blank" rel="noopener">免費訂閱 Cue Sheet →</a></p>')
 
 
+def json_ld(it, composers, labels, desc):
+    """單則頁的結構化資料（schema.org），給搜尋引擎與 AI 讀，畫面上看不到（編輯 2026-12-23 同意）。
+    datePublished 用 Cue Sheet 的出刊日，不用 it["date"]（那是原報導或樂評的日期）；網站獨立文章才用 it["date"]。"""
+    pub = labels.get(it["issue"], {}).get("date") or (it["date"] if it["issue"] == "web" else "")
+    org = {"@type": "Organization", "name": "Cue Sheet", "url": SITE}
+    own = re.match(r"文／([^\s。]+)", it.get("body") or "")   # 編輯原創稿以「文／姓名」開頭
+    data = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle" if it["type"] in ("新聞", "訃聞") else "Article",
+        "headline": show_name(it["title"], composers, it.get("composers")),
+        "description": desc,
+        "inLanguage": "zh-Hant-TW",
+        "mainEntityOfPage": f"{SITE}item/{it['id']}/",
+        "author": {"@type": "Person", "name": own.group(1)} if own else org,
+        "publisher": org,
+    }
+    if pub:
+        data["datePublished"] = pub
+    img = first_image(it)
+    if img:
+        data["image"] = img
+    about = []
+    for c in it.get("composers") or []:
+        if c in composers:
+            p = {"@type": "Person", "name": composers[c]["display"], "url": f"{SITE}composer/{c}/"}
+            alt = composers[c].get("name")
+            if alt and alt != p["name"]:
+                p["alternateName"] = alt
+            about.append(p)
+    if about:
+        data["about"] = about
+    cites = [x["url"] for x in it.get("sources") or [] if "open.spotify.com" not in x["url"]]
+    if cites:
+        data["citation"] = cites
+    return ('<script type="application/ld+json">'
+            + json.dumps(data, ensure_ascii=False).replace("<", "\\u003c") + "</script>")
+
+
 def item_page(it, by_id, composers, labels, features):
     title = it["title"]
     codes = it.get("composers", [])
@@ -389,6 +429,7 @@ def item_page(it, by_id, composers, labels, features):
     if img:
         html = html.replace('<meta property="og:locale"', f'<meta property="og:image" content="{img}">\n<meta property="og:locale"', 1)
     html = html.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
+    html = html.replace("</head>", json_ld(it, composers, labels, desc) + "\n</head>", 1)
     return html.replace("</style>", EXTRA_CSS + "</style>", 1)
 
 
@@ -547,6 +588,22 @@ FILTER_JS = """<script>
 CJK = "\u4e00-\u9fff\u3400-\u4dbf"
 
 
+def unfinished(text):
+    """文字結尾是否不完整（沒有句末標點）。最後一行是「- 」子清單（得獎名單等）不算。"""
+    text = (text or "").strip()
+    if not text or text.split("\n")[-1].lstrip().startswith("- "):
+        return False
+    return text[-1] not in "。！？…」』）)!?."
+
+
+def check_endings(items):
+    """摘要、teaser 沒有完整結尾就停止建站，避免斷句上線（編輯 2026-12-23 指定）。"""
+    bad = [f"  ・{it['id']} {k}：…{it[k].strip()[-20:]}" for it in items if it.get("web") is True
+           for k in ("summary", "teaser") if unfinished(it.get(k))]
+    if bad:
+        raise SystemExit(f"停止建站：{len(bad)} 處文字沒有完整結尾，請補完再跑\n" + "\n".join(bad))
+
+
 def lint(items, composers):
     """寫稿規則檢查（編輯 2026-10-31 指定）：每次建站列出違規的單則，上線前修正。只提醒，不擋建站。
     1. 標題不放日期（日期寫在摘要）
@@ -586,6 +643,7 @@ def lint(items, composers):
 
 def main():
     items, composers, labels, features = load()
+    check_endings(items)
     lint(items, composers)
     by_id = {it["id"]: it for it in items if it.get("web") is True}
     shown = sorted(by_id.values(), key=sort_key, reverse=True)

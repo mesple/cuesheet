@@ -4,7 +4,9 @@
 資料：newsletter/issues.json（月刊與特刊同列）。
 用法：python build_pages.py
 """
+import glob
 import json
+import os
 from html import escape
 
 from analytics import GC_SNIPPET
@@ -201,6 +203,31 @@ def main():
     build_latest(issues)
     from build_items import build_home
     build_home()
+    build_sitemap()
+
+
+def build_sitemap():
+    """sitemap.xml：給搜尋引擎的網頁清單（編輯 2026-12-23 同意）。掃描已產生的頁面，跳過標了 noindex 的轉址頁。
+    單則頁與各期電子報附上出刊日；列表頁不標日期。"""
+    dates = {i["slug"]: i["date"] for i in json.load(open("newsletter/issues.json", encoding="utf-8"))["issues"]}
+    days = {f"newsletter/{s}/": d for s, d in dates.items()}
+    for f in glob.glob("items/*.json"):
+        for it in json.load(open(f, encoding="utf-8"))["items"]:
+            days[f"item/{it['id']}/"] = dates.get(it["issue"]) or (it["date"] if len(it["date"]) == 10 else "")
+    files = ["index.html"]
+    for d in ("newsletter", "category", "composer", "item", "event"):
+        files += sorted(glob.glob(f"{d}/**/index.html", recursive=True))
+    rows = []
+    for f in files:
+        if 'name="robots" content="noindex"' in open(f, encoding="utf-8").read():
+            continue
+        path = f.replace(os.sep, "/")[:-len("index.html")]
+        day = days.get(path)
+        rows.append(f"<url><loc>{SITE}{path}</loc>" + (f"<lastmod>{day}</lastmod>" if day else "") + "</url>")
+    open("sitemap.xml", "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(rows) + "\n</urlset>\n")
+    print(f"sitemap.xml 已產生，共 {len(rows)} 頁")
 
 
 def redirect_page(target, label):
