@@ -1058,6 +1058,8 @@ def build_home():
     latest = nl[0] if nl else {}
     html = page("Cue Sheet｜中文電影配樂電子報", latest.get("editor_note", "給配樂迷的電影音樂刊物"), SITE, "home",
                 ("", main_html), latest.get("image"), wide=True)
+    # Google Search Console 網站驗證碼：只放首頁，驗證通過後也不能刪，否則會失去驗證（編輯 2026-12-23 提供）
+    html = html.replace("</title>", '</title>\n<meta name="google-site-verification" content="nr7gPBCwwva3HZOGiiMf134dyrTcZO-aXhFjluN_N-Q">', 1)
     open("index.html", "w", encoding="utf-8").write(html.replace("</style>", HOME_CSS + "</style>", 1))
     print(f"首頁已產生；頭條：{lead['title'] if lead else '（無）'}")
 
