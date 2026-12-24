@@ -351,6 +351,15 @@
 "start_date": "2027/01/09"
 },
 {
+"uid": "6b2b82a4647a7a6fb5be855b",
+"category": "講座",
+"title": "1月我們的文學夢：臥斧",
+"performer": "紀州庵文學森林",
+"description": "",
+"web": "https://kishuan.org.tw/activity_detail1929.htm",
+"start_date": "2027/01/08"
+},
+{
 "uid": "6920ec3b26b32445dce6f17a",
 "category": "電影",
 "title": "VR沉浸探險【消失的法老】",
@@ -384,7 +393,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6afc0ec726b3245efc753806",
@@ -411,7 +420,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6afeb30b26b3245efc75382d",
@@ -483,16 +492,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC789",
-"start_date": "2026/12/23"
-},
-{
-"uid": "6b06a61326b3245efc753883",
-"category": "電影",
-"title": "12月高雄市電影館｜當風吹來奈義町",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A",
-"start_date": "2026/12/23"
+"start_date": "2026/12/31"
 },
 {
 "uid": "6b06a61326b3245efc753885",
@@ -501,16 +501,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/23"
-},
-{
-"uid": "6b06a61326b3245efc753886",
-"category": "電影",
-"title": "12月高雄市電影館｜比爾艾文斯三重奏變",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC2F",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b06a61326b3245efc753888",
@@ -519,7 +510,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K",
-"start_date": "2026/12/23"
+"start_date": "2026/12/25"
 },
 {
 "uid": "6b0804be26b3245efc75388e",
@@ -537,7 +528,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b0804be26b3245efc753890",
@@ -546,7 +537,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC48",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b0804be26b3245efc753891",
@@ -555,7 +546,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F",
-"start_date": "2026/12/23"
+"start_date": "2026/12/25"
 },
 {
 "uid": "6b0804be26b3245efc753892",
@@ -618,7 +609,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b1b956126b3246558cc50f3",
@@ -627,7 +618,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b1b956126b3246558cc50f4",
@@ -636,7 +627,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b1b956126b3246558cc50f5",
@@ -645,7 +636,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b1ce2d126b3246558cc50fd",
@@ -654,7 +645,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-"start_date": "2026/12/23"
+"start_date": "2026/12/24"
 },
 {
 "uid": "6b20cc6026b3246558cc5109",
@@ -898,6 +889,69 @@
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2W3",
 "start_date": "2027/01/01"
+},
+{
+"uid": "6b2b5c7a26b3246558cc5197",
+"category": "電影",
+"title": "1月高雄市電影館｜見晴世代",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WA",
+"start_date": "2027/01/03"
+},
+{
+"uid": "6b2b5c7a26b3246558cc5198",
+"category": "電影",
+"title": "1月高雄市電影館｜正義女聲",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WH",
+"start_date": "2027/01/01"
+},
+{
+"uid": "6b2b5c7a26b3246558cc5199",
+"category": "電影",
+"title": "1月高雄市電影館｜年輕歲月",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WP",
+"start_date": "2027/01/01"
+},
+{
+"uid": "6b2b5c7a26b3246558cc519a",
+"category": "電影",
+"title": "1月高雄市電影館｜日光",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2WW",
+"start_date": "2027/01/10"
+},
+{
+"uid": "6b2b5c7a26b3246558cc519b",
+"category": "電影",
+"title": "1月高雄市電影館｜滄海琴聲",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2X3",
+"start_date": "2027/01/01"
+},
+{
+"uid": "6b2b5c7a26b3246558cc519c",
+"category": "電影",
+"title": "1月高雄市電影館｜跑趴男孩",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XB",
+"start_date": "2027/01/01"
+},
+{
+"uid": "6b2b5c7a26b3246558cc519d",
+"category": "電影",
+"title": "1月高雄市電影館｜深夜的戀人們",
+"performer": "",
+"description": "",
+"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JYO2XI",
+"start_date": "2027/01/08"
 },
 {
 "uid": "681fa5d226b3242b74a3ba7f",
