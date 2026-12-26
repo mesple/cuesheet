@@ -99,15 +99,6 @@
 "start_date": "2026/01/01"
 },
 {
-"uid": "696e972526b3243b1ca0c0d8",
-"category": "講座",
-"title": "樂齡幸福編織藝術讀書會",
-"performer": "(中華民國)呂麗珠;(中華民國)黃育真;(中華民國)杜翠琴",
-"description": "利用館藏圖書資源，帶領學員一起共讀編織手作書籍，進行作品設計討論製作及個人經驗交流分享。並透過實作以精煉對編織作品手作創意能力，達成樂齡幸福生活及個人成就目標。",
-"web": "",
-"start_date": "2026/01/02"
-},
-{
 "uid": "696e972526b3243b1ca0c0d9",
 "category": "講座",
 "title": "花語風車拼布手作讀書會",
@@ -214,15 +205,6 @@
 "description": "國際標準舞（包含拉丁舞系）是表演藝術的重要分支，課程涉及倫巴、恰恰、桑巴等舞科，強調肢體律動、情感張力及舞台展演美學。透過專業教學，將舞蹈技藝轉化為視覺藝術呈現，透過拉丁音樂與舞蹈節奏的深度融合，提升市民對於世界舞蹈文化的學習。",
 "web": "",
 "start_date": "2026/01/08"
-},
-{
-"uid": "69c6e4bb26b3242a48a9df14",
-"category": "講座",
-"title": "國標舞技藝研習班",
-"performer": "(中華民國)楊麗娜",
-"description": "本課程以國際標準舞中的拉丁舞系為核心，涵蓋恰恰、倫巴與吉魯巴等經典舞碼，融合了南美文化與流行音樂的表演藝術。內容著重於學員對不同音樂節奏（如倫巴的柔美、恰恰的輕快）的感應力與肢體展現美學，透過專業的舞步教學與姿態訓練，提升市民的表演藝術素養。",
-"web": "",
-"start_date": "2026/01/02"
 },
 {
 "uid": "69cec89226b3242a48a9e08a",
@@ -375,7 +357,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6afc0ec726b3245efc753806",
@@ -384,7 +366,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ILEDRB",
-"start_date": "2026/12/25"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6afeb30b26b3245efc75382c",
@@ -393,7 +375,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6afeb30b26b3245efc75382d",
@@ -411,7 +393,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO32",
-"start_date": "2026/12/25"
+"start_date": "2026/12/29"
 },
 {
 "uid": "6afeb30b26b3245efc75382f",
@@ -474,7 +456,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b06a61326b3245efc753888",
@@ -483,7 +465,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K",
-"start_date": "2026/12/25"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b0804be26b3245efc75388f",
@@ -492,7 +474,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b0804be26b3245efc753890",
@@ -501,7 +483,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC48",
-"start_date": "2026/12/25"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b0804be26b3245efc753891",
@@ -510,7 +492,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b0804be26b3245efc753892",
@@ -519,7 +501,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4M",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b0804be26b3245efc753893",
@@ -528,7 +510,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4T",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b09554d26b3245efc7538ab",
@@ -537,7 +519,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH2S",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b09554d26b3245efc7538ac",
@@ -573,7 +555,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b1b956126b3246558cc50f3",
@@ -582,7 +564,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b1b956126b3246558cc50f4",
@@ -591,7 +573,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b1b956126b3246558cc50f5",
@@ -600,7 +582,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b1ce2d126b3246558cc50fd",
@@ -609,7 +591,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-"start_date": "2026/12/25"
+"start_date": "2026/12/26"
 },
 {
 "uid": "6b20cc6026b3246558cc5109",
