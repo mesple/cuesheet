@@ -45,15 +45,6 @@
 "start_date": "2026/01/01"
 },
 {
-"uid": "694f051c26b32416dc34910d",
-"category": "講座",
-"title": "電影小說讀書會",
-"performer": "(中華民國)林盈銓",
-"description": "電影小說讀書會由林盈銓老師帶領，藉由小說和電影的閱讀方法，探討由小說到電影的敘事轉變。歡迎有興趣民眾報名，報名表單請至欣榮圖書館一樓服務台索取。",
-"web": "http://www.hsinrong.org/",
-"start_date": "2026/01/03"
-},
-{
 "uid": "694f051c26b32416dc349110",
 "category": "講座",
 "title": "易學文化讀書會",
@@ -124,15 +115,6 @@
 "description": "課程中教導運筆、認識字體（篆體、行書…等），老師會一一指導學員，找出自己喜歡的書法字體運用。\r\n1.預先報名限額30名\r\n2.教材費自理",
 "web": "",
 "start_date": "2026/01/06"
-},
-{
-"uid": "699a019826b32454e437c9e9",
-"category": "講座",
-"title": "2026☼朗朗故事樹/朗朗小書房x朗朗愛閱基地",
-"performer": "(中華民國)朗朗小書房",
-"description": "一起來朗朗故事樹下聽故事\r\n在這棵故事大樹下，每個聽故事的人都變成了孩子，一起進入神奇的故事世界，一起笑，一起哭！\r\n我們希望讓大人看到一個不一樣的親子共讀可能❤️在這棵故事大樹下，大人們將學會終生受用的共讀方法，找到與孩子心靈相通的最佳途徑。  \r\n\r\n【極簡共讀】帶領著我們感受～ ​\r\n✨ 聆聽的樂趣\r\n透過朗讀，我們帶孩子感受文字的音韻美，讓故事變成一首動人的詩歌，從心靈深處啟迪閱讀的熱情。 ​\r\n✨ 親子間的連結\r\n溫暖的聲音為孩子營造安全感與愛，讓每個故事都成為彼此的美好記憶。 ​\r\n✨ 閱讀的可能性\r\n透過挑選適齡適性的多樣性精選繪本，讓孩子一次擁抱廣闊的閱讀世界，培養好奇心與想像力。 ​ ",
-"web": "https://www.facebook.com/sunnybookshouse/",
-"start_date": "2026/01/24"
 },
 {
 "uid": "699a01e626b32454e437c9fb",
@@ -357,7 +339,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6afc0ec726b3245efc753806",
@@ -375,7 +357,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6afeb30b26b3245efc75382d",
@@ -384,7 +366,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2V",
-"start_date": "2026/12/26"
+"start_date": "2026/12/30"
 },
 {
 "uid": "6afeb30b26b3245efc75382e",
@@ -423,15 +405,6 @@
 "start_date": "2026/12/27"
 },
 {
-"uid": "6b053ff826b3245efc753868",
-"category": "電影",
-"title": "12月高雄市電影館｜世紀初戀 楊麗花",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC774",
-"start_date": "2026/12/26"
-},
-{
 "uid": "6b053ff826b3245efc75386a",
 "category": "電影",
 "title": "12月高雄市電影館｜黑球",
@@ -456,7 +429,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b06a61326b3245efc753888",
@@ -474,7 +447,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b0804be26b3245efc753890",
@@ -492,7 +465,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4F",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b0804be26b3245efc753892",
@@ -501,16 +474,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4M",
-"start_date": "2026/12/26"
-},
-{
-"uid": "6b0804be26b3245efc753893",
-"category": "電影",
-"title": " 12月高雄市電影館｜蜂蜜幸運草",
-"performer": "",
-"description": "",
-"web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC4T",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b09554d26b3245efc7538ab",
@@ -519,7 +483,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCH2S",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b09554d26b3245efc7538ac",
@@ -555,7 +519,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JGYISL",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b1b956126b3246558cc50f3",
@@ -564,7 +528,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8O",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b1b956126b3246558cc50f4",
@@ -573,7 +537,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F8V",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b1b956126b3246558cc50f5",
@@ -582,7 +546,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F92",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b1ce2d126b3246558cc50fd",
@@ -591,7 +555,7 @@
 "performer": "",
 "description": "",
 "web": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JH0F99",
-"start_date": "2026/12/26"
+"start_date": "2026/12/27"
 },
 {
 "uid": "6b20cc6026b3246558cc5109",
