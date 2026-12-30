@@ -75,6 +75,7 @@
 
 ## 搜尋引擎與 AI 讀取（2026-12-23 新增）
 
+- 首頁的 `description`（搜尋結果的說明文字）固定用網站自介，寫在 `build_items.py` 的 `HOME_DESC`；`og:description`（分享預覽）仍是最新一期編者的話。
 - `sitemap.xml`：由 `build_pages.py` 最後一步產生，列出所有頁面（轉址頁除外）。
 - 單則頁 `<head>` 有結構化資料（JSON-LD）：標題、作者、出刊日、作曲家中英文名、來源。由 `build_items.py` 的 `json_ld()` 產生，讀者看不到。
 

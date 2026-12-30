@@ -928,6 +928,9 @@ CLAMP_JS = r"""<script>
 </script>"""
 
 
+HOME_DESC = "配樂迷做給配樂迷的電影音樂電子報，新聞、樂評、新唱片與作曲家訪談，還收錄全台電影音樂活動。"
+
+
 def build_home():
     """首頁（A 版報紙風，編輯 2026-10-30 定案）：頭條＋電子報（三期）／新聞／活動、樂評、社群雷達、新唱片＋In memoriam。
     內容從最新一期的單則資料自動取；活動由瀏覽器即時讀 events.json，每天自動更新。"""
@@ -1058,6 +1061,8 @@ def build_home():
     latest = nl[0] if nl else {}
     html = page("Cue Sheet｜中文電影配樂電子報", latest.get("editor_note", "給配樂迷的電影音樂刊物"), SITE, "home",
                 ("", main_html), latest.get("image"), wide=True)
+    # 首頁給搜尋引擎看的描述用網站自介；分享預覽（og:description）仍用最新一期編者的話（編輯 2026-12-30 指定）
+    html = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{HOME_DESC}">', html, count=1)
     # Google Search Console 網站驗證碼：只放首頁，驗證通過後也不能刪，否則會失去驗證（編輯 2026-12-23 提供）
     html = html.replace("</title>", '</title>\n<meta name="google-site-verification" content="nr7gPBCwwva3HZOGiiMf134dyrTcZO-aXhFjluN_N-Q">', 1)
     open("index.html", "w", encoding="utf-8").write(html.replace("</style>", HOME_CSS + "</style>", 1))
