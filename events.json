@@ -1,41 +1,7 @@
 {
- "updated": "2026-12-29T12:38:17+08:00",
+ "updated": "2026-12-30T11:30:25+08:00",
  "source": "文化部藝文活動開放資料（政府資料開放授權條款）",
  "events": [
-  {
-   "uid": "699dd9cf26b32454e437ca83",
-   "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
-   "category": "音樂",
-   "start_date": "2026/12/29",
-   "end_date": "2026/12/29",
-   "organizer": [],
-   "performer": "",
-   "description": "",
-   "image": null,
-   "web": "https://www.opentix.life/program/2013099814073860097",
-   "tickets": "https://www.opentix.life/program/2013099814073860097",
-   "source_site": "OPENTIX兩廳院文化生活",
-   "cities": [
-    "臺北市"
-   ],
-   "shows": [
-    {
-     "time": "2026/12/29 19:30:00",
-     "end_time": "2026/12/29 21:50:00",
-     "venue": "臺北表演藝術中心 大劇院",
-     "address": "臺北市士林區劍潭路1號",
-     "city": "臺北市",
-     "lat": "25.0847069488325",
-     "lng": "121.524399267913",
-     "on_sale": "Y",
-     "price": ""
-    }
-   ],
-   "matched_keywords": [
-    "配樂",
-    "宮崎駿"
-   ]
-  },
   {
    "uid": "6b2cc10c26b3246558cc51ab",
    "title": "1月高雄市電影館｜坂本龍一・永恆的迴響",
