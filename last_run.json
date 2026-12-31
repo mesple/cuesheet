@@ -1,21 +1,21 @@
 {
- "run_at": "2026-12-30T11:30:25+08:00",
+ "run_at": "2026-12-31T11:41:42+08:00",
  "categories": {
   "音樂": {
-   "fetched": 330,
-   "baseline": 330,
+   "fetched": 325,
+   "baseline": 325,
    "attempts": 1,
    "error": null
   },
   "講座": {
-   "fetched": 38,
-   "baseline": 38,
+   "fetched": 33,
+   "baseline": 33,
    "attempts": 1,
    "error": null
   },
   "電影": {
-   "fetched": 140,
-   "baseline": 140,
+   "fetched": 130,
+   "baseline": 130,
    "attempts": 1,
    "error": null
   },
