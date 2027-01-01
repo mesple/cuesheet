@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:41:42+08:00",
+ "updated": "2027-01-01T11:47:39+08:00",
  "source": "文化部藝文活動開放資料（政府資料開放授權條款）",
  "events": [
   {
@@ -28,18 +28,18 @@
      "lat": null,
      "lng": null,
      "on_sale": "Y",
-     "price": "450"
+     "price": "350"
     },
     {
      "time": "2027/01/03 12:30:00",
      "end_time": "2027/01/03 23:59:00",
-     "venue": "內惟藝術中心 Reel two 2廳",
+     "venue": "內惟藝術中心 Reel one 1廳",
      "address": "高雄市鼓山區馬卡道路329號",
      "city": "高雄市",
      "lat": null,
      "lng": null,
      "on_sale": "Y",
-     "price": "450"
+     "price": "350"
     }
    ],
    "matched_keywords": [
